@@ -1,0 +1,59 @@
+{
+  "customer": "David Okonkwo",
+  "journey_summary": "David Okonkwo is escalating a subscription renewal issue where automatic payment failed, causing service interruption despite having valid payment information on file.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-24T11:00:00Z",
+      "data": {
+        "OppId": "OPP-135005",
+        "Stage": "Renewal-Pending",
+        "customer_id": "CUST0135",
+        "contact_id": "50000134",
+        "customerEmail": "david.okonkwo@finservices.ng"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-24T11:30:00Z",
+      "data": {
+        "VBELN": "8000135005",
+        "KUNNR": "0001000134",
+        "customer_id": "CUST0135",
+        "contact_id": "50000134",
+        "customerEmail": "david.okonkwo@finservices.ng",
+        "NETWR": "24800.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T10:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000134_1714127700",
+        "contact_id": "50000134",
+        "customer_id": "CUST0135",
+        "customer_email": "david.okonkwo@finservices.ng",
+        "transcript_text": "David: Our annual subscription renewal payment failed on April 24th and now our entire team of 50 users has been locked out of the system. I verified with our bank that the payment method on file is valid and has sufficient funds. The SAP order 8000135005 shows as 'payment failed' but there's no explanation why. We're a financial services company and this downtime is costing us thousands per hour. I need this escalated immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T10:30:00Z",
+      "data": {
+        "incident_number": "INC135005",
+        "requestId": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+        "customer_id": "CUST0135",
+        "contact_id": "50000134",
+        "customerEmail": "david.okonkwo@finservices.ng",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b"
+      }
+    }
+  ]
+}

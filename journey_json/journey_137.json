@@ -1,0 +1,59 @@
+{
+  "customer": "Sophia Ramirez",
+  "journey_summary": "Sophia Ramirez is disputing unexpected charges on her invoice and requesting a refund for services not rendered",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T11:00:00Z",
+      "data": {
+        "OppId": "OPP-142600",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0142",
+        "contact_id": "50000141",
+        "customerEmail": "sophia.ramirez@globalretail.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T12:30:00Z",
+      "data": {
+        "VBELN": "8000142600",
+        "KUNNR": "0001000141",
+        "customer_id": "CUST0142",
+        "contact_id": "50000141",
+        "customerEmail": "sophia.ramirez@globalretail.co.uk",
+        "NETWR": "12750.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-22T09:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000141_1713778500",
+        "contact_id": "50000141",
+        "customer_id": "CUST0142",
+        "customer_email": "sophia.ramirez@globalretail.co.uk",
+        "transcript_text": "Sophia: I just received invoice 8000142600 and there are charges for premium support services that we never activated. According to our Salesforce agreement, we're on the standard tier. I need these charges removed and a corrected invoice sent immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-22T10:00:00Z",
+      "data": {
+        "incident_number": "INC014200",
+        "requestId": "b2c3d4e5-f6a7-4890-b2c3-d4e5f6a70141",
+        "customer_id": "CUST0142",
+        "contact_id": "50000141",
+        "customerEmail": "sophia.ramirez@globalretail.co.uk",
+        "urgencyScore": 7,
+        "status": "pending",
+        "sys_id": "2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e"
+      }
+    }
+  ]
+}

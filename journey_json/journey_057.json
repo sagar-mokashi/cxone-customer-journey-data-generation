@@ -1,0 +1,59 @@
+{
+  "customer": "Sophia Martinez",
+  "journey_summary": "Sophia Martinez is disputing unexpected subscription charges and requesting a refund after downgrading her enterprise plan",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T09:15:00Z",
+      "data": {
+        "OppId": "OPP-770056",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0057",
+        "contact_id": "50000056",
+        "customerEmail": "sophia.martinez@globalretail.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T10:00:00Z",
+      "data": {
+        "VBELN": "8000234566",
+        "KUNNR": "0001000056",
+        "customer_id": "CUST0057",
+        "contact_id": "50000056",
+        "customerEmail": "sophia.martinez@globalretail.co.uk",
+        "NETWR": "12800.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T11:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000056_1713612300",
+        "contact_id": "50000056",
+        "customer_id": "CUST0057",
+        "customer_email": "sophia.martinez@globalretail.co.uk",
+        "transcript_text": "Sophia: I downgraded from Enterprise to Professional tier on April 10th, but I was still charged the full £12,800 on invoice 8000234566. According to our Salesforce agreement, the new rate should be £7,200. I need this corrected and a refund issued immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T12:10:00Z",
+      "data": {
+        "incident_number": "INC010056",
+        "requestId": "req-56-bb-cc-dd",
+        "customer_id": "CUST0057",
+        "contact_id": "50000056",
+        "customerEmail": "sophia.martinez@globalretail.co.uk",
+        "urgencyScore": 7,
+        "status": "active",
+        "sys_id": "2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Patel",
+  "journey_summary": "Aisha Patel is requesting an urgent data export for compliance audit and experiencing access permission issues",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T10:00:00Z",
+      "data": {
+        "OppId": "OPP-667799",
+        "Stage": "Active",
+        "customer_id": "CUST0099",
+        "contact_id": "50000098",
+        "customerEmail": "aisha.patel@finservices.in"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-28T11:20:00Z",
+      "data": {
+        "VBELN": "8000667799",
+        "KUNNR": "0001000098",
+        "customer_id": "CUST0099",
+        "contact_id": "50000098",
+        "customerEmail": "aisha.patel@finservices.in",
+        "NETWR": "28400.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-29T08:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000098_1714380300",
+        "contact_id": "50000098",
+        "customer_id": "CUST0099",
+        "customer_email": "aisha.patel@finservices.in",
+        "transcript_text": "Aisha: We have a regulatory audit starting Monday and need to export all transaction data from SAP for the past 18 months. However, when I try to access the data export module, I get a permissions error. My Salesforce account shows I have admin rights, but SAP is blocking me. This is extremely urgent - we face penalties if we can't provide this data."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-29T09:00:00Z",
+      "data": {
+        "incident_number": "INC009804",
+        "requestId": "d4e5f6a7-b8c9-4012-d345-ef0123456789",
+        "customer_id": "CUST0099",
+        "contact_id": "50000098",
+        "customerEmail": "aisha.patel@finservices.in",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123def1234567890123"
+      }
+    }
+  ]
+}

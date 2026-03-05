@@ -1,0 +1,59 @@
+{
+  "customer": "Thomas Bergström",
+  "journey_summary": "Thomas Bergström is requesting contract modification for early subscription upgrade and negotiating custom pricing terms",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-19T10:00:00Z",
+      "data": {
+        "OppId": "006T000001StU0079",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0080",
+        "contact_id": "50000079",
+        "customerEmail": "thomas.bergstrom@nordiclogistics.se"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T13:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000079_1713534900",
+        "contact_id": "50000079",
+        "customer_id": "CUST0080",
+        "customer_email": "thomas.bergstrom@nordiclogistics.se",
+        "transcript_text": "Thomas: We want to upgrade from our current Professional tier to Enterprise, but our contract doesn't renew until September. Can we negotiate an early upgrade with prorated pricing? We're also expanding to 3 new countries and need volume discounts. Our Salesforce rep mentioned this was possible."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T13:30:00Z",
+      "data": {
+        "incident_number": "INC012279",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "customer_id": "CUST0080",
+        "contact_id": "50000079",
+        "customerEmail": "thomas.bergstrom@nordiclogistics.se",
+        "urgencyScore": 6,
+        "status": "pending",
+        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T16:20:00Z",
+      "data": {
+        "VBELN": "8000567879",
+        "KUNNR": "0001000079",
+        "customer_id": "CUST0080",
+        "contact_id": "50000079",
+        "customerEmail": "thomas.bergstrom@nordiclogistics.se",
+        "NETWR": "94300.00",
+        "WAERK": "USD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Thomas Bergmann",
+  "journey_summary": "Thomas Bergmann is requesting an urgent data export for compliance audit purposes, requiring consolidated data from SAP, Salesforce, and ServiceNow systems.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-23T09:00:00Z",
+      "data": {
+        "OppId": "OPP-445678",
+        "Stage": "Active-Customer",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "t.bergmann@alphafinanz.de"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-23T09:30:00Z",
+      "data": {
+        "VBELN": "8000789054",
+        "KUNNR": "0001000023",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "t.bergmann@alphafinanz.de",
+        "NETWR": "67800.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-23T13:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000023_1713880500",
+        "contact_id": "50000023",
+        "customer_id": "CUST0024",
+        "customer_email": "t.bergmann@alphafinanz.de",
+        "transcript_text": "Thomas: We have a GDPR compliance audit starting next week. I need a complete data export of all our transactions, including SAP order 8000789054, all Salesforce account history, and all ServiceNow tickets from the past 24 months. This is legally required and time-sensitive."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-23T13:30:00Z",
+      "data": {
+        "incident_number": "INC010789",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "t.bergmann@alphafinanz.de",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}

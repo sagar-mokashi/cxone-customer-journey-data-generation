@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Volkov",
+  "journey_summary": "Elena Volkov is requesting a custom feature implementation and escalating due to contract commitments not being met",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-29T14:00:00Z",
+      "data": {
+        "OppId": "OPP-267890",
+        "Stage": "Custom-Development",
+        "customer_id": "CUST0120",
+        "contact_id": "50000119",
+        "customerEmail": "elena.volkov@eurotech.de"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-29T15:30:00Z",
+      "data": {
+        "VBELN": "8000890123",
+        "KUNNR": "0001000119",
+        "customer_id": "CUST0120",
+        "contact_id": "50000119",
+        "customerEmail": "elena.volkov@eurotech.de",
+        "NETWR": "95400.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-05-02T11:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000119_1714651800",
+        "contact_id": "50000119",
+        "customer_id": "CUST0120",
+        "customer_email": "elena.volkov@eurotech.de",
+        "transcript_text": "Elena: We paid €95,400 for custom API integration development as shown in SAP order 8000890123. Our Salesforce contract clearly states delivery within 6 weeks, but it's been 10 weeks with no progress updates. Our engineering team is blocked, and this is affecting our Q2 deliverables. I need to speak with a senior manager immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-02T11:50:00Z",
+      "data": {
+        "incident_number": "INC011045",
+        "requestId": "e5f6a7b8-c9d0-1234-ef12-345678901234",
+        "customer_id": "CUST0120",
+        "contact_id": "50000119",
+        "customerEmail": "elena.volkov@eurotech.de",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234ef12345678901234"
+      }
+    }
+  ]
+}

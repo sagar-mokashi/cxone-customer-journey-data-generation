@@ -1,0 +1,59 @@
+{
+  "customer": "Sophia Martinez",
+  "journey_summary": "Sophia Martinez is disputing unexpected overage charges on her subscription invoice and requesting a detailed billing breakdown.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-16T10:15:00Z",
+      "data": {
+        "OppId": "OPP-210002",
+        "Stage": "Renewal",
+        "customer_id": "CUST0102",
+        "contact_id": "50000101",
+        "customerEmail": "sophia.martinez@globalretail.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T11:00:00Z",
+      "data": {
+        "VBELN": "8000210002",
+        "KUNNR": "0001000101",
+        "customer_id": "CUST0102",
+        "contact_id": "50000101",
+        "customerEmail": "sophia.martinez@globalretail.co.uk",
+        "NETWR": "18750.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T15:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000101_1713282345",
+        "contact_id": "50000101",
+        "customer_id": "CUST0102",
+        "customer_email": "sophia.martinez@globalretail.co.uk",
+        "transcript_text": "Sophia: I just received invoice 8000210002 for £18,750, but our contract in Salesforce shows £12,500 for our annual subscription. There's a £6,250 difference that wasn't explained. I need a detailed breakdown of these overage charges immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T16:00:00Z",
+      "data": {
+        "incident_number": "INC210002",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "customer_id": "CUST0102",
+        "contact_id": "50000101",
+        "customerEmail": "sophia.martinez@globalretail.co.uk",
+        "urgencyScore": 7,
+        "status": "active",
+        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+      }
+    }
+  ]
+}

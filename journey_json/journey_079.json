@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Rodriguez",
+  "journey_summary": "Elena Rodriguez received the wrong product variant and needs expedited replacement before a major product launch",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T08:00:00Z",
+      "data": {
+        "VBELN": "8000456778",
+        "KUNNR": "0001000078",
+        "customer_id": "CUST0079",
+        "contact_id": "50000078",
+        "customerEmail": "elena.rodriguez@innovatech.mx",
+        "NETWR": "67200.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T09:30:00Z",
+      "data": {
+        "OppId": "006T000001PqR0078",
+        "Stage": "Delivered",
+        "customer_id": "CUST0079",
+        "contact_id": "50000078",
+        "customerEmail": "elena.rodriguez@innovatech.mx"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T15:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000078_1713456600",
+        "contact_id": "50000078",
+        "customer_id": "CUST0079",
+        "customer_email": "elena.rodriguez@innovatech.mx",
+        "transcript_text": "Elena: Order 8000456778 just arrived, but you sent us the Enterprise Edition instead of the Professional Edition we ordered. We have a product launch event in 3 days and need the correct version immediately. Can you expedite a replacement and arrange pickup of the wrong items?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T15:50:00Z",
+      "data": {
+        "incident_number": "INC011178",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0079",
+        "contact_id": "50000078",
+        "customerEmail": "elena.rodriguez@innovatech.mx",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}

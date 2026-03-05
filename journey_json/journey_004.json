@@ -1,0 +1,59 @@
+{
+  "customer": "Carlos Rodriguez",
+  "journey_summary": "Carlos Rodriguez is reporting a compliance audit issue where customer data export from SAP does not match Salesforce records, creating regulatory concerns for his financial services firm.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2024-04-05T08:00:00Z",
+      "data": {
+        "OppId": "OPP-776543",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0004",
+        "contact_id": "50000003",
+        "customerEmail": "carlos.rodriguez@finserv.com.mx"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2024-04-05T09:15:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000003",
+        "customer_id": "CUST0004",
+        "contact_id": "50000003",
+        "customerEmail": "carlos.rodriguez@finserv.com.mx",
+        "NETWR": "95000.00",
+        "WAERK": "MXN"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2024-04-22T15:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000003_1713802200",
+        "contact_id": "50000003",
+        "customer_id": "CUST0004",
+        "customer_email": "carlos.rodriguez@finserv.com.mx",
+        "transcript_text": "Carlos: We're undergoing a regulatory audit and discovered critical data inconsistencies. The customer transaction data exported from SAP doesn't match what's in Salesforce. This is a compliance violation risk. We need a full data reconciliation report within 48 hours."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2024-04-22T15:45:00Z",
+      "data": {
+        "incident_number": "INC012567",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0004",
+        "contact_id": "50000003",
+        "customerEmail": "carlos.rodriguez@finserv.com.mx",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}

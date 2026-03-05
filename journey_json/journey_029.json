@@ -1,0 +1,59 @@
+{
+  "customer": "David O'Connor",
+  "journey_summary": "David O'Connor is requesting an audit report and data export for compliance purposes before his annual regulatory review",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T10:00:00Z",
+      "data": {
+        "OppId": "006T000001LmN0029",
+        "Stage": "Compliance-Request",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "david.oconnor@financialservices.eu"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-28T14:00:00Z",
+      "data": {
+        "transcript_id": "TXN_50000028_1714315200",
+        "contact_id": "50000028",
+        "customer_id": "CUST0029",
+        "customer_email": "david.oconnor@financialservices.eu",
+        "transcript_text": "David: We have our annual GDPR audit next week. I need a complete export of all our transaction data from SAP, customer interactions from your system, and a full audit trail from ServiceNow for the past 12 months. This is urgent for regulatory compliance."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-28T14:20:00Z",
+      "data": {
+        "incident_number": "INC011128",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "david.oconnor@financialservices.eu",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-28T15:00:00Z",
+      "data": {
+        "VBELN": "8000445028",
+        "KUNNR": "0001000028",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "david.oconnor@financialservices.eu",
+        "NETWR": "2500.00",
+        "WAERK": "EUR"
+      }
+    }
+  ]
+}

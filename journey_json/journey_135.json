@@ -1,0 +1,59 @@
+{
+  "customer": "Lars Bergstrom",
+  "journey_summary": "Lars Bergstrom is requesting account downgrade due to budget cuts but encountering system access issues preventing self-service changes",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-30T08:00:00Z",
+      "data": {
+        "OppId": "OPP-334140",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0140",
+        "contact_id": "50000139",
+        "customerEmail": "lars.bergstrom@nordiclogistics.se"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-30T09:30:00Z",
+      "data": {
+        "VBELN": "8000139005",
+        "KUNNR": "0001000139",
+        "customer_id": "CUST0140",
+        "contact_id": "50000139",
+        "customerEmail": "lars.bergstrom@nordiclogistics.se",
+        "NETWR": "34200.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-05-02T11:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000139_1714651500",
+        "contact_id": "50000139",
+        "customer_id": "CUST0140",
+        "customer_email": "lars.bergstrom@nordiclogistics.se",
+        "transcript_text": "Lars: I've been trying to downgrade our subscription from Premium to Standard tier for three days. The Salesforce portal keeps giving me permission errors, and SAP still shows order 8000139005 at the old pricing. Our fiscal year ends next week and we need this change reflected immediately for budget reconciliation."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-02T12:00:00Z",
+      "data": {
+        "incident_number": "INC012140",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "customer_id": "CUST0140",
+        "contact_id": "50000139",
+        "customerEmail": "lars.bergstrom@nordiclogistics.se",
+        "urgencyScore": 6,
+        "status": "pending",
+        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+      }
+    }
+  ]
+}

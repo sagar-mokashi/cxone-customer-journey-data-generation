@@ -1,0 +1,59 @@
+{
+  "customer": "David Okonkwo",
+  "journey_summary": "David Okonkwo is escalating a delivery failure issue where his manufacturing equipment order was marked as delivered but never arrived at the warehouse.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2024-02-03T11:15:00Z",
+      "data": {
+        "OppId": "OPP-445821",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okonkwo@manufacturing.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2024-02-03T12:00:00Z",
+      "data": {
+        "VBELN": "8000234567",
+        "KUNNR": "0001000001",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okonkwo@manufacturing.co.uk",
+        "NETWR": "127500.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2024-02-10T09:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000001_1707557400",
+        "contact_id": "50000001",
+        "customer_id": "CUST0002",
+        "customer_email": "d.okonkwo@manufacturing.co.uk",
+        "transcript_text": "David: This is unacceptable! Order 8000234567 shows delivered in SAP on Feb 8th, but our warehouse never received the equipment. We have production halted because of this. I need someone to investigate immediately!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2024-02-10T09:50:00Z",
+      "data": {
+        "incident_number": "INC010452",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okonkwo@manufacturing.co.uk",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+      }
+    }
+  ]
+}

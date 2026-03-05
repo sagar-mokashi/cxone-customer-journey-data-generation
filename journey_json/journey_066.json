@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Martinez",
+  "journey_summary": "Elena Martinez is reporting a critical system integration failure between SAP and their internal systems, causing order processing delays",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T08:30:00Z",
+      "data": {
+        "VBELN": "8000123065",
+        "KUNNR": "0001000065",
+        "customer_id": "CUST0066",
+        "contact_id": "50000065",
+        "customerEmail": "elena.martinez@techcorp.com",
+        "NETWR": "45000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000065_1713191200",
+        "contact_id": "50000065",
+        "customer_id": "CUST0066",
+        "customer_email": "elena.martinez@techcorp.com",
+        "transcript_text": "Elena: We placed order 8000123065 this morning, but our SAP integration is throwing sync errors. None of our internal systems are receiving the order data. This is blocking our entire procurement workflow!"
+      }
+    },
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T15:00:00Z",
+      "data": {
+        "OppId": "OPP-TEC-450065",
+        "Stage": "Escalation",
+        "customer_id": "CUST0066",
+        "contact_id": "50000065",
+        "customerEmail": "elena.martinez@techcorp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T15:15:00Z",
+      "data": {
+        "incident_number": "INC008765",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567065",
+        "customer_id": "CUST0066",
+        "contact_id": "50000065",
+        "customerEmail": "elena.martinez@techcorp.com",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567065"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma is reporting that a critical shipment was marked as delivered in SAP but never arrived at their healthcare facility, jeopardizing patient care operations.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T07:00:00Z",
+      "data": {
+        "OppId": "OPP-334455",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "priya.sharma@healthcaresolutions.in"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T08:30:00Z",
+      "data": {
+        "VBELN": "8000334455",
+        "KUNNR": "0001000012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "priya.sharma@healthcaresolutions.in",
+        "NETWR": "28750.00",
+        "WAERK": "INR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-25T13:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000012_1714053900",
+        "contact_id": "50000012",
+        "customer_id": "CUST0013",
+        "customer_email": "priya.sharma@healthcaresolutions.in",
+        "transcript_text": "Priya: This is urgent! Order 8000334455 shows as delivered in your SAP system on April 23rd, but we never received the medical equipment. Our facility has checked with security, receiving dock, and all departments - nothing arrived. We have patients waiting for procedures that require this equipment. I need immediate investigation and expedited reshipping!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-25T14:00:00Z",
+      "data": {
+        "incident_number": "INC011223",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "priya.sharma@healthcaresolutions.in",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9012c3d4e5f6a7b89012"
+      }
+    }
+  ]
+}

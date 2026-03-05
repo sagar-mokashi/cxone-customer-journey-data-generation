@@ -1,0 +1,59 @@
+{
+  "customer": "Diego Ramirez",
+  "journey_summary": "Diego Ramirez is escalating a compliance audit request requiring immediate data export from all systems for regulatory review",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T07:00:00Z",
+      "data": {
+        "OppId": "OPP-890088",
+        "Stage": "Active",
+        "customer_id": "CUST0088",
+        "contact_id": "50000087",
+        "customerEmail": "diego.ramirez@bancofinanciero.mx"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T08:30:00Z",
+      "data": {
+        "VBELN": "8000550087",
+        "KUNNR": "0001000087",
+        "customer_id": "CUST0088",
+        "contact_id": "50000087",
+        "customerEmail": "diego.ramirez@bancofinanciero.mx",
+        "NETWR": "89500.00",
+        "WAERK": "MXN"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-23T15:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000087_1713890700",
+        "contact_id": "50000087",
+        "customer_id": "CUST0088",
+        "customer_email": "diego.ramirez@bancofinanciero.mx",
+        "transcript_text": "Diego: Urgent compliance matter. Mexican banking regulators have requested a full audit of all our transactions for Q1 2026. I need complete data exports from SAP (all orders including 8000550087), Salesforce (all account activities), and ServiceNow (all service requests) within 48 hours. This is a regulatory requirement and non-compliance carries severe penalties."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-23T16:00:00Z",
+      "data": {
+        "incident_number": "INC008803",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-ab3456789012",
+        "customer_id": "CUST0088",
+        "contact_id": "50000087",
+        "customerEmail": "diego.ramirez@bancofinanciero.mx",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9012c3d4e5f6a7b89012"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Thompson",
+  "journey_summary": "Aisha Thompson is escalating a billing dispute where she was charged twice for the same SAP order due to a payment processing error, and needs immediate refund authorization.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T10:45:00Z",
+      "data": {
+        "OppId": "OPP-150005",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0150",
+        "contact_id": "50000149",
+        "customerEmail": "aisha.thompson@retailpro.ca"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-12T12:00:00Z",
+      "data": {
+        "VBELN": "8000150005",
+        "KUNNR": "0001000149",
+        "customer_id": "CUST0150",
+        "contact_id": "50000149",
+        "customerEmail": "aisha.thompson@retailpro.ca",
+        "NETWR": "38900.00",
+        "WAERK": "CAD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-14T16:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000149_1713116400",
+        "contact_id": "50000149",
+        "customer_id": "CUST0150",
+        "customer_email": "aisha.thompson@retailpro.ca",
+        "transcript_text": "Aisha: I need to speak with a manager immediately. We were charged twice for SAP order 8000150005 - once on April 12th and again on April 13th. That's $77,800 CAD withdrawn from our account instead of $38,900. Our cash flow is now critically impacted and I need one charge reversed today. This appears to be a system error on your end."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-14T16:45:00Z",
+      "data": {
+        "incident_number": "INC150005",
+        "requestId": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+        "customer_id": "CUST0150",
+        "contact_id": "50000149",
+        "customerEmail": "aisha.thompson@retailpro.ca",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b"
+      }
+    }
+  ]
+}

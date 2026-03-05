@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma is disputing an invoice that contains unexpected charges not reflected in her original Salesforce quote or SAP purchase order.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T07:00:00Z",
+      "data": {
+        "OppId": "OPP-674523",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "priya.sharma@globalretail.in"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T08:30:00Z",
+      "data": {
+        "VBELN": "8000678943",
+        "KUNNR": "0001000022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "priya.sharma@globalretail.in",
+        "NETWR": "15750.00",
+        "WAERK": "INR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-22T05:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000022_1713765000",
+        "contact_id": "50000022",
+        "customer_id": "CUST0023",
+        "customer_email": "priya.sharma@globalretail.in",
+        "transcript_text": "Priya: I received the invoice for order 8000678943, and there are additional implementation fees totaling 3,500 INR that were never mentioned in the Salesforce quote OPP-674523. Our agreement was for 15,750 INR total, but now I'm being charged 19,250 INR. I need this corrected immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-22T05:50:00Z",
+      "data": {
+        "incident_number": "INC010567",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "priya.sharma@globalretail.in",
+        "urgencyScore": 7,
+        "status": "pending",
+        "sys_id": "3c4d5e6f7a8b9012c3d4e5f6a7b89012"
+      }
+    }
+  ]
+}

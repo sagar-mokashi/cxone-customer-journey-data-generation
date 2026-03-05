@@ -1,0 +1,59 @@
+{
+  "customer": "Amir Patel",
+  "journey_summary": "Amir Patel is requesting data export for compliance audit and reporting access permission issues in the customer portal",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-19T13:00:00Z",
+      "data": {
+        "OppId": "OPP-145900",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0145",
+        "contact_id": "50000144",
+        "customerEmail": "amir.patel@asiapacific.com.au"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T14:30:00Z",
+      "data": {
+        "VBELN": "8000145900",
+        "KUNNR": "0001000144",
+        "customer_id": "CUST0145",
+        "contact_id": "50000144",
+        "customerEmail": "amir.patel@asiapacific.com.au",
+        "NETWR": "67800.00",
+        "WAERK": "AUD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-24T10:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000144_1713956100",
+        "contact_id": "50000144",
+        "customer_id": "CUST0145",
+        "customer_email": "amir.patel@asiapacific.com.au",
+        "transcript_text": "Amir: We have a regulatory audit next week and need to export all transaction data from SAP for the past 2 years, including order 8000145900. Additionally, our compliance officer can't access the audit reports section in the portal despite having admin rights in Salesforce. Can you grant the necessary permissions and provide the data export?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-24T10:35:00Z",
+      "data": {
+        "incident_number": "INC014500",
+        "requestId": "e5f6a7b8-c9d0-4123-e5f6-a7b8c9d00144",
+        "customer_id": "CUST0145",
+        "contact_id": "50000144",
+        "customerEmail": "amir.patel@asiapacific.com.au",
+        "urgencyScore": 6,
+        "status": "pending",
+        "sys_id": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b"
+      }
+    }
+  ]
+}

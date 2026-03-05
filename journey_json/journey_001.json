@@ -1,0 +1,59 @@
+{
+  "customer": "Maria Chen",
+  "journey_summary": "Maria Chen is reporting a critical system integration failure where SAP order data is not syncing to Salesforce, causing billing discrepancies for her enterprise software subscription.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2024-01-15T08:30:00Z",
+      "data": {
+        "OppId": "OPP-887654",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "maria.chen@techcorp.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2024-01-15T09:45:00Z",
+      "data": {
+        "VBELN": "8000123456",
+        "KUNNR": "0001000000",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "maria.chen@techcorp.com",
+        "NETWR": "45000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2024-01-16T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000000_1705416000",
+        "contact_id": "50000000",
+        "customer_id": "CUST0001",
+        "customer_email": "maria.chen@techcorp.com",
+        "transcript_text": "Maria: I'm seeing a major issue. Our SAP order 8000123456 shows $45,000 but Salesforce is displaying $38,000. This integration failure is blocking our month-end close. We need this resolved urgently!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2024-01-16T14:35:00Z",
+      "data": {
+        "incident_number": "INC009871",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "maria.chen@techcorp.com",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
+      }
+    }
+  ]
+}

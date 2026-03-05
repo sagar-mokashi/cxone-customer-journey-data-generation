@@ -1,0 +1,59 @@
+{
+  "customer": "David Okonkwo",
+  "journey_summary": "David Okonkwo is requesting an urgent account tier upgrade and experiencing delays in contract activation after payment confirmation",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-01T08:00:00Z",
+      "data": {
+        "OppId": "OPP-765432",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0130",
+        "contact_id": "50000129",
+        "customerEmail": "david.okonkwo@afritechsolutions.ng"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T10:30:00Z",
+      "data": {
+        "VBELN": "8000956789",
+        "KUNNR": "0001000129",
+        "customer_id": "CUST0130",
+        "contact_id": "50000129",
+        "customerEmail": "david.okonkwo@afritechsolutions.ng",
+        "NETWR": "95000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-05-03T12:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000129_1714741500",
+        "contact_id": "50000129",
+        "customer_id": "CUST0130",
+        "customer_email": "david.okonkwo@afritechsolutions.ng",
+        "transcript_text": "David: We upgraded to Enterprise tier 3 days ago and payment of $95,000 was confirmed in SAP order 8000956789. However, our Salesforce account still shows Basic tier and we can't access the premium features we paid for. Our team is waiting to launch a major project. What's causing this delay in activation?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-03T13:10:00Z",
+      "data": {
+        "incident_number": "INC010567",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "customer_id": "CUST0130",
+        "contact_id": "50000129",
+        "customerEmail": "david.okonkwo@afritechsolutions.ng",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+      }
+    }
+  ]
+}

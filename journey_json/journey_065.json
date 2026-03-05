@@ -1,0 +1,59 @@
+{
+  "customer": "Yuki Tanaka",
+  "journey_summary": "Yuki Tanaka is requesting a custom feature implementation and experiencing delays in the approval process across systems",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T06:30:00Z",
+      "data": {
+        "OppId": "OPP-667064",
+        "Stage": "Custom-Solution",
+        "customer_id": "CUST0065",
+        "contact_id": "50000064",
+        "customerEmail": "yuki.tanaka@innovatetech.jp"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:00:00Z",
+      "data": {
+        "transcript_id": "TXN_50000064_1745143200",
+        "contact_id": "50000064",
+        "customer_id": "CUST0065",
+        "customer_email": "yuki.tanaka@innovatetech.jp",
+        "transcript_text": "Yuki: We submitted a custom API integration request three weeks ago through Salesforce opportunity OPP-667064. The quote was approved and we're ready to proceed, but the SAP system shows no record of this project. We need this integration live by end of month for our product launch."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T10:20:00Z",
+      "data": {
+        "incident_number": "INC012245",
+        "requestId": "req-e5f6g7h8-i9j0-1234-efgh-ij5678901234",
+        "customer_id": "CUST0065",
+        "contact_id": "50000064",
+        "customerEmail": "yuki.tanaka@innovatetech.jp",
+        "urgencyScore": 6,
+        "status": "pending",
+        "sys_id": "5e6f7g8h9i0j1234e5f6g7h8i9j01234"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T15:45:00Z",
+      "data": {
+        "VBELN": "8000567064",
+        "KUNNR": "0001000064",
+        "customer_id": "CUST0065",
+        "contact_id": "50000064",
+        "customerEmail": "yuki.tanaka@innovatetech.jp",
+        "NETWR": "95000.00",
+        "WAERK": "JPY"
+      }
+    }
+  ]
+}

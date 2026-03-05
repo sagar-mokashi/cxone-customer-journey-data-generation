@@ -1,0 +1,59 @@
+{
+  "customer": "Emily Thompson",
+  "journey_summary": "Emily Thompson is requesting a compliance audit report and data export for regulatory requirements",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-25T10:00:00Z",
+      "data": {
+        "OppId": "OPP-550058",
+        "Stage": "Compliance Review",
+        "customer_id": "CUST0059",
+        "contact_id": "50000058",
+        "customerEmail": "emily.thompson@healthcaresys.ca"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-25T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000058_1714057200",
+        "contact_id": "50000058",
+        "customer_id": "CUST0059",
+        "customer_email": "emily.thompson@healthcaresys.ca",
+        "transcript_text": "Emily: We're undergoing a regulatory audit and need a complete data export of all transactions from the past 24 months. This includes all SAP orders, Salesforce interactions, and service tickets. We need this in a compliant format by end of week. Can you also provide certification of data integrity?"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T15:00:00Z",
+      "data": {
+        "VBELN": "8000456788",
+        "KUNNR": "0001000058",
+        "customer_id": "CUST0059",
+        "contact_id": "50000058",
+        "customerEmail": "emily.thompson@healthcaresys.ca",
+        "NETWR": "3500.00",
+        "WAERK": "CAD"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-25T15:45:00Z",
+      "data": {
+        "incident_number": "INC010258",
+        "requestId": "req-58-dd-ee-ff",
+        "customer_id": "CUST0059",
+        "contact_id": "50000058",
+        "customerEmail": "emily.thompson@healthcaresys.ca",
+        "urgencyScore": 6,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Rodriguez",
+  "journey_summary": "Elena Rodriguez is requesting an urgent account upgrade to enterprise tier due to unexpected business growth, but is experiencing access permission issues.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T10:00:00Z",
+      "data": {
+        "OppId": "OPP-990093",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0094",
+        "contact_id": "50000093",
+        "customerEmail": "elena.rodriguez@innovatech.mx"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T11:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000093_1713439800",
+        "contact_id": "50000093",
+        "customer_id": "CUST0094",
+        "customer_email": "elena.rodriguez@innovatech.mx",
+        "transcript_text": "Elena: We need to upgrade from Professional to Enterprise tier immediately. Our user base tripled this month and we're hitting API limits. I approved the upgrade in Salesforce yesterday, but my team still can't access the enterprise features in the portal. Can you expedite this?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T11:45:00Z",
+      "data": {
+        "incident_number": "INC009004",
+        "requestId": "req-d4e5f6a7-b8c9-0123-defa-bc4567890123",
+        "customer_id": "CUST0094",
+        "contact_id": "50000093",
+        "customerEmail": "elena.rodriguez@innovatech.mx",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T12:30:00Z",
+      "data": {
+        "VBELN": "8000123093",
+        "KUNNR": "0001000093",
+        "customer_id": "CUST0094",
+        "contact_id": "50000093",
+        "customerEmail": "elena.rodriguez@innovatech.mx",
+        "NETWR": "28900.00",
+        "WAERK": "USD"
+      }
+    }
+  ]
+}

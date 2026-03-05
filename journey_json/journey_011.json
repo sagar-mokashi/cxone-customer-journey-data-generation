@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Martinez",
+  "journey_summary": "Elena Martinez is escalating a critical system integration failure between SAP and Salesforce that is blocking month-end financial reporting for her manufacturing company.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T08:30:00Z",
+      "data": {
+        "OppId": "OPP-445566",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "elena.martinez@techmanufacturing.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T09:45:00Z",
+      "data": {
+        "VBELN": "8000112233",
+        "KUNNR": "0001000010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "elena.martinez@techmanufacturing.com",
+        "NETWR": "45000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000010_1713279600",
+        "contact_id": "50000010",
+        "customer_id": "CUST0011",
+        "customer_email": "elena.martinez@techmanufacturing.com",
+        "transcript_text": "Elena: We have a critical issue! Our SAP order 8000112233 is not syncing with Salesforce. Our finance team cannot reconcile accounts for month-end close. This is blocking our entire reporting process and we need this resolved within 4 hours!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T14:35:00Z",
+      "data": {
+        "incident_number": "INC009988",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "elena.martinez@techmanufacturing.com",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
+      }
+    }
+  ]
+}

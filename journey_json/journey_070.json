@@ -1,0 +1,59 @@
+{
+  "customer": "Sofia Andersson",
+  "journey_summary": "Sofia Andersson is experiencing performance issues with the platform and requesting a custom feature for her enterprise deployment",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-01T08:00:00Z",
+      "data": {
+        "OppId": "OPP-ENT-990070",
+        "Stage": "Expansion",
+        "customer_id": "CUST0070",
+        "contact_id": "50000069",
+        "customerEmail": "sofia.andersson@nordictech.se"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T09:30:00Z",
+      "data": {
+        "VBELN": "8000567069",
+        "KUNNR": "0001000069",
+        "customer_id": "CUST0070",
+        "contact_id": "50000069",
+        "customerEmail": "sofia.andersson@nordictech.se",
+        "NETWR": "67500.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-05-03T12:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000069_1714740900",
+        "contact_id": "50000069",
+        "customer_id": "CUST0070",
+        "customer_email": "sofia.andersson@nordictech.se",
+        "transcript_text": "Sofia: Since we upgraded to the Enterprise plan (order 8000567069), our system performance has degraded significantly. Dashboard load times have increased from 2 seconds to over 30 seconds. Additionally, we need a custom API integration for our Nordic compliance requirements that was discussed in our Salesforce expansion opportunity. Can we get both issues addressed?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-03T12:30:00Z",
+      "data": {
+        "incident_number": "INC012109",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901069",
+        "customer_id": "CUST0070",
+        "contact_id": "50000069",
+        "customerEmail": "sofia.andersson@nordictech.se",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901069"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Thomas Kowalski",
+  "journey_summary": "Thomas Kowalski is requesting an urgent data export for compliance audit purposes after discovering discrepancies between Salesforce and SAP customer records.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-23T11:20:00Z",
+      "data": {
+        "OppId": "OPP-667788",
+        "Stage": "Under-Review",
+        "customer_id": "CUST0014",
+        "contact_id": "50000013",
+        "customerEmail": "t.kowalski@financialservices.de"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-23T12:00:00Z",
+      "data": {
+        "VBELN": "8000445566",
+        "KUNNR": "0001000013",
+        "customer_id": "CUST0014",
+        "contact_id": "50000013",
+        "customerEmail": "t.kowalski@financialservices.de",
+        "NETWR": "67800.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-24T08:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000013_1714119300",
+        "contact_id": "50000013",
+        "customer_id": "CUST0014",
+        "customer_email": "t.kowalski@financialservices.de",
+        "transcript_text": "Thomas: We have a GDPR compliance audit starting next week and I've discovered data inconsistencies between our Salesforce account records and SAP customer master data. I need a complete data export from both systems for customer number 0001000013 and all related transactions including order 8000445566. This is legally required and time-sensitive."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-24T08:35:00Z",
+      "data": {
+        "incident_number": "INC012334",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0014",
+        "contact_id": "50000013",
+        "customerEmail": "t.kowalski@financialservices.de",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}

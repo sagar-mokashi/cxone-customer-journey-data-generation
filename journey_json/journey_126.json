@@ -1,0 +1,59 @@
+{
+  "customer": "Marcus Chen",
+  "journey_summary": "Marcus Chen is experiencing a critical system integration failure where SAP order data is not syncing to Salesforce, causing billing discrepancies and operational delays.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T08:30:00Z",
+      "data": {
+        "OppId": "OPP-130001",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0131",
+        "contact_id": "50000130",
+        "customerEmail": "marcus.chen@techvision.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T09:45:00Z",
+      "data": {
+        "VBELN": "8000130001",
+        "KUNNR": "0001000130",
+        "customer_id": "CUST0131",
+        "contact_id": "50000130",
+        "customerEmail": "marcus.chen@techvision.com",
+        "NETWR": "45600.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000130_1713278400",
+        "contact_id": "50000130",
+        "customer_id": "CUST0131",
+        "customer_email": "marcus.chen@techvision.com",
+        "transcript_text": "Marcus: We have a major problem. Order 8000130001 was created in SAP yesterday but it's not showing up in our Salesforce dashboard. Our finance team can't process the invoice and we need this resolved immediately. This is blocking our entire quarterly close process."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T14:35:00Z",
+      "data": {
+        "incident_number": "INC130001",
+        "requestId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+        "customer_id": "CUST0131",
+        "contact_id": "50000130",
+        "customerEmail": "marcus.chen@techvision.com",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d"
+      }
+    }
+  ]
+}

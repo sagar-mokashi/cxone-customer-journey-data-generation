@@ -1,0 +1,59 @@
+{
+  "customer": "Sofia Rodriguez",
+  "journey_summary": "Sofia Rodriguez is reporting that her subscription renewal failed due to payment processing issues and her team has lost access to critical services.",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T07:00:00Z",
+      "data": {
+        "VBELN": "8000123048",
+        "KUNNR": "0001000048",
+        "customer_id": "CUST0049",
+        "contact_id": "50000048",
+        "customerEmail": "sofia.rodriguez@retailinnovate.mx",
+        "NETWR": "24900.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-25T09:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000048_1714036200",
+        "contact_id": "50000048",
+        "customer_id": "CUST0049",
+        "customer_email": "sofia.rodriguez@retailinnovate.mx",
+        "transcript_text": "Sofia: Our annual subscription renewal order 8000123048 shows as failed in SAP. My team of 50 users can't access the platform this morning. The payment was supposed to process automatically but something went wrong. We need this resolved urgently!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-25T09:50:00Z",
+      "data": {
+        "incident_number": "INC009848",
+        "requestId": "req-d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "customer_id": "CUST0049",
+        "contact_id": "50000048",
+        "customerEmail": "sofia.rodriguez@retailinnovate.mx",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    },
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-25T10:15:00Z",
+      "data": {
+        "OppId": "006T000001PqRsTuV4",
+        "Stage": "Renewal-Failed",
+        "customer_id": "CUST0049",
+        "contact_id": "50000048",
+        "customerEmail": "sofia.rodriguez@retailinnovate.mx"
+      }
+    }
+  ]
+}

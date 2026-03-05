@@ -1,0 +1,59 @@
+{
+  "customer": "David O'Connor",
+  "journey_summary": "David O'Connor is requesting an urgent account upgrade and expedited delivery for a time-sensitive project launch",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-17T08:00:00Z",
+      "data": {
+        "OppId": "006T000000DEF042",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0043",
+        "contact_id": "50000042",
+        "customerEmail": "david.oconnor@pharmatech.ie"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-17T13:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000042_1713362700",
+        "contact_id": "50000042",
+        "customer_id": "CUST0043",
+        "customer_email": "david.oconnor@pharmatech.ie",
+        "transcript_text": "David: We need to upgrade from our Standard tier to Enterprise immediately. Our product launch is in 5 days and we just realized we need the advanced compliance features. Can we expedite this upgrade and get the hardware shipped overnight?"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-17T14:30:00Z",
+      "data": {
+        "VBELN": "8000123042",
+        "KUNNR": "0001000042",
+        "customer_id": "CUST0043",
+        "contact_id": "50000042",
+        "customerEmail": "david.oconnor@pharmatech.ie",
+        "NETWR": "67800.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-17T15:00:00Z",
+      "data": {
+        "incident_number": "INC009042",
+        "requestId": "c3d4e5f6-a7b8-4901-c2d3-e4f5a6b78042",
+        "customer_id": "CUST0043",
+        "contact_id": "50000042",
+        "customerEmail": "david.oconnor@pharmatech.ie",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e42"
+      }
+    }
+  ]
+}

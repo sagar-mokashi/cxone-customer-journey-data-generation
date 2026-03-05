@@ -1,0 +1,59 @@
+{
+  "customer": "Marcus Chen",
+  "journey_summary": "Marcus Chen is reporting a critical system integration failure between SAP and their internal systems, causing order processing delays",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T08:30:00Z",
+      "data": {
+        "VBELN": "8000123456",
+        "KUNNR": "0001000105",
+        "customer_id": "CUST0106",
+        "contact_id": "50000105",
+        "customerEmail": "marcus.chen@techvision.com",
+        "NETWR": "45000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000105_1713193200",
+        "contact_id": "50000105",
+        "customer_id": "CUST0106",
+        "customer_email": "marcus.chen@techvision.com",
+        "transcript_text": "Marcus: We placed order 8000123456 this morning, but our SAP integration is throwing sync errors. None of our internal systems are receiving the order data. This is blocking our entire procurement workflow!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T14:35:00Z",
+      "data": {
+        "incident_number": "INC009871",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "customer_id": "CUST0106",
+        "contact_id": "50000105",
+        "customerEmail": "marcus.chen@techvision.com",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890"
+      }
+    },
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T15:00:00Z",
+      "data": {
+        "OppId": "OPP-445566",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0106",
+        "contact_id": "50000105",
+        "customerEmail": "marcus.chen@techvision.com"
+      }
+    }
+  ]
+}

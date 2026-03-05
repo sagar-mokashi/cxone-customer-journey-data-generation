@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Okonkwo",
+  "journey_summary": "Aisha Okonkwo is escalating a system access issue where her team lost permissions to critical SAP modules after a Salesforce role update, halting operations.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-26T09:00:00Z",
+      "data": {
+        "OppId": "OPP-889900",
+        "Stage": "Active-Customer",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "aisha.okonkwo@logisticscorp.ng"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-26T10:15:00Z",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000014",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "aisha.okonkwo@logisticscorp.ng",
+        "NETWR": "15600.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-27T12:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000014_1714224600",
+        "contact_id": "50000014",
+        "customer_id": "CUST0015",
+        "customer_email": "aisha.okonkwo@logisticscorp.ng",
+        "transcript_text": "Aisha: We have a major crisis! After yesterday's Salesforce role update, my entire operations team lost access to SAP procurement and inventory modules. We cannot process orders, including the urgent order 8000556677. Our warehouse is at a standstill. This appears to be a permission sync failure between Salesforce and SAP. We need immediate restoration of access - this is costing us thousands per hour!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-27T12:45:00Z",
+      "data": {
+        "incident_number": "INC013445",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "aisha.okonkwo@logisticscorp.ng",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+      }
+    }
+  ]
+}

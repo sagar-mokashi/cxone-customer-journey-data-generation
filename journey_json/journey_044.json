@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Mohammed",
+  "journey_summary": "Aisha Mohammed received the wrong product in her delivery and needs an immediate replacement for a client presentation",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T07:20:00Z",
+      "data": {
+        "VBELN": "8000123043",
+        "KUNNR": "0001000043",
+        "customer_id": "CUST0044",
+        "contact_id": "50000043",
+        "customerEmail": "aisha.mohammed@designstudio.ae",
+        "NETWR": "15600.00",
+        "WAERK": "AED"
+      }
+    },
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-19T09:00:00Z",
+      "data": {
+        "OppId": "006T000000GHI043",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0044",
+        "contact_id": "50000043",
+        "customerEmail": "aisha.mohammed@designstudio.ae"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T10:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000043_1713697500",
+        "contact_id": "50000043",
+        "customer_id": "CUST0044",
+        "customer_email": "aisha.mohammed@designstudio.ae",
+        "transcript_text": "Aisha: I just opened the shipment for order 8000123043 and received Model X-200 instead of the Model X-500 Pro that I ordered. I have a client presentation tomorrow and specifically need the Pro version with the advanced features. This is extremely urgent!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T10:30:00Z",
+      "data": {
+        "incident_number": "INC009043",
+        "requestId": "d4e5f6a7-b8c9-4012-d3e4-f5a6b7c89043",
+        "customer_id": "CUST0044",
+        "contact_id": "50000043",
+        "customerEmail": "aisha.mohammed@designstudio.ae",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f43"
+      }
+    }
+  ]
+}

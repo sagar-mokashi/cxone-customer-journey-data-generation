@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma is disputing unexpected subscription charges that appeared after her company downgraded their enterprise plan, resulting in billing inconsistencies across systems.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T10:15:00Z",
+      "data": {
+        "OppId": "OPP-120002",
+        "Stage": "Contract-Modified",
+        "customer_id": "CUST0122",
+        "contact_id": "50000121",
+        "customerEmail": "priya.sharma@globalretail.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T11:30:00Z",
+      "data": {
+        "VBELN": "8000120002",
+        "KUNNR": "0001000121",
+        "customer_id": "CUST0122",
+        "contact_id": "50000121",
+        "customerEmail": "priya.sharma@globalretail.co.uk",
+        "NETWR": "28900.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T09:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000121_1713692700",
+        "contact_id": "50000121",
+        "customer_id": "CUST0122",
+        "customer_email": "priya.sharma@globalretail.co.uk",
+        "transcript_text": "Priya: I'm looking at invoice 8000120002 and I'm very confused. We downgraded from Enterprise to Professional tier on April 18th in Salesforce, but this invoice still shows Enterprise pricing at £28,900. We should only be charged £12,500 for the Professional plan. This is a significant overcharge!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T10:00:00Z",
+      "data": {
+        "incident_number": "INC120002",
+        "requestId": "req-b2c3-d4e5-f6a7-120002",
+        "customer_id": "CUST0122",
+        "contact_id": "50000121",
+        "customerEmail": "priya.sharma@globalretail.co.uk",
+        "urgencyScore": 7,
+        "status": "pending",
+        "sys_id": "2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e"
+      }
+    }
+  ]
+}

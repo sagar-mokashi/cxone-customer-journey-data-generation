@@ -1,0 +1,59 @@
+{
+  "customer": "Marcus Chen",
+  "journey_summary": "Marcus Chen is escalating a critical system integration failure between SAP and Salesforce that is blocking month-end financial close for his manufacturing company.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T08:30:00Z",
+      "data": {
+        "OppId": "OPP-445566",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "marcus.chen@techmanufacturing.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T09:45:00Z",
+      "data": {
+        "VBELN": "8000445566",
+        "KUNNR": "0001000015",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "marcus.chen@techmanufacturing.com",
+        "NETWR": "125000.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000015_1713279600",
+        "contact_id": "50000015",
+        "customer_id": "CUST0016",
+        "customer_email": "marcus.chen@techmanufacturing.com",
+        "transcript_text": "Marcus: We have a critical issue! Order 8000445566 from SAP is not syncing to Salesforce. Our finance team cannot reconcile accounts for month-end close. This is blocking our entire financial reporting process. We need this resolved within 4 hours or we'll miss our SEC filing deadline!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T14:35:00Z",
+      "data": {
+        "incident_number": "INC009876",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "marcus.chen@techmanufacturing.com",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890"
+      }
+    }
+  ]
+}

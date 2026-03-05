@@ -1,0 +1,59 @@
+{
+  "customer": "Liam O'Connor",
+  "journey_summary": "Liam O'Connor is reporting wrong items delivered and requesting immediate replacement shipment for time-sensitive manufacturing components",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T11:15:00Z",
+      "data": {
+        "OppId": "OPP-890090",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0090",
+        "contact_id": "50000089",
+        "customerEmail": "liam.oconnor@precisionmfg.ie"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-28T13:00:00Z",
+      "data": {
+        "VBELN": "8000550089",
+        "KUNNR": "0001000089",
+        "customer_id": "CUST0090",
+        "contact_id": "50000089",
+        "customerEmail": "liam.oconnor@precisionmfg.ie",
+        "NETWR": "34750.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-30T09:40:00Z",
+      "data": {
+        "transcript_id": "TXN_50000089_1714469400",
+        "contact_id": "50000089",
+        "customer_id": "CUST0090",
+        "customer_email": "liam.oconnor@precisionmfg.ie",
+        "transcript_text": "Liam: This is critical. Order 8000550089 arrived this morning but contains completely wrong components. We ordered titanium grade 5 fasteners but received stainless steel. Our production line is scheduled to start in 36 hours and we have no backup inventory. The SAP delivery confirmation shows correct items but physical shipment is wrong. Need emergency replacement shipment via air freight immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-30T10:00:00Z",
+      "data": {
+        "incident_number": "INC009005",
+        "requestId": "e5f6a7b8-c9d0-1234-efab-cd5678901234",
+        "customer_id": "CUST0090",
+        "contact_id": "50000089",
+        "customerEmail": "liam.oconnor@precisionmfg.ie",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+      }
+    }
+  ]
+}

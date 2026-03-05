@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Popescu",
+  "journey_summary": "Elena Popescu is requesting urgent access to audit-compliant data exports for a regulatory compliance review, encountering permission issues across multiple systems.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-23T09:00:00Z",
+      "data": {
+        "OppId": "OPP-134004",
+        "Stage": "Compliance-Review",
+        "customer_id": "CUST0134",
+        "contact_id": "50000133",
+        "customerEmail": "elena.popescu@pharmaeurope.de"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-23T13:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000133_1713880800",
+        "contact_id": "50000133",
+        "customer_id": "CUST0134",
+        "customer_email": "elena.popescu@pharmaeurope.de",
+        "transcript_text": "Elena: We have a GDPR audit starting next week and I need to export all customer transaction data from SAP for the past 24 months. However, when I try to access the data export function, I'm getting permission denied errors. My Salesforce profile shows I should have admin access. This is time-sensitive as we face potential regulatory penalties if we can't provide this data."
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-23T13:45:00Z",
+      "data": {
+        "VBELN": "8000134004",
+        "KUNNR": "0001000133",
+        "customer_id": "CUST0134",
+        "contact_id": "50000133",
+        "customerEmail": "elena.popescu@pharmaeurope.de",
+        "NETWR": "156700.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-23T14:00:00Z",
+      "data": {
+        "incident_number": "INC134004",
+        "requestId": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
+        "customer_id": "CUST0134",
+        "contact_id": "50000133",
+        "customerEmail": "elena.popescu@pharmaeurope.de",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a"
+      }
+    }
+  ]
+}

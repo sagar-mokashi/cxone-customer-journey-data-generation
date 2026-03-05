@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Okonkwo",
+  "journey_summary": "Aisha Okonkwo is requesting an emergency data export for compliance audit purposes, but is experiencing access permission issues across systems.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-19T11:00:00Z",
+      "data": {
+        "OppId": "OPP-780075",
+        "Stage": "Active",
+        "customer_id": "CUST0075",
+        "contact_id": "50000074",
+        "customerEmail": "aisha.okonkwo@afripharma.ng"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T11:30:00Z",
+      "data": {
+        "VBELN": "8000670005",
+        "KUNNR": "0001000074",
+        "customer_id": "CUST0075",
+        "contact_id": "50000074",
+        "customerEmail": "aisha.okonkwo@afripharma.ng",
+        "NETWR": "156700.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T14:50:00Z",
+      "data": {
+        "transcript_id": "TXN_50000074_1713539400",
+        "contact_id": "50000074",
+        "customer_id": "CUST0075",
+        "customer_email": "aisha.okonkwo@afripharma.ng",
+        "transcript_text": "Aisha: We have a regulatory audit starting Monday and need to export all transaction data from the past 18 months. I can see the records in Salesforce, but when I try to access the detailed SAP transaction history, I get permission denied errors. My role should have full audit access. This is time-sensitive for compliance."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T15:10:00Z",
+      "data": {
+        "incident_number": "INC007005",
+        "requestId": "e5f6a7b8-c9d0-1234-efab-cd5678901005",
+        "customer_id": "CUST0075",
+        "contact_id": "50000074",
+        "customerEmail": "aisha.okonkwo@afripharma.ng",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1234efabcde567890005"
+      }
+    }
+  ]
+}

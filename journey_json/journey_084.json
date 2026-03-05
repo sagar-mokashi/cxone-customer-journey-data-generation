@@ -1,0 +1,59 @@
+{
+  "customer": "Elena Volkov",
+  "journey_summary": "Elena Volkov is reporting that her delivered order never arrived and requesting immediate investigation",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T06:45:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000083",
+        "customer_id": "CUST0084",
+        "contact_id": "50000083",
+        "customerEmail": "elena.volkov@medtech.de",
+        "NETWR": "28750.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T15:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000083_20260418152000",
+        "contact_id": "50000083",
+        "customer_id": "CUST0084",
+        "customer_email": "elena.volkov@medtech.de",
+        "transcript_text": "Elena: Your system shows order 8000456789 was delivered yesterday, but we never received it. This is critical medical equipment worth €28,750. I need to know where it is immediately!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T15:35:00Z",
+      "data": {
+        "incident_number": "INC008804",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0084",
+        "contact_id": "50000083",
+        "customerEmail": "elena.volkov@medtech.de",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    },
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T16:00:00Z",
+      "data": {
+        "OppId": "006T0000004mNpQ",
+        "Stage": "Escalation",
+        "customer_id": "CUST0084",
+        "contact_id": "50000083",
+        "customerEmail": "elena.volkov@medtech.de"
+      }
+    }
+  ]
+}

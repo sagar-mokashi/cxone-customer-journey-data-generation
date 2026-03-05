@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma is requesting urgent access restoration after her team's system permissions were incorrectly revoked following a contract upgrade in Salesforce.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-24T11:30:00Z",
+      "data": {
+        "OppId": "OPP-667788",
+        "Stage": "Upgrade",
+        "customer_id": "CUST0019",
+        "contact_id": "50000018",
+        "customerEmail": "priya.sharma@innovatetech.in"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-24T12:00:00Z",
+      "data": {
+        "VBELN": "8000667788",
+        "KUNNR": "0001000018",
+        "customer_id": "CUST0019",
+        "contact_id": "50000018",
+        "customerEmail": "priya.sharma@innovatetech.in",
+        "NETWR": "67800.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-25T08:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000018_1714033200",
+        "contact_id": "50000018",
+        "customer_id": "CUST0019",
+        "customer_email": "priya.sharma@innovatetech.in",
+        "transcript_text": "Priya: We upgraded to Enterprise tier yesterday (order 8000667788) but now my entire team of 25 developers has lost access to the system! The Salesforce account shows we're upgraded, but SAP provisioning seems to have deactivated our old licenses without activating the new ones. We have a client demo in 3 hours and cannot access any of our projects. This is a complete disaster!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-25T08:35:00Z",
+      "data": {
+        "incident_number": "INC010789",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0019",
+        "contact_id": "50000018",
+        "customerEmail": "priya.sharma@innovatetech.in",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Yuki Tanaka",
+  "journey_summary": "Yuki Tanaka is requesting cancellation of her company's annual subscription renewal due to performance issues that were never resolved, and is demanding a prorated refund.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-26T06:30:00Z",
+      "data": {
+        "OppId": "OPP-555501",
+        "Stage": "Renewal-Due",
+        "customer_id": "CUST0055",
+        "contact_id": "50000054",
+        "customerEmail": "y.tanaka@innovatetech.jp"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-26T07:00:00Z",
+      "data": {
+        "VBELN": "8000550500",
+        "KUNNR": "0001000054",
+        "customer_id": "CUST0055",
+        "contact_id": "50000054",
+        "customerEmail": "y.tanaka@innovatetech.jp",
+        "NETWR": "3200000.00",
+        "WAERK": "JPY"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-29T10:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000054_1714390800",
+        "contact_id": "50000054",
+        "customer_id": "CUST0055",
+        "customer_email": "y.tanaka@innovatetech.jp",
+        "transcript_text": "Yuki: I need to cancel our subscription renewal for order 8000550500. We've experienced persistent system slowdowns for 4 months that support never resolved. The Salesforce account shows renewal is auto-processing tomorrow, but we want to cancel and receive a prorated refund for the last 4 months of poor service. Please stop the renewal immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-29T10:40:00Z",
+      "data": {
+        "incident_number": "INC005505",
+        "requestId": "req-54-55-56",
+        "customer_id": "CUST0055",
+        "contact_id": "50000054",
+        "customerEmail": "y.tanaka@innovatetech.jp",
+        "urgencyScore": 7,
+        "status": "active",
+        "sys_id": "e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0"
+      }
+    }
+  ]
+}

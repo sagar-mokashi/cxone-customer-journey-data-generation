@@ -1,0 +1,59 @@
+{
+  "customer": "David Okonkwo",
+  "journey_summary": "David Okonkwo is requesting urgent access permissions for new team members to comply with an upcoming regulatory audit",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T07:45:00Z",
+      "data": {
+        "OppId": "OPP-945612",
+        "Stage": "Expansion",
+        "customer_id": "CUST0118",
+        "contact_id": "50000117",
+        "customerEmail": "d.okonkwo@globalfinance.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T09:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000117",
+        "customer_id": "CUST0118",
+        "contact_id": "50000117",
+        "customerEmail": "d.okonkwo@globalfinance.co.uk",
+        "NETWR": "28500.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-23T13:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000117_1713880800",
+        "contact_id": "50000117",
+        "customer_id": "CUST0118",
+        "customer_email": "d.okonkwo@globalfinance.co.uk",
+        "transcript_text": "David: We have a regulatory audit starting Monday and need to provision access for 5 new compliance officers immediately. The SAP system shows order 8000678901 for additional licenses was approved, but the users still can't access the platform. This is extremely urgent as we face penalties if we're not audit-ready."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-23T13:40:00Z",
+      "data": {
+        "incident_number": "INC010567",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "customer_id": "CUST0118",
+        "contact_id": "50000117",
+        "customerEmail": "d.okonkwo@globalfinance.co.uk",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012"
+      }
+    }
+  ]
+}

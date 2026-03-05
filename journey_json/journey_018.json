@@ -1,0 +1,59 @@
+{
+  "customer": "David Okonkwo",
+  "journey_summary": "David Okonkwo is reporting that a high-value order was marked as delivered in SAP but never arrived at their warehouse, causing production delays.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T07:00:00Z",
+      "data": {
+        "OppId": "OPP-334455",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "d.okonkwo@globallogistics.co.uk"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T08:15:00Z",
+      "data": {
+        "VBELN": "8000334455",
+        "KUNNR": "0001000017",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "d.okonkwo@globallogistics.co.uk",
+        "NETWR": "89500.00",
+        "WAERK": "GBP"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-23T13:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000017_1713881100",
+        "contact_id": "50000017",
+        "customer_id": "CUST0018",
+        "customer_email": "d.okonkwo@globallogistics.co.uk",
+        "transcript_text": "David: This is urgent! Order 8000334455 shows as delivered in your SAP system on April 22nd, but we never received it at our Manchester warehouse. The tracking shows it was signed for by someone named 'J. Smith' but we have no employee by that name. This shipment contains critical components worth £89,500 and our production line is now stopped. We need immediate investigation and replacement shipment!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-23T14:00:00Z",
+      "data": {
+        "incident_number": "INC010567",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "d.okonkwo@globallogistics.co.uk",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012"
+      }
+    }
+  ]
+}

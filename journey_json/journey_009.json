@@ -1,0 +1,59 @@
+{
+  "customer": "Thomas Mueller",
+  "journey_summary": "Thomas Mueller received the wrong product variant and needs an urgent replacement before a major client presentation",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-25T11:20:00Z",
+      "data": {
+        "OppId": "OPP-667788",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "t.mueller@automotive-de.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-03-25T12:45:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000008",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "t.mueller@automotive-de.com",
+        "NETWR": "32000.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-03-27T08:00:00Z",
+      "data": {
+        "transcript_id": "TXN_50000008_1711526400",
+        "contact_id": "50000008",
+        "customer_id": "CUST0009",
+        "customer_email": "t.mueller@automotive-de.com",
+        "transcript_text": "Thomas: This is unacceptable! SAP order 8000456789 was for the Enterprise Edition with German language pack, but you shipped the Standard Edition in English. I have a presentation with BMW executives on Friday and need the correct version immediately!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-27T08:20:00Z",
+      "data": {
+        "incident_number": "INC008804",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "t.mueller@automotive-de.com",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "customer": "Thomas Bergmann",
+  "journey_summary": "Thomas Bergmann is following up on a shipment that was marked as delivered in SAP but never arrived at their warehouse in Germany.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T07:45:00Z",
+      "data": {
+        "OppId": "OPP-780074",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0074",
+        "contact_id": "50000073",
+        "customerEmail": "t.bergmann@europarts.de"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T08:30:00Z",
+      "data": {
+        "VBELN": "8000670004",
+        "KUNNR": "0001000073",
+        "customer_id": "CUST0074",
+        "contact_id": "50000073",
+        "customerEmail": "t.bergmann@europarts.de",
+        "NETWR": "92300.00",
+        "WAERK": "EUR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T13:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000073_1713447600",
+        "contact_id": "50000073",
+        "customer_id": "CUST0074",
+        "customer_email": "t.bergmann@europarts.de",
+        "transcript_text": "Thomas: This is urgent. SAP order 8000670004 shows delivered status as of yesterday, but our warehouse team confirms nothing was received. The tracking shows it was signed for by someone we don't recognize. We need these industrial components for production starting Monday. Can you investigate immediately?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T13:40:00Z",
+      "data": {
+        "incident_number": "INC007004",
+        "requestId": "d4e5f6a7-b8c9-0123-defa-bc4567890004",
+        "customer_id": "CUST0074",
+        "contact_id": "50000073",
+        "customerEmail": "t.bergmann@europarts.de",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123defabcd456789004"
+      }
+    }
+  ]
+}

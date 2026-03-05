@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Patel",
+  "journey_summary": "Priya Patel is escalating a compliance audit request requiring immediate data export from all integrated systems",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-22T07:00:00Z",
+      "data": {
+        "OppId": "OPP-334455",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "priya.patel@pharma-india.com"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-03-22T08:30:00Z",
+      "data": {
+        "VBELN": "8000345678",
+        "KUNNR": "0001000007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "priya.patel@pharma-india.com",
+        "NETWR": "87500.00",
+        "WAERK": "INR"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-03-23T10:15:00Z",
+      "data": {
+        "transcript_id": "TXN_50000007_1711188900",
+        "contact_id": "50000007",
+        "customer_id": "CUST0008",
+        "customer_email": "priya.patel@pharma-india.com",
+        "transcript_text": "Priya: URGENT - We have a regulatory audit starting Monday. I need a complete data export of all transactions, including SAP order 8000345678 and all related Salesforce records. We need this by end of day for GDPR compliance documentation."
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-23T10:30:00Z",
+      "data": {
+        "incident_number": "INC007703",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "priya.patel@pharma-india.com",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9012c3d4e5f6a7b89012"
+      }
+    }
+  ]
+}

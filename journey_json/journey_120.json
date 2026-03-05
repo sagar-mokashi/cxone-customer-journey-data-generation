@@ -1,0 +1,59 @@
+{
+  "customer": "Lars Andersson",
+  "journey_summary": "Lars Andersson is escalating a service quality complaint after experiencing repeated system performance issues that are impacting his company's production environment and causing customer-facing downtime.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-27T07:45:00Z",
+      "data": {
+        "OppId": "OPP-120005",
+        "Stage": "Escalation-Required",
+        "customer_id": "CUST0125",
+        "contact_id": "50000124",
+        "customerEmail": "lars.andersson@nordiclogistics.se"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-27T08:30:00Z",
+      "data": {
+        "VBELN": "8000120005",
+        "KUNNR": "0001000124",
+        "customer_id": "CUST0125",
+        "contact_id": "50000124",
+        "customerEmail": "lars.andersson@nordiclogistics.se",
+        "NETWR": "67800.00",
+        "WAERK": "SEK"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-28T13:20:00Z",
+      "data": {
+        "transcript_id": "TXN_50000124_1714313200",
+        "contact_id": "50000124",
+        "customer_id": "CUST0125",
+        "customer_email": "lars.andersson@nordiclogistics.se",
+        "transcript_text": "Lars: This is the third time this month our SAP system has experienced severe performance degradation. Order 8000120005 processing took 6 hours instead of the usual 15 minutes. Our warehouse operations are completely stalled, and we have customers waiting for shipments. Despite multiple tickets in Salesforce, we haven't seen any improvement. I need to speak with a senior technical manager immediately - this is unacceptable for an enterprise customer!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-28T13:40:00Z",
+      "data": {
+        "incident_number": "INC120005",
+        "requestId": "req-e5f6-a7b8-c9d0-120005",
+        "customer_id": "CUST0125",
+        "contact_id": "50000124",
+        "customerEmail": "lars.andersson@nordiclogistics.se",
+        "urgencyScore": 10,
+        "status": "active",
+        "sys_id": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b"
+      }
+    }
+  ]
+}

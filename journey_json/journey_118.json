@@ -1,0 +1,59 @@
+{
+  "customer": "Diego Martinez",
+  "journey_summary": "Diego Martinez received the wrong product in his shipment and needs an urgent replacement before a critical client presentation scheduled in 48 hours.",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T13:00:00Z",
+      "data": {
+        "OppId": "OPP-120003",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0123",
+        "contact_id": "50000122",
+        "customerEmail": "diego.martinez@innovatech.mx"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T14:20:00Z",
+      "data": {
+        "VBELN": "8000120003",
+        "KUNNR": "0001000122",
+        "customer_id": "CUST0123",
+        "contact_id": "50000122",
+        "customerEmail": "diego.martinez@innovatech.mx",
+        "NETWR": "15750.00",
+        "WAERK": "MXN"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-24T16:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000122_1713978600",
+        "contact_id": "50000122",
+        "customer_id": "CUST0123",
+        "customer_email": "diego.martinez@innovatech.mx",
+        "transcript_text": "Diego: This is urgent! I received my order 8000120003 today, but you sent me Model X-200 instead of the Model X-500 that I ordered through Salesforce. I have a major client presentation in 2 days and I specifically need the X-500 for the demo. The tracking shows delivered, but it's the wrong item entirely!"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-24T16:45:00Z",
+      "data": {
+        "incident_number": "INC120003",
+        "requestId": "req-c3d4-e5f6-a7b8-120003",
+        "customer_id": "CUST0123",
+        "contact_id": "50000122",
+        "customerEmail": "diego.martinez@innovatech.mx",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f"
+      }
+    }
+  ]
+}

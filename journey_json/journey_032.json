@@ -1,0 +1,59 @@
+{
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma is requesting an urgent contract modification and tier upgrade after her company's rapid expansion, but is experiencing delays in processing the change.",
+  "journey_events": [
+    {
+      "name": "AccountUpdate",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T09:15:00Z",
+      "data": {
+        "OppId": "006T0000002AbC3IAK",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0032",
+        "contact_id": "50000031",
+        "customerEmail": "priya.sharma@globalretail.in"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T11:45:00Z",
+      "data": {
+        "transcript_id": "TXN_50000031_1713441900",
+        "contact_id": "50000031",
+        "customer_id": "CUST0032",
+        "customer_email": "priya.sharma@globalretail.in",
+        "transcript_text": "Priya: I submitted our enterprise tier upgrade request three weeks ago through Salesforce. Our user count has tripled from 50 to 150, but SAP still shows us on the basic plan. We're being charged overage fees instead of the negotiated enterprise rate. This needs to be resolved immediately."
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T13:00:00Z",
+      "data": {
+        "VBELN": "8000123046",
+        "KUNNR": "0001000031",
+        "customer_id": "CUST0032",
+        "contact_id": "50000031",
+        "customerEmail": "priya.sharma@globalretail.in",
+        "NETWR": "28900.00",
+        "WAERK": "USD"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T13:20:00Z",
+      "data": {
+        "incident_number": "INC007831",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "customer_id": "CUST0032",
+        "contact_id": "50000031",
+        "customerEmail": "priya.sharma@globalretail.in",
+        "urgencyScore": 7,
+        "status": "pending",
+        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+      }
+    }
+  ]
+}

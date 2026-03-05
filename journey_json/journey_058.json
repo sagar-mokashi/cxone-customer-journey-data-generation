@@ -1,0 +1,59 @@
+{
+  "customer": "Raj Patel",
+  "journey_summary": "Raj Patel received the wrong product in his shipment and needs an urgent replacement for a client presentation",
+  "journey_events": [
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T07:00:00Z",
+      "data": {
+        "VBELN": "8000345677",
+        "KUNNR": "0001000057",
+        "customer_id": "CUST0058",
+        "contact_id": "50000057",
+        "customerEmail": "raj.patel@innovatetech.in",
+        "NETWR": "28500.00",
+        "WAERK": "INR"
+      }
+    },
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T08:30:00Z",
+      "data": {
+        "OppId": "OPP-660057",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0058",
+        "contact_id": "50000057",
+        "customerEmail": "raj.patel@innovatetech.in"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-24T13:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000057_1713967800",
+        "contact_id": "50000057",
+        "customer_id": "CUST0058",
+        "customer_email": "raj.patel@innovatetech.in",
+        "transcript_text": "Raj: I received order 8000345677 today, but you sent Model X-200 instead of the X-300 that I ordered. I have a client demo on Monday and absolutely need the correct model. The SAP order clearly shows X-300. Can you expedite a replacement and arrange pickup of the wrong item?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-24T14:00:00Z",
+      "data": {
+        "incident_number": "INC010157",
+        "requestId": "req-57-cc-dd-ee",
+        "customer_id": "CUST0058",
+        "contact_id": "50000057",
+        "customerEmail": "raj.patel@innovatetech.in",
+        "urgencyScore": 8,
+        "status": "active",
+        "sys_id": "3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f"
+      }
+    }
+  ]
+}

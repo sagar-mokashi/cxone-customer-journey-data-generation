@@ -1,0 +1,59 @@
+{
+  "customer": "Aisha Mohammed",
+  "journey_summary": "Aisha Mohammed is requesting an urgent account upgrade and custom feature implementation to support a major client presentation",
+  "journey_events": [
+    {
+      "name": "Opportunity",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-25T10:20:00Z",
+      "data": {
+        "OppId": "OPP-890089",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0089",
+        "contact_id": "50000088",
+        "customerEmail": "aisha.mohammed@emeraldlogistics.ae"
+      }
+    },
+    {
+      "name": "SalesOrder",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T12:00:00Z",
+      "data": {
+        "VBELN": "8000550088",
+        "KUNNR": "0001000088",
+        "customer_id": "CUST0089",
+        "contact_id": "50000088",
+        "customerEmail": "aisha.mohammed@emeraldlogistics.ae",
+        "NETWR": "67200.00",
+        "WAERK": "AED"
+      }
+    },
+    {
+      "name": "Transcript",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T08:30:00Z",
+      "data": {
+        "transcript_id": "TXN_50000088_1714119000",
+        "contact_id": "50000088",
+        "customer_id": "CUST0089",
+        "customer_email": "aisha.mohammed@emeraldlogistics.ae",
+        "transcript_text": "Aisha: I need to upgrade our account from Standard to Enterprise tier immediately. We have a presentation to a Fortune 500 client in 3 days and need the advanced analytics dashboard and real-time tracking features. Order 8000550088 shows in SAP but the Salesforce opportunity is still in negotiation. Can we expedite this and get the features activated today?"
+      }
+    },
+    {
+      "name": "ServiceRequest",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T08:50:00Z",
+      "data": {
+        "incident_number": "INC008904",
+        "requestId": "d4e5f6a7-b8c9-0123-defa-bc4567890123",
+        "customer_id": "CUST0089",
+        "contact_id": "50000088",
+        "customerEmail": "aisha.mohammed@emeraldlogistics.ae",
+        "urgencyScore": 9,
+        "status": "active",
+        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+      }
+    }
+  ]
+}
