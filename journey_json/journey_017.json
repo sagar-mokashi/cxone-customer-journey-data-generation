@@ -1,58 +1,324 @@
 {
-  "customer": "Sophia Rodriguez",
-  "journey_summary": "Sophia Rodriguez is disputing an invoice for a subscription renewal that was charged at the wrong tier level, requesting immediate refund and correction.",
+  "customer": "James Okonkwo",
+  "journey_summary": "James Okonkwo from a manufacturing company experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing delivery delays and requiring emergency technical intervention.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-18T10:15:00Z",
+      "timestamp": "2026-04-05T10:00:00Z",
       "data": {
-        "OppId": "OPP-778899",
-        "Stage": "Renewal",
+        "LeadId": "LD-99887",
+        "LeadSource": "Trade_Show",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "s.rodriguez@healthcaresolutions.net"
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-08T11:30:00Z",
+      "data": {
+        "LeadId": "LD-99887",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Qualification",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Qualification",
+        "Amount": 285000,
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-10T15:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Proposal",
+        "Amount": 285000,
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-14T16:30:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Closed-Won",
+        "Amount": 285000,
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-18T11:00:00Z",
+      "timestamp": "2026-04-14T17:00:00Z",
       "data": {
-        "VBELN": "8000778899",
+        "VBELN": "8000567890",
         "KUNNR": "0001000016",
+        "status": "In_Creation",
+        "order_value": 285000,
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "s.rodriguez@healthcaresolutions.net",
-        "NETWR": "45000.00",
-        "WAERK": "USD"
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Sync_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-14T17:15:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000016",
+        "status": "Sync_Error_Salesforce_Connection_Timeout",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Order_Step_Retry_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-14T18:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000016",
+        "status": "Sync_Error_API_Authentication_Failed",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-19T09:30:00Z",
+      "timestamp": "2026-04-15T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000016_1713516600",
-        "contact_id": "50000016",
+        "transcript_id": "TXN_JAMES_001",
         "customer_id": "CUST0017",
-        "customer_email": "s.rodriguez@healthcaresolutions.net",
-        "transcript_text": "Sophia: I just received invoice 8000778899 for $45,000, but we downgraded from Enterprise to Professional tier last month in Salesforce. The correct amount should be $28,000. This is a $17,000 overcharge! I need this corrected and refunded immediately as our CFO has already flagged this discrepancy."
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "System Event: James Okonkwo initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-19T09:50:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T08:02:00Z",
       "data": {
-        "incident_number": "INC010234",
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "transcript_id": "TXN_JAMES_002",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "s.rodriguez@healthcaresolutions.net",
-        "urgencyScore": 8,
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "James: We closed opportunity OPP-55443 yesterday, but I'm not seeing any order confirmation or tracking information. This is urgent as we need delivery by end of month."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "Agent: Let me check your order status in our systems, James. I see SAP order 8000567890 was created but shows sync errors with Salesforce."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "Agent: This appears to be a technical integration issue. I'm escalating this to our IT team immediately as this is blocking your order processing."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T08:10:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "James: This is critical. We have production schedules dependent on this equipment. Please treat this as highest priority."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T08:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
         "status": "active",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901"
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "category": "Integration_Failure",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T08:20:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "assigned_to": "Integration_Engineering_Team",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T09:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Root cause: Salesforce API certificate expired at midnight. Regenerating certificate and updating SAP middleware configuration.",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T10:45:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Certificate updated. Testing sync for order 8000567890. Monitoring for successful data transfer.",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Success",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T11:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000016",
+        "status": "Sync_Successful",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T11:15:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000016",
+        "status": "Released_To_Delivery",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T11:30:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_006",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "Agent: Great news, James! The integration issue has been resolved. Your order 8000567890 is now processing normally and has been released for delivery."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T11:32:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_007",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "James: Excellent. Can you confirm the delivery timeline is still on track for end of month?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T11:35:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_008",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
+        "transcript_text": "Agent: Yes, confirmed. Estimated delivery is April 28th. You'll receive tracking information within 24 hours."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T12:00:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "resolution_code": "API_Certificate_Renewed_Sync_Restored",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+      }
+    },
+    {
+      "name": "Order_Step_In_Transit",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T14:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000016",
+        "status": "In_Transit",
+        "tracking_number": "TRK998877665544",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
       }
     }
   ]

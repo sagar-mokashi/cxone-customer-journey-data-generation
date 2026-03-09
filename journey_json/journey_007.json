@@ -1,58 +1,262 @@
 {
-  "customer": "David Chen",
-  "journey_summary": "David Chen is disputing unexpected subscription charges and requesting a refund for services not rendered during a system outage",
+  "customer": "Maria Chen",
+  "journey_summary": "Maria Chen from TechVision Industries encounters a billing dispute after an unexpected invoice charge. The issue spans Salesforce opportunity tracking, SAP billing corrections, CXone support chat, and ServiceNow incident resolution.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Opportunity_Stage_Proposal",
       "platform": "Salesforce",
-      "timestamp": "2026-03-18T09:45:00Z",
+      "timestamp": "2026-04-10T09:00:00Z",
       "data": {
-        "OppId": "OPP-778899",
+        "OppId": "OPP-78901",
+        "Stage": "Proposal",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T14:30:00Z",
+      "data": {
+        "OppId": "OPP-78901",
         "Stage": "Negotiation",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "d.chen@manufacturing.co.uk"
+        "customerEmail": "maria.chen@techvision.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T10:00:00Z",
+      "data": {
+        "OppId": "OPP-78901",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-18T11:00:00Z",
+      "timestamp": "2026-04-15T11:00:00Z",
       "data": {
-        "VBELN": "8000234567",
+        "VBELN": "7000456789",
         "KUNNR": "0001000006",
+        "status": "In_Creation",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "d.chen@manufacturing.co.uk",
-        "NETWR": "12500.00",
-        "WAERK": "GBP"
+        "customerEmail": "maria.chen@techvision.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Credit_Check",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T11:30:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "status": "Credit_Check_Passed",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T12:00:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "status": "Released_To_Delivery",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Invoice_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T08:00:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "invoice_number": "INV-2026-4567",
+        "status": "Invoice_Generated",
+        "amount": "125000.00",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Invoice_Error_Detected",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T09:30:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "invoice_number": "INV-2026-4567",
+        "status": "Pricing_Error_Detected",
+        "error_code": "DUPLICATE_LINE_ITEM",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-03-20T13:30:00Z",
+      "timestamp": "2026-04-18T10:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000006_1710940200",
-        "contact_id": "50000006",
+        "transcript_id": "TXN_MARIA_001",
         "customer_id": "CUST0007",
-        "customer_email": "d.chen@manufacturing.co.uk",
-        "transcript_text": "David: I just received invoice 8000234567 for £12,500, but your platform was down for 5 days last month. According to our SLA in Salesforce, we should receive a 20% credit. Why wasn't this applied automatically?"
+        "contact_id": "50000006",
+        "customer_email": "maria.chen@techvision.com",
+        "transcript_text": "System Event: Maria Chen initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-20T13:50:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T10:02:00Z",
       "data": {
-        "incident_number": "INC006602",
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "transcript_id": "TXN_MARIA_002",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "d.chen@manufacturing.co.uk",
-        "urgencyScore": 7,
-        "status": "pending",
-        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+        "customer_email": "maria.chen@techvision.com",
+        "transcript_text": "Maria: Hi, I just received invoice INV-2026-4567 for $125,000, but our agreed contract amount was $95,000. There seems to be a duplicate charge."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T10:05:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_003",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customer_email": "maria.chen@techvision.com",
+        "transcript_text": "Agent: Thank you for bringing this to our attention, Maria. Let me pull up your order 7000456789 and review the invoice details."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T10:08:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_004",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customer_email": "maria.chen@techvision.com",
+        "transcript_text": "Agent: I can see there's a duplicate line item on the invoice. I'm creating a priority ticket to have our billing team issue a corrected invoice immediately."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T10:10:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_005",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customer_email": "maria.chen@techvision.com",
+        "transcript_text": "Maria: Thank you. This is urgent as our finance team needs to process payment by end of week."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T10:15:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T10:20:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 9,
+        "assigned_to": "Billing_Operations_Team",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T11:00:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 9,
+        "work_note": "Confirmed duplicate line item in SAP invoice INV-2026-4567. Initiating credit memo process and generating corrected invoice.",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Invoice_Cancelled",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T11:30:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "invoice_number": "INV-2026-4567",
+        "status": "Invoice_Cancelled",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "Invoice_Corrected",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T12:00:00Z",
+      "data": {
+        "VBELN": "7000456789",
+        "KUNNR": "0001000006",
+        "invoice_number": "INV-2026-4567-R1",
+        "status": "Invoice_Generated",
+        "amount": "95000.00",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T12:15:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "completed",
+        "urgencyScore": 9,
+        "resolution_code": "Invoice_Corrected_Reissued",
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@techvision.com"
       }
     }
   ]

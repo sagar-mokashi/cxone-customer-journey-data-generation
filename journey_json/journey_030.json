@@ -1,58 +1,329 @@
 {
-  "customer": "Aisha Okafor",
-  "journey_summary": "Aisha Okafor is experiencing system access issues after her role was upgraded, preventing her team from accessing critical SAP modules",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from a financial services firm requests an urgent subscription upgrade but encounters delivery delays and access permission issues, requiring coordination across all platforms to resolve.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Opportunity_Stage_Qualification",
       "platform": "Salesforce",
-      "timestamp": "2026-05-01T08:00:00Z",
+      "timestamp": "2026-04-20T08:00:00Z",
       "data": {
-        "OppId": "006T000001StU0030",
-        "Stage": "Account-Upgrade",
+        "OppId": "OPP-66554",
+        "Stage": "Qualification",
+        "Product": "Enterprise_Subscription_Upgrade",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "aisha.okafor@africatech.co.za"
+        "customerEmail": "priya.sharma@financialservices.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T10:30:00Z",
+      "data": {
+        "OppId": "OPP-66554",
+        "Stage": "Proposal",
+        "Amount": 180000,
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T15:00:00Z",
+      "data": {
+        "OppId": "OPP-66554",
+        "Stage": "Closed-Won",
+        "Amount": 180000,
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-05-01T09:00:00Z",
+      "timestamp": "2026-04-20T15:30:00Z",
       "data": {
-        "VBELN": "8000556029",
+        "VBELN": "8000678901",
         "KUNNR": "0001000029",
+        "status": "In_Creation",
+        "order_type": "Subscription_Upgrade",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "aisha.okafor@africatech.co.za",
-        "NETWR": "18500.00",
-        "WAERK": "USD"
+        "customerEmail": "priya.sharma@financialservices.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Credit_Check",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T16:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Credit_Check_Passed",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Delivery_Block",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T09:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Blocked_Compliance_Review",
+        "block_reason": "Financial_Services_Compliance_Check",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-05-02T11:15:00Z",
+      "timestamp": "2026-04-21T10:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000029_1714649700",
-        "contact_id": "50000029",
+        "transcript_id": "TXN_PRIYA_001",
         "customer_id": "CUST0030",
-        "customer_email": "aisha.okafor@africatech.co.za",
-        "transcript_text": "Aisha: After upgrading to Enterprise tier yesterday, my entire team lost access to SAP modules MM and SD. We can see order 8000556029 was processed, but we can't access any inventory or sales data. My Salesforce account shows we should have full access. This is blocking our operations!"
+        "contact_id": "50000029",
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-02T11:30:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T10:02:00Z",
       "data": {
-        "incident_number": "INC012229",
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "transcript_id": "TXN_PRIYA_002",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "aisha.okafor@africatech.co.za",
-        "urgencyScore": 10,
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "Priya: We upgraded to Enterprise yesterday and I need access urgently for our quarterly audit. Order 8000678901 shows as blocked. What's the holdup?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T10:05:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_003",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "Agent: I see the order is in compliance review. For financial services clients, we have additional security protocols. Let me escalate this to expedite the review."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T10:08:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_004",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "Priya: Our auditors arrive tomorrow morning. I need the upgraded features active by end of day today. This is business critical."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T10:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
         "status": "active",
-        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+        "urgencyScore": 10,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "short_description": "Urgent subscription upgrade blocked - Compliance review expedite request",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T10:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "assigned_to": "Compliance_Team",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T11:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Compliance review completed. Customer verified against financial services registry. Releasing delivery block in SAP.",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Block_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T11:45:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Block_Released",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T12:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Provisioning_In_Progress",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T12:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Error_Permission_Conflict",
+        "error_detail": "User role conflict detected",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T12:45:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Provisioning failed due to existing user permissions. Escalating to IAM team to resolve role conflicts.",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T13:00:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_005",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "Agent: Priya, we've cleared compliance but encountered a permission conflict during provisioning. Our IAM team is working on it now."
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Retry",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T13:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Provisioning_Retry",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T14:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Provisioning_Completed",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Order_Step_Activated",
+      "platform": "SAP",
+      "timestamp": "2026-04-21T14:15:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000029",
+        "status": "Service_Activated",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-21T14:20:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_006",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "priya.sharma@financialservices.com",
+        "transcript_text": "Agent: Excellent news! Your Enterprise subscription is now fully active. All upgraded features are available."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-21T14:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "resolution_code": "Compliance_Approved_Permissions_Resolved",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-21T14:45:00Z",
+      "data": {
+        "OppId": "OPP-66554",
+        "SAP_Order_Number": "8000678901",
+        "Provisioning_Status": "Completed",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "priya.sharma@financialservices.com"
       }
     }
   ]

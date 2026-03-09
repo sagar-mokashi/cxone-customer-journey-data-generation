@@ -1,58 +1,255 @@
 {
-  "customer": "Aisha Ibrahim",
-  "journey_summary": "Aisha Ibrahim is requesting an urgent account upgrade and experiencing access permission issues preventing her team from using critical features",
+  "customer": "Maria Chen",
+  "journey_summary": "Maria Chen from a healthcare provider encounters a billing dispute where an invoice shows duplicate charges for a subscription renewal, leading to a full investigation across Salesforce, SAP, CXone chat support, and ServiceNow resolution.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Opportunity_Stage_Renewal",
       "platform": "Salesforce",
-      "timestamp": "2026-03-28T13:00:00Z",
+      "timestamp": "2026-04-10T07:00:00Z",
       "data": {
-        "OppId": "OPP-889900",
-        "Stage": "Proposal",
+        "OppId": "OPP-78901",
+        "Stage": "Renewal_Review",
         "customer_id": "CUST0010",
         "contact_id": "50000009",
-        "customerEmail": "aisha.ibrahim@telecom-uae.ae"
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-10T09:30:00Z",
+      "data": {
+        "OppId": "OPP-78901",
+        "Stage": "Closed-Won",
+        "Amount": 45000,
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-28T14:30:00Z",
+      "timestamp": "2026-04-10T10:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000456789",
         "KUNNR": "0001000009",
+        "status": "In_Creation",
+        "order_type": "Subscription_Renewal",
         "customer_id": "CUST0010",
         "contact_id": "50000009",
-        "customerEmail": "aisha.ibrahim@telecom-uae.ae",
-        "NETWR": "156000.00",
-        "WAERK": "AED"
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-10T10:30:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000009",
+        "status": "Released_For_Billing",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Order_Step_Billing_Error",
+      "platform": "SAP",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000009",
+        "status": "Billing_Error_Duplicate_Invoice",
+        "error_code": "DUPLICATE_CHARGE",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Invoice_Generated",
+      "platform": "SAP",
+      "timestamp": "2026-04-10T11:15:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000009",
+        "invoice_number": "INV-2026-04-10-001",
+        "amount": 90000,
+        "status": "Invoice_Posted",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-03-29T09:45:00Z",
+      "timestamp": "2026-04-11T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000009_1711704300",
-        "contact_id": "50000009",
+        "transcript_id": "TXN_MARIA_001",
         "customer_id": "CUST0010",
-        "customer_email": "aisha.ibrahim@telecom-uae.ae",
-        "transcript_text": "Aisha: We upgraded to Enterprise tier yesterday (SAP order 8000567890), and Salesforce shows the upgrade is complete, but my team still cannot access the advanced analytics module. We have 50 users locked out and this is impacting our quarterly reporting deadline!"
+        "contact_id": "50000009",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "System Event: Maria Chen initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-29T10:00:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-11T08:02:00Z",
       "data": {
-        "incident_number": "INC009905",
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "transcript_id": "TXN_MARIA_002",
         "customer_id": "CUST0010",
         "contact_id": "50000009",
-        "customerEmail": "aisha.ibrahim@telecom-uae.ae",
-        "urgencyScore": 8,
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Maria: Hi, I just received invoice INV-2026-04-10-001 for $90,000, but our renewal was only supposed to be $45,000. It looks like we were charged twice."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-11T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_003",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Agent: Thank you for bringing this to our attention, Maria. Let me check your order 8000456789 in our system. I can see there was a billing error flagged. I'll create a ticket to investigate this immediately."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-11T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_004",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Maria: Thank you. This is urgent as our finance team needs to process payments this week. Can you expedite this?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-11T08:10:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_005",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Agent: Absolutely. I'm marking this as high priority. You'll receive updates via email and our team will work on this today."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-11T08:15:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
         "status": "active",
-        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "category": "Billing_Dispute",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-11T08:20:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "assigned_to": "Billing_Operations_Team",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-11T09:30:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Investigation shows duplicate billing run triggered for order 8000456789. Root cause: System sync error between Salesforce and SAP. Initiating credit memo process.",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Order_Step_Credit_Memo",
+      "platform": "SAP",
+      "timestamp": "2026-04-11T10:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000009",
+        "credit_memo_number": "CM-2026-04-11-001",
+        "amount": -45000,
+        "status": "Credit_Memo_Posted",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-11T10:15:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Credit memo CM-2026-04-11-001 for $45,000 has been posted. Corrected invoice amount is now $45,000. Notifying customer.",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-11T10:30:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "completed",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "resolution_code": "Billing_Corrected_Credit_Issued",
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Order_Step_Completed",
+      "platform": "SAP",
+      "timestamp": "2026-04-11T10:45:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000009",
+        "status": "Billing_Complete",
+        "final_amount": 45000,
+        "customer_id": "CUST0010",
+        "contact_id": "50000009",
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     }
   ]

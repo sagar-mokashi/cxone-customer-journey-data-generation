@@ -231,8 +231,8 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
 
 def main():
     """Run batch generation of customer journeys."""
-    # Generate 30 batches of 5 journeys each (150 total)
-    batch_generate_journeys(num_batches=30, journeys_per_batch=5, delay_between_calls=5)
+    # Generate 10 batches of 3 journeys each (30 total)
+    batch_generate_journeys(num_batches=10, journeys_per_batch=3, delay_between_calls=5)
 
 
 if __name__ == "__main__":

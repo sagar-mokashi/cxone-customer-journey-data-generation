@@ -1,58 +1,313 @@
 {
-  "customer": "Maria Santos",
-  "journey_summary": "Maria Santos is reporting a critical system integration failure between SAP and their internal systems, causing order processing delays",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from MediHealth Systems requests an urgent subscription upgrade mid-contract, requiring complex approval workflows across Salesforce, SAP provisioning changes, and compliance verification through ServiceNow.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Account_Review",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T08:30:00Z",
+      "timestamp": "2026-06-01T09:00:00Z",
       "data": {
-        "OppId": "OPP-445566",
-        "Stage": "Closed-Won",
+        "AccountId": "ACC-33221",
+        "AccountName": "MediHealth Systems",
+        "Current_Tier": "Professional",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "maria.santos@techcorp.com"
+        "customerEmail": "priya.sharma@medihealth.com"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-03-15T10:15:00Z",
-      "data": {
-        "VBELN": "8000123456",
-        "KUNNR": "0001000005",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customerEmail": "maria.santos@techcorp.com",
-        "NETWR": "45000.00",
-        "WAERK": "USD"
-      }
-    },
-    {
-      "name": "Transcript",
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-03-16T14:20:00Z",
+      "timestamp": "2026-06-01T10:30:00Z",
       "data": {
-        "transcript_id": "TXN_50000005_1710599200",
-        "contact_id": "50000005",
+        "transcript_id": "TXN_PRIYA_001",
         "customer_id": "CUST0006",
-        "customer_email": "maria.santos@techcorp.com",
-        "transcript_text": "Maria: We have a critical issue! Our SAP order 8000123456 is not syncing with our warehouse system. The integration has been failing for 24 hours and we have customers waiting. This is blocking our entire fulfillment process!"
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@medihealth.com",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-16T14:35:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T10:32:00Z",
       "data": {
-        "incident_number": "INC005501",
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "transcript_id": "TXN_PRIYA_002",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "maria.santos@techcorp.com",
-        "urgencyScore": 10,
+        "customer_email": "priya.sharma@medihealth.com",
+        "transcript_text": "Priya: We need to upgrade from Professional to Enterprise tier immediately. We're onboarding 500 new users next week and need the advanced security features for HIPAA compliance."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T10:35:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_003",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@medihealth.com",
+        "transcript_text": "Agent: I understand the urgency, Priya. An Enterprise upgrade requires approval due to the compliance features. Let me check your current contract and create an upgrade opportunity."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T10:38:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_004",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@medihealth.com",
+        "transcript_text": "Priya: Our current contract runs until December, but we're willing to pay the prorated difference. This is critical for our Q3 expansion."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T10:40:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_005",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@medihealth.com",
+        "transcript_text": "Agent: Perfect. I'm creating an upgrade opportunity and will have our account manager reach out within 2 hours with pricing. We'll also need to run a compliance verification for the healthcare features."
+      }
+    },
+    {
+      "name": "Opportunity_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-01T10:45:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Qualification",
+        "Type": "Existing Customer - Upgrade",
+        "Amount": 180000,
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-01T13:00:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Proposal/Price Quote",
+        "Amount": 180000,
+        "Prorated_Amount": 105000,
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T13:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
         "status": "active",
-        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "category": "Compliance_Verification",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T13:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "assigned_to": "Compliance_Team",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T15:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "HIPAA compliance verification completed. MediHealth Systems meets all requirements for Enterprise tier healthcare features. BAA on file and current.",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-02T09:00:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Negotiation/Review",
+        "Amount": 180000,
+        "Prorated_Amount": 105000,
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-02T14:30:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Closed-Won",
+        "Amount": 180000,
+        "Prorated_Amount": 105000,
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T15:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "In_Creation",
+        "order_type": "Subscription_Upgrade",
+        "order_amount": 105000,
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Compliance_Check",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T15:15:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "Pending_Compliance_Approval",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-02T15:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Compliance approval granted for SAP order 8000678901. Authorizing Enterprise tier provisioning with HIPAA features enabled.",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Approved",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T15:45:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "Compliance_Approved",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T16:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "Provisioning_In_Progress",
+        "tier_upgrade": "Professional_to_Enterprise",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T16:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "Provisioning_Complete",
+        "new_tier": "Enterprise",
+        "features_enabled": "HIPAA_Compliance_Advanced_Security",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Order_Step_Activated",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T17:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000005",
+        "status": "Service_Activated",
+        "activation_date": "2026-06-02",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-02T17:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "completed",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "resolution_code": "Upgrade_Completed_Compliance_Verified",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
+      }
+    },
+    {
+      "name": "Account_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-02T17:20:00Z",
+      "data": {
+        "AccountId": "ACC-33221",
+        "AccountName": "MediHealth Systems",
+        "Current_Tier": "Enterprise",
+        "SAP_Order_Number": "8000678901",
+        "Upgrade_Date": "2026-06-02",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@medihealth.com"
       }
     }
   ]

@@ -1,58 +1,279 @@
 {
-  "customer": "Marcus Chen",
-  "journey_summary": "Marcus Chen is disputing unexpected subscription charges that appeared after his company downgraded their enterprise plan, causing budget overruns.",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from a financial services firm requests an urgent account downgrade due to budget constraints, triggering a complex workflow across Salesforce opportunity modification, SAP contract changes, CXone retention conversation, and ServiceNow change management process.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Opportunity_Stage_Review",
       "platform": "Salesforce",
-      "timestamp": "2026-04-18T10:15:00Z",
+      "timestamp": "2026-04-20T09:00:00Z",
       "data": {
-        "OppId": "OPP-778899",
-        "Stage": "Contract-Modified",
+        "OppId": "OPP-99887",
+        "Stage": "Contract_Review",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "m.chen@globalretail.co.uk"
+        "customerEmail": "priya.sharma@finservices-corp.com"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-04-18T11:00:00Z",
+      "name": "Opportunity_Stage_Modification_Request",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T10:00:00Z",
       "data": {
-        "VBELN": "8000223344",
-        "KUNNR": "0001000011",
+        "OppId": "OPP-99887",
+        "Stage": "Modification_Requested",
+        "modification_type": "Downgrade",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "m.chen@globalretail.co.uk",
-        "NETWR": "12500.00",
-        "WAERK": "GBP"
+        "customerEmail": "priya.sharma@finservices-corp.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-22T09:30:00Z",
+      "timestamp": "2026-04-20T10:30:00Z",
       "data": {
-        "transcript_id": "TXN_50000011_1713776400",
-        "contact_id": "50000011",
+        "transcript_id": "TXN_PRIYA_001",
         "customer_id": "CUST0012",
-        "customer_email": "m.chen@globalretail.co.uk",
-        "transcript_text": "Marcus: I'm looking at invoice 8000223344 and I'm very confused. We downgraded from Enterprise to Professional tier on April 18th, but we're being charged for both tiers this month. The Salesforce account shows the downgrade was processed, but SAP is billing us £12,500 instead of the agreed £4,200. I need a corrected invoice and refund immediately."
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-22T09:50:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:32:00Z",
       "data": {
-        "incident_number": "INC010203",
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "transcript_id": "TXN_PRIYA_002",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "m.chen@globalretail.co.uk",
-        "urgencyScore": 7,
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "Priya: Hello, I need to discuss downgrading our Enterprise plan to Professional. We're facing budget cuts this quarter and need to reduce our software expenses."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:35:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_003",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "Agent: I understand, Priya. Before we proceed with the downgrade, I'd like to understand your current usage. Are there specific features you're not using that we could optimize instead?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:38:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_004",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "Priya: We're using most features, but we can live without the advanced analytics module. The Professional tier should cover our core needs. This decision is final - it's coming from our CFO."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:42:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_005",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "Agent: I completely understand. Let me process this downgrade for you. I'll create a change request and you should see the updated contract within 24 hours. You'll receive a prorated credit for the remaining Enterprise period."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T10:45:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_006",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@finservices-corp.com",
+        "transcript_text": "Priya: Perfect. Thank you for making this smooth. We appreciate the flexibility."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T10:50:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "active",
+        "urgencyScore": 6,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "category": "Account_Modification_Downgrade",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T11:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "active",
+        "urgencyScore": 6,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "assigned_to": "Account_Management_Team",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Downgrade_Approved",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T11:30:00Z",
+      "data": {
+        "OppId": "OPP-99887",
+        "Stage": "Downgrade_Approved",
+        "new_tier": "Professional",
+        "previous_tier": "Enterprise",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T12:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
         "status": "pending",
-        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+        "urgencyScore": 6,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Downgrade approved in Salesforce. Initiating SAP contract modification and credit calculation.",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Contract_Modification",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T12:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000011",
+        "status": "Contract_Modification_In_Progress",
+        "modification_type": "Tier_Downgrade",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Credit_Calculation",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T13:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000011",
+        "status": "Credit_Calculation_Complete",
+        "credit_amount": 15000,
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Contract_Updated",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T13:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000011",
+        "status": "Contract_Updated",
+        "new_contract_value": 60000,
+        "previous_contract_value": 120000,
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T14:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "pending",
+        "urgencyScore": 6,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "SAP contract updated successfully. New annual value: $60,000. Prorated credit of $15,000 applied. Updating service entitlements.",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Service_Reconfiguration",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T14:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000011",
+        "status": "Service_Reconfiguration_In_Progress",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Service_Active",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T15:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000011",
+        "status": "Service_Active_Professional_Tier",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T15:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "completed",
+        "urgencyScore": 6,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "resolution_code": "Downgrade_Complete_Credit_Applied",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
+      }
+    },
+    {
+      "name": "Opportunity_Closed_Modified",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T15:30:00Z",
+      "data": {
+        "OppId": "OPP-99887",
+        "Stage": "Closed-Modified",
+        "final_tier": "Professional",
+        "annual_value": 60000,
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@finservices-corp.com"
       }
     }
   ]

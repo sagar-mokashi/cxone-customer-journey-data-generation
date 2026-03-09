@@ -1,58 +1,325 @@
 {
   "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma is requesting an urgent refund for duplicate charges that appeared on her company's invoice after a subscription tier upgrade was processed incorrectly.",
+  "journey_summary": "Priya Sharma from FinanceHub Solutions requests an urgent subscription modification to add additional user licenses mid-contract, leading to a complex approval workflow across Salesforce, SAP order amendments, CXone consultation, and ServiceNow change management process.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Account_Review",
       "platform": "Salesforce",
-      "timestamp": "2024-03-12T10:00:00Z",
+      "timestamp": "2026-04-01T10:00:00Z",
       "data": {
-        "OppId": "OPP-332109",
-        "Stage": "Closed-Won",
+        "AccountId": "ACC-99887",
+        "Status": "Active_Customer",
+        "Current_Tier": "Professional",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@healthtech.in"
+        "customerEmail": "priya.sharma@financehub.io"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2024-03-12T11:30:00Z",
-      "data": {
-        "VBELN": "8000345678",
-        "KUNNR": "0001000002",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "priya.sharma@healthtech.in",
-        "NETWR": "18900.00",
-        "WAERK": "USD"
-      }
-    },
-    {
-      "name": "Transcript",
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2024-03-18T13:45:00Z",
+      "timestamp": "2026-04-01T10:30:00Z",
       "data": {
-        "transcript_id": "TXN_50000002_1710770700",
-        "contact_id": "50000002",
+        "transcript_id": "TXN_INIT_PS001",
         "customer_id": "CUST0003",
-        "customer_email": "priya.sharma@healthtech.in",
-        "transcript_text": "Priya: I upgraded our subscription to Enterprise tier last week, but I'm seeing double charges on invoice 8000345678. We were charged $18,900 for the upgrade AND $12,600 for the old Professional tier. I need a refund of $12,600 processed immediately."
+        "contact_id": "50000002",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2024-03-18T14:00:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-01T10:32:00Z",
       "data": {
-        "incident_number": "INC011234",
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "transcript_id": "TXN_MSG_PS002",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@healthtech.in",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "Priya: Hello, we need to add 50 additional user licenses to our Professional plan immediately. Our team has grown faster than expected and we're hitting our license limit."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-01T10:35:00Z",
+      "data": {
+        "transcript_id": "TXN_MSG_PS003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "Agent: Congratulations on the growth, Priya! I can definitely help with that. Let me pull up your current contract and calculate the prorated cost for the additional licenses."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-01T10:40:00Z",
+      "data": {
+        "transcript_id": "TXN_MSG_PS004",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "Agent: Your current contract runs through December 2026. Adding 50 licenses will cost $18,750 prorated for the remaining 9 months. I'll create an amendment opportunity in our system."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-01T10:42:00Z",
+      "data": {
+        "transcript_id": "TXN_MSG_PS005",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "Priya: That works for our budget. Please proceed. How quickly can the licenses be activated?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-01T10:45:00Z",
+      "data": {
+        "transcript_id": "TXN_MSG_PS006",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "priya.sharma@financehub.io",
+        "transcript_text": "Agent: Once approved, typically within 4-6 hours. I'll mark this as urgent and keep you updated throughout the process."
+      }
+    },
+    {
+      "name": "Opportunity_Amendment_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T10:50:00Z",
+      "data": {
+        "OppId": "OPP-AMD-44521",
+        "Stage": "Amendment_Requested",
+        "Amount": 18750,
+        "Amendment_Type": "License_Addition",
+        "Parent_Opportunity": "OPP-ORIG-88776",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Opportunity_Amendment_Approval",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T11:15:00Z",
+      "data": {
+        "OppId": "OPP-AMD-44521",
+        "Stage": "Approval_Pending",
+        "Amount": 18750,
+        "Approver": "Sales_Manager",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Opportunity_Amendment_Approved",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T11:45:00Z",
+      "data": {
+        "OppId": "OPP-AMD-44521",
+        "Stage": "Approved",
+        "Amount": 18750,
+        "Approved_By": "M.Johnson",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Opportunity_Amendment_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T12:00:00Z",
+      "data": {
+        "OppId": "OPP-AMD-44521",
+        "Stage": "Closed-Won",
+        "Amount": 18750,
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Order_Amendment_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T12:10:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "status": "Amendment_In_Creation",
+        "order_type": "License_Addition",
+        "parent_order": "9000112233",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Order_Amendment_Validation",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T12:20:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "status": "Validation_In_Progress",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Order_Amendment_Validated",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T12:35:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "status": "Validation_Passed",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-01T12:40:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "active",
         "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "category": "License_Provisioning",
+        "change_type": "Standard",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-01T12:45:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "active",
+        "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "assigned_to": "License_Provisioning_Team",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-01T13:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
         "status": "pending",
-        "sys_id": "3c4d5e6f7a8b9012c3d4e5f6a7b89012"
+        "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Provisioning 50 additional Professional licenses for FinanceHub Solutions. Updating license pool and user allocation limits.",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Order_Amendment_Provisioning",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T13:30:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "status": "Provisioning_In_Progress",
+        "licenses_added": 50,
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Order_Amendment_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T14:00:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "status": "Provisioning_Complete",
+        "total_licenses": 150,
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Invoice_Generated",
+      "platform": "SAP",
+      "timestamp": "2026-04-01T14:15:00Z",
+      "data": {
+        "VBELN": "9000778521",
+        "KUNNR": "0001000002",
+        "invoice_number": "INV-2026-1521",
+        "status": "Invoice_Generated",
+        "amount": 18750,
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-01T14:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "pending",
+        "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "License provisioning complete. Customer now has 150 total Professional licenses. Invoice INV-2026-1521 generated for $18,750.",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-01T14:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-556677",
+        "status": "completed",
+        "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "resolution_code": "License_Addition_Successful",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
+      }
+    },
+    {
+      "name": "Account_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T14:35:00Z",
+      "data": {
+        "AccountId": "ACC-99887",
+        "Status": "Active_Customer",
+        "Current_Tier": "Professional",
+        "Total_Licenses": 150,
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "priya.sharma@financehub.io"
       }
     }
   ]

@@ -1,58 +1,303 @@
 {
-  "customer": "Elena Martinez",
-  "journey_summary": "Elena Martinez is escalating a critical system integration failure between SAP and Salesforce that is blocking month-end financial reporting for her manufacturing company.",
+  "customer": "James Okonkwo",
+  "journey_summary": "James Okonkwo from a manufacturing company experiences a critical system integration failure where SAP order data is not syncing to their internal systems, requiring urgent technical support through CXone and a comprehensive ServiceNow incident lifecycle.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T08:30:00Z",
+      "timestamp": "2026-04-15T06:00:00Z",
       "data": {
-        "OppId": "OPP-445566",
+        "LeadId": "LD-88776",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T08:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Proposal_Submitted",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T10:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T14:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
         "Stage": "Closed-Won",
+        "Amount": 125000,
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "elena.martinez@techmanufacturing.com"
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-15T09:45:00Z",
+      "timestamp": "2026-04-15T14:30:00Z",
       "data": {
-        "VBELN": "8000112233",
+        "VBELN": "8000567890",
         "KUNNR": "0001000010",
+        "status": "In_Creation",
+        "order_type": "Enterprise_Integration_Package",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "elena.martinez@techmanufacturing.com",
-        "NETWR": "45000.00",
-        "WAERK": "USD"
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T15:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Started",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T15:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Provisioning_In_Progress",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Order_Step_Integration_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T16:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Integration_Failure_API_Timeout",
+        "error_code": "API_SYNC_ERROR_500",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-16T14:20:00Z",
+      "timestamp": "2026-04-16T07:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000010_1713279600",
-        "contact_id": "50000010",
+        "transcript_id": "TXN_JAMES_001",
         "customer_id": "CUST0011",
-        "customer_email": "elena.martinez@techmanufacturing.com",
-        "transcript_text": "Elena: We have a critical issue! Our SAP order 8000112233 is not syncing with Salesforce. Our finance team cannot reconcile accounts for month-end close. This is blocking our entire reporting process and we need this resolved within 4 hours!"
+        "contact_id": "50000010",
+        "customer_email": "j.okonkwo@manufacturing-global.com",
+        "transcript_text": "System Event: James Okonkwo initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-16T14:35:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T07:02:00Z",
       "data": {
-        "incident_number": "INC009988",
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "transcript_id": "TXN_JAMES_002",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "elena.martinez@techmanufacturing.com",
-        "urgencyScore": 10,
+        "customer_email": "j.okonkwo@manufacturing-global.com",
+        "transcript_text": "James: Urgent - Our SAP order 8000567890 shows an integration failure. We need this system live by tomorrow for our production line. This is critical."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T07:05:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "j.okonkwo@manufacturing-global.com",
+        "transcript_text": "Agent: I understand the urgency, James. I can see the API timeout error on order 8000567890. This requires our integration engineering team. I'm escalating this to Priority 1 immediately."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T07:08:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "j.okonkwo@manufacturing-global.com",
+        "transcript_text": "James: Thank you. We have 50 workers waiting on this system. Please keep me updated every hour."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T07:10:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "j.okonkwo@manufacturing-global.com",
+        "transcript_text": "Agent: Absolutely. You'll receive hourly updates. Our senior integration engineer will be assigned within 15 minutes."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T07:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
         "status": "active",
-        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "category": "Integration_Failure_Critical",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T07:20:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "assigned_to": "Senior_Integration_Engineer_Team",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T08:00:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Root cause identified: API gateway timeout due to increased payload size. Implementing connection pool optimization and retry logic.",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T09:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Configuration changes deployed to production. Initiating manual retry of order 8000567890 provisioning.",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Retry",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T09:45:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Provisioning_Retry_In_Progress",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Success",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T10:15:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Provisioning_Complete",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T10:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Provisioning successful. System integration verified. Running end-to-end tests with customer environment.",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T11:00:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-112233",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "resolution_code": "Integration_Fixed_System_Live",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
+      }
+    },
+    {
+      "name": "Order_Step_Activated",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T11:15:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000010",
+        "status": "Active_In_Production",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "j.okonkwo@manufacturing-global.com"
       }
     }
   ]

@@ -1,58 +1,289 @@
 {
-  "customer": "Elena Martinez",
-  "journey_summary": "Elena Martinez is reporting a critical system integration failure between SAP and their internal systems, causing order processing delays",
+  "customer": "James Okonkwo",
+  "journey_summary": "James Okonkwo from GlobalMed Solutions experiences a critical system integration failure preventing access to newly purchased enterprise software, requiring urgent technical intervention across multiple platforms with escalation to engineering teams.",
   "journey_events": [
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-04-15T08:30:00Z",
-      "data": {
-        "VBELN": "8000112025",
-        "KUNNR": "0001000025",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customerEmail": "elena.martinez@techcorp.com",
-        "NETWR": "45000.00",
-        "WAERK": "USD"
-      }
-    },
-    {
-      "name": "Transcript",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T14:20:00Z",
-      "data": {
-        "transcript_id": "TXN_50000025_1713191220",
-        "contact_id": "50000025",
-        "customer_id": "CUST0026",
-        "customer_email": "elena.martinez@techcorp.com",
-        "transcript_text": "Elena: We placed order 8000112025 this morning, but our SAP integration is throwing sync errors. None of our downstream systems are receiving the order data. This is blocking our entire fulfillment pipeline!"
-      }
-    },
-    {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-15T14:35:00Z",
-      "data": {
-        "incident_number": "INC008825",
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customerEmail": "elena.martinez@techcorp.com",
-        "urgencyScore": 10,
-        "status": "active",
-        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
-      }
-    },
-    {
-      "name": "Opportunity",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T15:00:00Z",
+      "timestamp": "2026-04-18T07:00:00Z",
       "data": {
-        "OppId": "006T000001AbCd025",
-        "Stage": "Escalation-Review",
+        "LeadId": "LD-88776",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "elena.martinez@techcorp.com"
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-19T10:00:00Z",
+      "data": {
+        "OppId": "OPP-55432",
+        "Stage": "Discovery",
+        "Product": "Enterprise Integration Suite",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T13:00:00Z",
+      "data": {
+        "OppId": "OPP-55432",
+        "Stage": "Negotiation",
+        "Amount": 125000,
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-25T16:00:00Z",
+      "data": {
+        "OppId": "OPP-55432",
+        "Stage": "Closed-Won",
+        "Amount": 125000,
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T16:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000025",
+        "status": "In_Creation",
+        "order_type": "Software_License",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T17:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000025",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-26T08:00:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000025",
+        "status": "Error_Integration_Sync_Failed",
+        "error_code": "ERR_API_TIMEOUT",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T09:15:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_001",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "System Event: James Okonkwo initiated chat."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T09:17:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_002",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "James: We purchased the Enterprise Integration Suite yesterday, but I cannot access the system. Our team needs this operational TODAY for a critical project launch."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T09:20:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "Agent: I understand the urgency, Mr. Okonkwo. I'm seeing order 8000678901 has a provisioning error. Let me escalate this to our technical team immediately."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T09:25:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "short_description": "Critical - Integration Provisioning Failure",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T09:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "assigned_to": "Integration_Engineering_Team",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T10:00:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "James: Any update? We have 15 developers waiting to start work. This is costing us thousands per hour in delays."
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T10:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Root cause identified: API gateway timeout during license key generation. Manually triggering provisioning workflow.",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Order_Step_Manual_Intervention",
+      "platform": "SAP",
+      "timestamp": "2026-04-26T10:30:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000025",
+        "status": "Manual_Provisioning_In_Progress",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T11:00:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "Agent: Good news, Mr. Okonkwo. Our engineering team has manually triggered the provisioning. Your system should be accessible within 15 minutes."
+      }
+    },
+    {
+      "name": "Order_Step_Provisioned",
+      "platform": "SAP",
+      "timestamp": "2026-04-26T11:15:00Z",
+      "data": {
+        "VBELN": "8000678901",
+        "KUNNR": "0001000025",
+        "status": "Provisioned_Active",
+        "license_key": "GMED-ENT-2026-8901",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-26T11:20:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_006",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "j.okonkwo@globalmed.com",
+        "transcript_text": "James: Confirmed - we're in! Thank you for the rapid response. Please investigate why this happened to prevent future issues."
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T11:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "System provisioned successfully. Creating problem ticket for API gateway timeout investigation.",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-26T12:00:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "resolution_code": "Manual_Provisioning_Success",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-26T12:30:00Z",
+      "data": {
+        "OppId": "OPP-55432",
+        "Stage": "Closed-Won",
+        "Notes": "Critical provisioning issue resolved - customer satisfied with response time",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "j.okonkwo@globalmed.com"
       }
     }
   ]

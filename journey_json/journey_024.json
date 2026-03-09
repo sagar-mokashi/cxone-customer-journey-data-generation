@@ -1,58 +1,282 @@
 {
-  "customer": "Thomas Bergmann",
-  "journey_summary": "Thomas Bergmann is requesting an urgent data export for compliance audit purposes, requiring consolidated data from SAP, Salesforce, and ServiceNow systems.",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from a financial services firm requests an urgent subscription upgrade but encounters access permission conflicts across systems, requiring coordinated resolution through Salesforce account management, SAP provisioning, CXone support, and ServiceNow access control.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-23T09:00:00Z",
+      "timestamp": "2026-03-15T07:00:00Z",
       "data": {
-        "OppId": "OPP-445678",
-        "Stage": "Active-Customer",
+        "LeadId": "LD-6624",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "t.bergmann@alphafinanz.de"
+        "customerEmail": "priya.sharma@financialservices.in"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-16T09:00:00Z",
+      "data": {
+        "OppId": "OPP-3324",
+        "Stage": "Proposal",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T13:00:00Z",
+      "data": {
+        "OppId": "OPP-3324",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-23T09:30:00Z",
+      "timestamp": "2026-03-18T13:30:00Z",
       "data": {
-        "VBELN": "8000789054",
+        "VBELN": "8000678923",
         "KUNNR": "0001000023",
+        "status": "In_Creation",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "t.bergmann@alphafinanz.de",
-        "NETWR": "67800.00",
-        "WAERK": "EUR"
+        "customerEmail": "priya.sharma@financialservices.in"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-03-18T14:00:00Z",
+      "data": {
+        "VBELN": "8000678923",
+        "KUNNR": "0001000023",
+        "status": "Released",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Started",
+      "platform": "SAP",
+      "timestamp": "2026-03-18T15:00:00Z",
+      "data": {
+        "VBELN": "8000678923",
+        "KUNNR": "0001000023",
+        "status": "Provisioning_In_Progress",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-23T13:15:00Z",
+      "timestamp": "2026-03-19T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000023_1713880500",
-        "contact_id": "50000023",
+        "transcript_id": "TXN_PRIYA_201",
         "customer_id": "CUST0024",
-        "customer_email": "t.bergmann@alphafinanz.de",
-        "transcript_text": "Thomas: We have a GDPR compliance audit starting next week. I need a complete data export of all our transactions, including SAP order 8000789054, all Salesforce account history, and all ServiceNow tickets from the past 24 months. This is legally required and time-sensitive."
+        "contact_id": "50000023",
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-23T13:30:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-03-19T08:02:00Z",
       "data": {
-        "incident_number": "INC010789",
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "transcript_id": "TXN_PRIYA_202",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "t.bergmann@alphafinanz.de",
-        "urgencyScore": 8,
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "Priya: Good morning. We upgraded to the Premium tier yesterday, but I'm getting access denied errors when trying to use the advanced analytics module. Can you help?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-03-19T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_203",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "Agent: Hello Priya, let me check your account. I can see your order 8000678923 is in provisioning status. The access permissions should have been updated automatically. Let me investigate this."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-03-19T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_204",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "Priya: This is time-sensitive. We have a client presentation at 2 PM today and need access to the analytics dashboard. Is there a way to expedite this?"
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-19T08:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990023",
         "status": "active",
-        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-19T08:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990023",
+        "status": "active",
+        "urgencyScore": 8,
+        "assigned_to": "Access_Management_Team",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-19T09:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990023",
+        "status": "pending",
+        "urgencyScore": 8,
+        "work_note": "Issue identified: Role conflict in identity management system. Customer has both Standard and Premium roles assigned, causing permission denial. Removing legacy Standard role.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-03-19T09:15:00Z",
+      "data": {
+        "VBELN": "8000678923",
+        "KUNNR": "0001000023",
+        "status": "Provisioning_Error_Role_Conflict",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-19T09:45:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990023",
+        "status": "pending",
+        "urgencyScore": 8,
+        "work_note": "Legacy role removed. Triggering SAP provisioning retry with clean Premium role assignment.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Retry",
+      "platform": "SAP",
+      "timestamp": "2026-03-19T10:00:00Z",
+      "data": {
+        "VBELN": "8000678923",
+        "KUNNR": "0001000023",
+        "status": "Provisioning_Retry_Initiated",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-03-19T10:30:00Z",
+      "data": {
+        "VBELN": "8000678923",
+        "KUNNR": "0001000023",
+        "status": "Provisioning_Complete",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-03-19T10:45:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_205",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "Agent: Great news, Priya! The access issue has been resolved. You should now have full access to the Premium analytics module. Can you try logging in again?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-03-19T10:48:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_206",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customer_email": "priya.sharma@financialservices.in",
+        "transcript_text": "Priya: Perfect! I can access everything now. Thank you for the quick resolution. This will definitely help with our presentation today."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-03-19T11:00:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990023",
+        "status": "completed",
+        "urgencyScore": 8,
+        "resolution_code": "Role_Conflict_Resolved_Access_Granted",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Active",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-19T11:30:00Z",
+      "data": {
+        "OppId": "OPP-3324",
+        "Stage": "Active_Customer",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "priya.sharma@financialservices.in"
       }
     }
   ]

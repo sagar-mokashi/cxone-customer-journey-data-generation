@@ -1,58 +1,145 @@
-sample_customer_journey_data2 = {
-    "customer": "Jordan Lee",
-    "journey_events": [
-      {
-        "name": "AccountUpdate",
-        "platform": "Salesforce",
-        "timestamp": "2026-03-02T09:00:00Z",
-        "data": {
-          "OppId": "OPP-556677",
-          "Stage": "Closed-Won",
-          "customer_id": "CUST2233",
-          "contact_id": "99887766",
-          "customerEmail": "j.lee@global.org"
-        }
-      },
-      {
-        "name": "SalesOrder",
-        "platform": "SAP",
-        "timestamp": "2026-03-02T10:00:00Z",
-        "data": {
-          "VBELN": "80007722",
-          "KUNNR": "1092837465",
-          "customer_id": "CUST2233",
-          "contact_id": "99887766",
-          "customerEmail": "j.lee@global.org",
-          "NETWR": "1200.00",
-          "WAERK": "USD"
-        }
-      },
-      {
-        "name": "Transcript",
-        "platform": "CXone",
-        "timestamp": "2026-03-02T11:00:00Z",
-        "data": {
-          "transcript_id": "TXN_JORDAN_02",
-          "contact_id": "99887766",
-          "customer_id": "CUST2233",
-          "customer_email": "j.lee@global.org",
-          "transcript_text": "Jordan: I'm looking at invoice 80007722. It doesn't include the 15% discount we just negotiated in our latest Salesforce contract. Can you fix the total?"
-        }
-      },
-      {
-        "name": "ServiceRequest",
-        "platform": "ServiceNow",
-        "timestamp": "2026-03-02T11:20:00Z",
-        "data": {
-          "incident_number": "INC003344",
-          "requestId": "req-11-22-33",
-          "customer_id": "CUST2233",
-          "contact_id": "99887766",
-          "customerEmail": "j.lee@global.org",
-          "urgencyScore": 5,
-          "status": "active",
-          "sys_id": "ff00ee11dd22cc33bb44aa5566778899"
-        }
-      }
-    ]
+sample_customer_journey_data2 ={
+	"customer": "Sam Taylor",
+	"journey_summary": "Phase 2: Comprehensive granular journey starting with a Salesforce tier upgrade, leading to SAP provisioning, a CXone verification chat, and a ServiceNow technical configuration lifecycle.",
+	"journey_events": [
+		{
+			"name": "Lead_Converted",
+			"platform": "Salesforce",
+			"timestamp": "2026-03-04T08:00:00Z",
+			"data": {
+				"LeadId": "LD-5544",
+				"ConvertedStatus": "Qualified",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "Opportunity_Stage_Negotiation",
+			"platform": "Salesforce",
+			"timestamp": "2026-03-04T09:30:00Z",
+			"data": {
+				"OppId": "OPP-001",
+				"Stage": "Negotiation",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "Opportunity_Won",
+			"platform": "Salesforce",
+			"timestamp": "2026-03-04T10:00:00Z",
+			"data": {
+				"OppId": "OPP-001",
+				"Stage": "Closed-Won",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "Order_Step_Created",
+			"platform": "SAP",
+			"timestamp": "2026-03-04T10:15:00Z",
+			"data": {
+				"VBELN": "9000551",
+				"status": "In_Creation",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "Order_Step_Provisioning_Failed",
+			"platform": "SAP",
+			"timestamp": "2026-03-04T10:45:00Z",
+			"data": {
+				"VBELN": "9000551",
+				"status": "Error_Service_Not_Active",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "ContactInitiated",
+			"platform": "CXone",
+			"timestamp": "2026-03-04T11:00:00Z",
+			"data": {
+				"transcript_id": "TXN_SAM_101",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customer_email": "s.taylor@enterprise.io",
+				"transcript_text": "System Event: Sam Taylor initiated chat."
+			}
+		},
+		{
+			"name": "TranscriptSegment",
+			"platform": "CXone",
+			"timestamp": "2026-03-04T11:05:00Z",
+			"data": {
+				"transcript_id": "TXN_SAM_102",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customer_email": "s.taylor@enterprise.io",
+				"transcript_text": "Sam: We just upgraded to the Enterprise tier in Salesforce, but my SAP order 9000551 shows a provisioning error. Can you help?"
+			}
+		},
+		{
+			"name": "ServiceRequest_Created",
+			"platform": "ServiceNow",
+			"timestamp": "2026-03-04T11:15:00Z",
+			"data": {
+				"incident_number": "INC-445566",
+				"status": "New",
+				"urgencyScore": 8,
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "ServiceRequest_Assigned",
+			"platform": "ServiceNow",
+			"timestamp": "2026-03-04T11:20:00Z",
+			"data": {
+				"incident_number": "INC-445566",
+				"status": "Assigned",
+				"urgencyScore": 8,
+				"assigned_to": "Cloud_Ops_Team",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "ServiceRequest_WorkNote",
+			"platform": "ServiceNow",
+			"timestamp": "2026-03-04T11:45:00Z",
+			"data": {
+				"incident_number": "INC-445566",
+				"status": "Work_in_Progress",
+				"urgencyScore": 8,
+				"work_note": "Manually triggering SAP provisioning sync for OPP-001. Service is now active.",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		},
+		{
+			"name": "ServiceRequest_Resolved",
+			"platform": "ServiceNow",
+			"timestamp": "2026-03-04T12:00:00Z",
+			"data": {
+				"incident_number": "INC-445566",
+				"status": "Resolved",
+				"urgencyScore": 8,
+				"resolution_code": "Manual_Sync_Success",
+				"customer_id": "CUST-707",
+				"contact_id": "CNT-889900",
+				"customerEmail": "s.taylor@enterprise.io"
+			}
+		}
+	]
 }

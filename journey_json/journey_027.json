@@ -1,58 +1,300 @@
 {
-  "customer": "Marcus Chen",
-  "journey_summary": "Marcus Chen is disputing unexpected subscription charges and requesting a refund after downgrading his enterprise plan",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from FinanceHub Corp requests an urgent subscription upgrade to premium tier but encounters compliance verification delays, requiring coordination between sales, legal, and technical teams across multiple platforms.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-18T09:15:00Z",
+      "timestamp": "2026-04-28T08:00:00Z",
       "data": {
-        "OppId": "006T000001XyZ0027",
-        "Stage": "Contract-Modified",
+        "LeadId": "LD-99887",
+        "Status": "New",
+        "Source": "Inbound_Request",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "m.chen@globalventures.io"
+        "customerEmail": "priya.sharma@financehub.com"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-04-18T10:00:00Z",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T09:30:00Z",
       "data": {
-        "VBELN": "8000223026",
-        "KUNNR": "0001000026",
+        "LeadId": "LD-99887",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "m.chen@globalventures.io",
-        "NETWR": "12500.00",
-        "WAERK": "USD"
+        "customerEmail": "priya.sharma@financehub.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Opportunity_Stage_Qualification",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T10:00:00Z",
+      "data": {
+        "OppId": "OPP-66543",
+        "Stage": "Qualification",
+        "Product": "Premium Compliance Suite",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-20T11:45:00Z",
+      "timestamp": "2026-04-28T11:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000026_1713613500",
-        "contact_id": "50000026",
+        "transcript_id": "TXN_PRIYA_001",
         "customer_id": "CUST0027",
-        "customer_email": "m.chen@globalventures.io",
-        "transcript_text": "Marcus: I downgraded from Enterprise to Professional on April 18th, but I was just charged $12,500 for the full Enterprise plan in invoice 8000223026. According to my Salesforce account manager, the new rate should be $4,500. I need this corrected and refunded immediately."
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T12:00:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-28T11:02:00Z",
       "data": {
-        "incident_number": "INC009926",
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "transcript_id": "TXN_PRIYA_002",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "m.chen@globalventures.io",
-        "urgencyScore": 7,
-        "status": "pending",
-        "sys_id": "2b3c4d5e6f7a8901b2c3d4e5f6a78901"
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Priya: We need to upgrade from Standard to Premium tier immediately. We have a regulatory audit starting next week and need the advanced compliance features."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-28T11:05:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_003",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Agent: I understand the urgency, Ms. Sharma. The Premium tier requires additional compliance verification due to financial services regulations. Let me start that process right away."
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T11:15:00Z",
+      "data": {
+        "OppId": "OPP-66543",
+        "Stage": "Negotiation",
+        "Amount": 85000,
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-28T11:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "short_description": "Premium Upgrade - Compliance Verification Required",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-28T11:25:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "assigned_to": "Compliance_Verification_Team",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-28T14:00:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_004",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Priya: I received an email about compliance verification. How long will this take? We're under extreme time pressure."
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-28T14:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Compliance documents received. Initiating expedited review due to customer audit timeline.",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-29T09:00:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_005",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Agent: Good morning, Ms. Sharma. Your compliance verification has been approved. We're now processing your upgrade to Premium tier."
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-29T09:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "work_note": "Compliance approved. Triggering SAP order creation for Premium tier upgrade.",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-29T09:30:00Z",
+      "data": {
+        "OppId": "OPP-66543",
+        "Stage": "Closed-Won",
+        "Amount": 85000,
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-29T10:00:00Z",
+      "data": {
+        "VBELN": "8000789012",
+        "KUNNR": "0001000026",
+        "status": "In_Creation",
+        "order_type": "Subscription_Upgrade",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-29T10:30:00Z",
+      "data": {
+        "VBELN": "8000789012",
+        "KUNNR": "0001000026",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioned",
+      "platform": "SAP",
+      "timestamp": "2026-04-29T11:00:00Z",
+      "data": {
+        "VBELN": "8000789012",
+        "KUNNR": "0001000026",
+        "status": "Provisioned_Active",
+        "tier": "Premium_Compliance",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-29T11:15:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_006",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Agent: Ms. Sharma, your Premium tier upgrade is complete. All advanced compliance features are now active in your account."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-29T11:18:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_007",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customer_email": "priya.sharma@financehub.com",
+        "transcript_text": "Priya: Excellent! I can see all the new features. Thank you for expediting this - you've saved us from a potential audit issue."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-29T11:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-556677",
+        "status": "completed",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "resolution_code": "Upgrade_Completed_Compliance_Verified",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Order_Step_Completed",
+      "platform": "SAP",
+      "timestamp": "2026-04-29T12:00:00Z",
+      "data": {
+        "VBELN": "8000789012",
+        "KUNNR": "0001000026",
+        "status": "Order_Completed",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-29T12:30:00Z",
+      "data": {
+        "OppId": "OPP-66543",
+        "Stage": "Closed-Won",
+        "Notes": "Expedited compliance verification and upgrade completed successfully",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "priya.sharma@financehub.com"
       }
     }
   ]

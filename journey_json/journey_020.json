@@ -1,58 +1,313 @@
 {
-  "customer": "Elena Volkov",
-  "journey_summary": "Elena Volkov is requesting an urgent data export for compliance audit after discovering discrepancies between Salesforce records and SAP financial data.",
+  "customer": "James Patterson",
+  "journey_summary": "James Patterson from GlobalRetail Inc experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing order fulfillment delays and requiring emergency technical intervention.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Opportunity_Stage_Qualification",
       "platform": "Salesforce",
-      "timestamp": "2026-04-26T09:00:00Z",
+      "timestamp": "2026-04-15T07:00:00Z",
       "data": {
-        "OppId": "OPP-889900",
-        "Stage": "Compliance-Review",
+        "OppId": "OPP-9432",
+        "Stage": "Qualification",
+        "Amount": 89500,
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "elena.volkov@eurofinance.de"
+        "customerEmail": "j.patterson@globalretail.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T10:30:00Z",
+      "data": {
+        "OppId": "OPP-9432",
+        "Stage": "Negotiation",
+        "Amount": 89500,
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T14:00:00Z",
+      "data": {
+        "OppId": "OPP-9432",
+        "Stage": "Closed-Won",
+        "Amount": 89500,
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Customer_Master_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-26T10:30:00Z",
+      "timestamp": "2026-04-15T14:15:00Z",
       "data": {
-        "VBELN": "8000889900",
         "KUNNR": "0001000019",
+        "NAME1": "GlobalRetail Inc",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "elena.volkov@eurofinance.de",
-        "NETWR": "156000.00",
-        "WAERK": "EUR"
+        "customerEmail": "j.patterson@globalretail.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T14:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "In_Creation",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T14:45:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "Sync_Error_Salesforce_Connection_Timeout",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Delivery_Block",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T15:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "Blocked_Integration_Failure",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-27T14:15:00Z",
+      "timestamp": "2026-04-16T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000019_1714227300",
-        "contact_id": "50000019",
+        "transcript_id": "TXN_JAMES_001",
         "customer_id": "CUST0020",
-        "customer_email": "elena.volkov@eurofinance.de",
-        "transcript_text": "Elena: We are undergoing a GDPR compliance audit and have discovered data inconsistencies between our Salesforce CRM records and SAP financial system. Specifically, order 8000889900 shows different customer data fields across platforms. We need a complete data export from both systems for Q1 2026, including all transaction logs and modification history. Our auditors require this by end of business tomorrow to avoid regulatory penalties."
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "System Event: James Patterson initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-27T14:30:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T08:02:00Z",
       "data": {
-        "incident_number": "INC011001",
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "transcript_id": "TXN_JAMES_002",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "elena.volkov@eurofinance.de",
-        "urgencyScore": 9,
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "James: We closed our deal yesterday (OPP-9432), but I'm not seeing any order confirmation or tracking information. What's the status?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "Agent: Let me check your order status in our system. I see order 8000567890 was created but shows a sync error with Salesforce."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "James: This is critical! We need this order fulfilled by end of week for our store rollout. Can you escalate this to your technical team immediately?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T08:10:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "Agent: Absolutely, James. I'm creating a high-priority incident for our integration team to resolve this sync issue right away."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T08:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
         "status": "active",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234"
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T08:20:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "assigned_to": "Integration_Engineering_Team",
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T09:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "work_note": "Investigating SAP-Salesforce middleware. API authentication token expired. Regenerating credentials and restarting sync service.",
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T10:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "work_note": "Sync service restarted. Manually triggering order 8000567890 sync with Salesforce OPP-9432. Monitoring for successful completion.",
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Success",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T10:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "Sync_Completed_Salesforce",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Block_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T10:45:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "Released_For_Delivery",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_In_Transit",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T11:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000019",
+        "status": "Goods_Issued_In_Transit",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T11:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "work_note": "Order successfully synced and released for delivery. Implementing automated token refresh to prevent future authentication failures.",
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-16T11:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "completed",
+        "urgencyScore": 10,
+        "resolution_code": "Integration_Fixed_Order_Released",
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "j.patterson@globalretail.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T11:35:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_006",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "Agent: Great news, James! The integration issue has been resolved. Your order 8000567890 is now in transit and should arrive by Thursday."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-16T11:37:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_007",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "j.patterson@globalretail.com",
+        "transcript_text": "James: Excellent! Thank you for the quick turnaround. That timeline works perfectly for our rollout schedule."
       }
     }
   ]

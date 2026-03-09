@@ -38,7 +38,8 @@ Role:
 
 Objective: 
 - Generate {journeys_per_batch} UNIQUE customer journeys with diverse scenarios (Batch {batch_num}).
-- Each journey must consist of three interconnected events across different platforms: CXone (Chat Transcripts) and combination of [SAP (ERP), CRM (Salesforce), and ServiceNow (ITSM)].
+- Each journey must consist of GRANULAR interconnected events across different platforms: CXone (Chat Transcripts) and combination of [SAP (ERP), CRM (Salesforce), and ServiceNow (ITSM)].
+- PHASE 2: Include multiple events per platform showing state transitions and business process flows (e.g., Salesforce: Lead → Opportunity → Won; SAP: Order Created → Status Changes; ServiceNow: Incident lifecycle).
 
 CRITICAL - UNIQUE ID REQUIREMENTS:
 - EACH customer journey MUST have a UNIQUE customer_id from this list: {', '.join(customer_ids)}
@@ -70,10 +71,11 @@ You must follow this custom object schema for all ServiceNow ServiceRequest reco
 
 Platform Formatting Rules:
 
-SAP: Use 10-digit numeric strings for KUNNR (Customer Number) and VBELN (Sales Order).
-Salesforce (Reference): If generating IDs, use 18-character alphanumeric strings.
-CXone: Include transcript_id in format TXN_contactid_timestamp.
-Timestamps: Ensure events follow a logical chronological order (Purchase → Complaint → Ticket).
+SAP: Use 10-digit numeric strings for KUNNR (Customer Number) and VBELN (Sales Order). Include multiple order status events (e.g., In_Creation, Delivery_Block, Provisioning_Failed).
+Salesforce (Reference): Include multiple opportunity stage transitions (Lead_Converted, Opportunity_Stage_Negotiation, Opportunity_Won).
+CXone: Include ContactInitiated event plus multiple TranscriptSegment events with realistic conversation.
+ServiceNow: Include full incident lifecycle (New → Assigned → Work_in_Progress → Resolved).
+Timestamps: Ensure events follow a logical chronological order with realistic time gaps between platform events.
 
 Output Format:
 Return the data as a single JSON Array of objects. Each object should represent one complete customer journey.
@@ -98,6 +100,7 @@ MANDATORY Instructions:
 - ENSURE EVERY KUNNR in this batch is UNIQUE (no repeats)
 - Vary the customers' industries, company sizes, and geographic regions
 - Vary customer names, emails, and company names across all journeys
+- PHASE 2: Each journey should have 8-12+ events per platform showing realistic business processes (not just single events)
 - YOU MUST CREATE a combination of CXone and all 3 platforms (SAP, Salesforce, ServiceNow) in each journey
 - Focus on creating realistic and coherent narratives that could plausibly occur in a real customer journey
 - Ensure timestamps are realistic and in chronological order within each journey

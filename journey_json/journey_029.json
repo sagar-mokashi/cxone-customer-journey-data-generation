@@ -1,58 +1,262 @@
 {
-  "customer": "David O'Connor",
-  "journey_summary": "David O'Connor is requesting an audit report and data export for compliance purposes before his annual regulatory review",
+  "customer": "James O'Connor",
+  "journey_summary": "James O'Connor from a manufacturing company experiences a critical system integration failure where SAP order data is not syncing to Salesforce, causing visibility issues and requiring urgent technical intervention.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-28T10:00:00Z",
+      "timestamp": "2026-04-15T07:00:00Z",
       "data": {
-        "OppId": "006T000001LmN0029",
-        "Stage": "Compliance-Request",
+        "LeadId": "LD-99887",
+        "Status": "New",
+        "LeadSource": "Web",
         "customer_id": "CUST0029",
         "contact_id": "50000028",
-        "customerEmail": "david.oconnor@financialservices.eu"
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
       }
     },
     {
-      "name": "Transcript",
-      "platform": "CXone",
-      "timestamp": "2026-04-28T14:00:00Z",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T09:30:00Z",
       "data": {
-        "transcript_id": "TXN_50000028_1714315200",
-        "contact_id": "50000028",
+        "LeadId": "LD-99887",
+        "ConvertedStatus": "Qualified",
+        "AccountId": "ACC-55443",
         "customer_id": "CUST0029",
-        "customer_email": "david.oconnor@financialservices.eu",
-        "transcript_text": "David: We have our annual GDPR audit next week. I need a complete export of all our transaction data from SAP, customer interactions from your system, and a full audit trail from ServiceNow for the past 12 months. This is urgent for regulatory compliance."
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-28T14:20:00Z",
+      "name": "Opportunity_Stage_Prospecting",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T10:00:00Z",
       "data": {
-        "incident_number": "INC011128",
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "OppId": "OPP-55443",
+        "Stage": "Prospecting",
+        "Amount": 250000,
         "customer_id": "CUST0029",
         "contact_id": "50000028",
-        "customerEmail": "david.oconnor@financialservices.eu",
-        "urgencyScore": 8,
-        "status": "active",
-        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-16T14:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Negotiation",
+        "Amount": 250000,
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-17T11:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Closed-Won",
+        "Amount": 250000,
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-28T15:00:00Z",
+      "timestamp": "2026-04-17T11:30:00Z",
       "data": {
-        "VBELN": "8000445028",
+        "VBELN": "8000567890",
         "KUNNR": "0001000028",
+        "status": "In_Creation",
+        "order_value": 250000,
         "customer_id": "CUST0029",
         "contact_id": "50000028",
-        "customerEmail": "david.oconnor@financialservices.eu",
-        "NETWR": "2500.00",
-        "WAERK": "EUR"
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-17T12:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000028",
+        "status": "Released_To_Production",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T08:00:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_001",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customer_email": "j.oconnor@manufacturingcorp.com",
+        "transcript_text": "System Event: James O'Connor initiated chat."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T08:02:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_002",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customer_email": "j.oconnor@manufacturingcorp.com",
+        "transcript_text": "James: I closed opportunity OPP-55443 yesterday and SAP created order 8000567890, but I can't see the order details in Salesforce. Is there a sync issue?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customer_email": "j.oconnor@manufacturingcorp.com",
+        "transcript_text": "Agent: Let me check the integration status. This could be a middleware sync problem. I'll escalate this to our technical team immediately."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customer_email": "j.oconnor@manufacturingcorp.com",
+        "transcript_text": "James: This is critical. My team relies on Salesforce for order visibility and we have a board meeting this afternoon. I need this resolved ASAP."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T08:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "short_description": "SAP to Salesforce integration failure - Order data not syncing",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T08:20:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "assigned_to": "Integration_Engineering_Team",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T09:00:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "pending",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Identified middleware authentication token expired. Regenerating credentials and restarting sync service.",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Order_Sync_Retry",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T09:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000028",
+        "status": "Sync_Initiated",
+        "sync_target": "Salesforce",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Order_Sync_Success",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T09:45:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000028",
+        "status": "Sync_Completed",
+        "sync_target": "Salesforce",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T09:50:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "SAP_Order_Number": "8000567890",
+        "Sync_Status": "Completed",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T10:00:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customer_email": "j.oconnor@manufacturingcorp.com",
+        "transcript_text": "Agent: Great news, James! The integration issue has been resolved. Order 8000567890 is now visible in Salesforce under opportunity OPP-55443."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T10:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "resolution_code": "Integration_Credentials_Renewed",
+        "customer_id": "CUST0029",
+        "contact_id": "50000028",
+        "customerEmail": "j.oconnor@manufacturingcorp.com"
       }
     }
   ]

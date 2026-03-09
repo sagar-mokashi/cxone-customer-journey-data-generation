@@ -1,58 +1,280 @@
 {
-  "customer": "Marcus Chen",
-  "journey_summary": "Marcus Chen is escalating a critical system integration failure between SAP and Salesforce that is blocking month-end financial close for his manufacturing company.",
+  "customer": "Maria Chen",
+  "journey_summary": "Maria Chen from a healthcare provider encounters a critical billing dispute where SAP invoice doesn't match Salesforce quote, leading to payment hold and multi-platform escalation.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Opportunity_Stage_Proposal",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T08:30:00Z",
+      "timestamp": "2026-04-10T09:00:00Z",
       "data": {
-        "OppId": "OPP-445566",
+        "OppId": "OPP-78901",
+        "Stage": "Proposal",
+        "Amount": 125000,
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T14:30:00Z",
+      "data": {
+        "OppId": "OPP-78901",
+        "Stage": "Negotiation",
+        "Amount": 115000,
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T16:00:00Z",
+      "data": {
+        "OppId": "OPP-78901",
         "Stage": "Closed-Won",
+        "Amount": 115000,
         "customer_id": "CUST0016",
         "contact_id": "50000015",
-        "customerEmail": "marcus.chen@techmanufacturing.com"
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-15T09:45:00Z",
+      "timestamp": "2026-04-15T17:00:00Z",
       "data": {
-        "VBELN": "8000445566",
+        "VBELN": "8000456789",
         "KUNNR": "0001000015",
+        "status": "In_Creation",
+        "order_value": 115000,
         "customer_id": "CUST0016",
         "contact_id": "50000015",
-        "customerEmail": "marcus.chen@techmanufacturing.com",
-        "NETWR": "125000.00",
-        "WAERK": "USD"
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Credit_Check",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T17:30:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000015",
+        "status": "Credit_Check_Passed",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T08:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000015",
+        "status": "Released_To_Delivery",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Invoice_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T10:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000015",
+        "invoice_number": "9100234567",
+        "invoice_amount": 135000,
+        "status": "Invoice_Posted",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-16T14:20:00Z",
+      "timestamp": "2026-04-19T09:15:00Z",
       "data": {
-        "transcript_id": "TXN_50000015_1713279600",
-        "contact_id": "50000015",
+        "transcript_id": "TXN_MARIA_001",
         "customer_id": "CUST0016",
-        "customer_email": "marcus.chen@techmanufacturing.com",
-        "transcript_text": "Marcus: We have a critical issue! Order 8000445566 from SAP is not syncing to Salesforce. Our finance team cannot reconcile accounts for month-end close. This is blocking our entire financial reporting process. We need this resolved within 4 hours or we'll miss our SEC filing deadline!"
+        "contact_id": "50000015",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "System Event: Maria Chen initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-16T14:35:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T09:16:00Z",
       "data": {
-        "incident_number": "INC009876",
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "transcript_id": "TXN_MARIA_002",
         "customer_id": "CUST0016",
         "contact_id": "50000015",
-        "customerEmail": "marcus.chen@techmanufacturing.com",
-        "urgencyScore": 10,
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Maria: I just received invoice 9100234567 for $135,000, but our agreed contract in Salesforce shows $115,000. This is a $20,000 discrepancy."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T09:18:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_003",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Agent: I apologize for the confusion, Maria. Let me pull up your Salesforce opportunity OPP-78901 and SAP order 8000456789 to investigate."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T09:22:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_004",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Agent: I can confirm the Salesforce opportunity shows $115,000. This appears to be a sync error between systems. I'm creating an urgent ticket to resolve this."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T09:24:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_005",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Maria: Thank you. We're holding payment until this is corrected. Our finance team needs this resolved within 48 hours."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T09:30:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
         "status": "active",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890"
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "category": "Billing_Dispute",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T09:35:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "assigned_to": "Finance_Integration_Team",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T11:00:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Root cause identified: SAP pricing condition included legacy surcharge not removed during negotiation. Preparing corrected invoice.",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Invoice_Cancelled",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T13:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000015",
+        "invoice_number": "9100234567",
+        "status": "Invoice_Cancelled",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "Invoice_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-19T14:00:00Z",
+      "data": {
+        "VBELN": "8000456789",
+        "KUNNR": "0001000015",
+        "invoice_number": "9100234568",
+        "invoice_amount": 115000,
+        "status": "Invoice_Posted",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T14:15:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Corrected invoice 9100234568 issued for $115,000. Original invoice cancelled. Notifying customer.",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-19T14:30:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_006",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customer_email": "maria.chen@healthcareprovider.com",
+        "transcript_text": "Agent: Maria, I wanted to update you that we've cancelled the incorrect invoice and issued a corrected one for $115,000 as agreed."
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-19T15:00:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "incident_number": "INC-990011",
+        "status": "completed",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "resolution_code": "Invoice_Corrected_Pricing_Error",
+        "customer_id": "CUST0016",
+        "contact_id": "50000015",
+        "customerEmail": "maria.chen@healthcareprovider.com"
       }
     }
   ]

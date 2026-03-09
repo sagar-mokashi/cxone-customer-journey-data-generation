@@ -1,58 +1,317 @@
 {
-  "customer": "Aisha Al-Mansouri",
-  "journey_summary": "Aisha Al-Mansouri is experiencing system access issues where her team cannot access the SAP portal despite having active licenses in Salesforce, blocking critical operations.",
+  "customer": "James O'Connor",
+  "journey_summary": "James O'Connor from GlobalRetail Solutions experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing order fulfillment delays and requiring emergency technical intervention.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2024-05-08T07:30:00Z",
+      "timestamp": "2026-05-02T10:00:00Z",
       "data": {
-        "OppId": "OPP-998877",
-        "Stage": "Closed-Won",
+        "LeadId": "LD-99887",
+        "LeadSource": "Web",
         "customer_id": "CUST0005",
         "contact_id": "50000004",
-        "customerEmail": "aisha.almansouri@energy.ae"
+        "customerEmail": "james.oconnor@globalretail.com"
       }
     },
     {
-      "name": "SalesOrder",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-03T11:30:00Z",
+      "data": {
+        "LeadId": "LD-99887",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-03T14:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Needs Analysis",
+        "Amount": 250000,
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-06T09:00:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Proposal/Price Quote",
+        "Amount": 250000,
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-08T15:45:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Closed-Won",
+        "Amount": 250000,
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2024-05-08T08:45:00Z",
+      "timestamp": "2026-05-08T16:00:00Z",
       "data": {
         "VBELN": "8000567890",
         "KUNNR": "0001000004",
+        "status": "In_Creation",
+        "order_amount": 250000,
         "customer_id": "CUST0005",
         "contact_id": "50000004",
-        "customerEmail": "aisha.almansouri@energy.ae",
-        "NETWR": "210000.00",
-        "WAERK": "AED"
+        "customerEmail": "james.oconnor@globalretail.com"
       }
     },
     {
-      "name": "Transcript",
+      "name": "Order_Step_Sync_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-05-08T16:15:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Sync_Error_Salesforce",
+        "error_code": "ERR_API_TIMEOUT",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Retry_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-05-08T16:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Sync_Retry_Failed",
+        "error_code": "ERR_AUTHENTICATION_FAILED",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Manual_Hold",
+      "platform": "SAP",
+      "timestamp": "2026-05-08T17:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Manual_Hold_Integration_Issue",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2024-05-15T11:00:00Z",
+      "timestamp": "2026-05-09T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_50000004_1715770800",
-        "contact_id": "50000004",
+        "transcript_id": "TXN_JAMES_001",
         "customer_id": "CUST0005",
-        "customer_email": "aisha.almansouri@energy.ae",
-        "transcript_text": "Aisha: This is critical! My team of 15 users cannot access the SAP system even though Salesforce shows all licenses as active under order 8000567890. We have project deadlines today and cannot afford this downtime. Please escalate to your technical team immediately!"
+        "contact_id": "50000004",
+        "customer_email": "james.oconnor@globalretail.com",
+        "transcript_text": "System Event: James O'Connor initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2024-05-15T11:20:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-05-09T08:02:00Z",
       "data": {
-        "incident_number": "INC013890",
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "transcript_id": "TXN_JAMES_002",
         "customer_id": "CUST0005",
         "contact_id": "50000004",
-        "customerEmail": "aisha.almansouri@energy.ae",
-        "urgencyScore": 10,
+        "customer_email": "james.oconnor@globalretail.com",
+        "transcript_text": "James: We closed opportunity OPP-55443 yesterday, but I'm not seeing any order confirmation. Our finance team needs this processed urgently for Q2 reporting."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-05-09T08:05:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_003",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customer_email": "james.oconnor@globalretail.com",
+        "transcript_text": "Agent: Let me check your order status in SAP. I see order 8000567890 was created but is showing a sync error with Salesforce. This is preventing automatic processing."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-05-09T08:08:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_004",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customer_email": "james.oconnor@globalretail.com",
+        "transcript_text": "James: This is critical. We have a board meeting on Monday and need to show this revenue. Can you escalate this to your technical team immediately?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-05-09T08:10:00Z",
+      "data": {
+        "transcript_id": "TXN_JAMES_005",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customer_email": "james.oconnor@globalretail.com",
+        "transcript_text": "Agent: Absolutely, James. I'm creating a critical priority incident for our integration team. They'll investigate the SAP-Salesforce sync failure and get your order processed today."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-09T08:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
         "status": "active",
-        "sys_id": "5e6f7a8b9c0d1234e5f6a7b8c9d01234"
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "category": "Integration_Failure",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-09T08:20:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "assigned_to": "Integration_Engineering_Team",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-09T09:30:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Root cause: Salesforce API authentication token expired at 16:10 on 05/08. SAP integration middleware failed to refresh token. Manually refreshing credentials now.",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-09T10:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "work_note": "Authentication restored. Manually triggering sync for order 8000567890. Implementing automated token refresh to prevent future occurrences.",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Success",
+      "platform": "SAP",
+      "timestamp": "2026-05-09T10:30:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Sync_Successful",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-05-09T10:45:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Released_For_Fulfillment",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Order_Step_Confirmed",
+      "platform": "SAP",
+      "timestamp": "2026-05-09T11:00:00Z",
+      "data": {
+        "VBELN": "8000567890",
+        "KUNNR": "0001000004",
+        "status": "Order_Confirmed",
+        "delivery_date": "2026-05-20",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-09T11:15:00Z",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "incident_number": "INC-778899",
+        "status": "completed",
+        "urgencyScore": 10,
+        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "resolution_code": "Integration_Restored_Order_Processed",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-09T11:20:00Z",
+      "data": {
+        "OppId": "OPP-55443",
+        "Stage": "Closed-Won",
+        "SAP_Order_Number": "8000567890",
+        "Sync_Status": "Completed",
+        "customer_id": "CUST0005",
+        "contact_id": "50000004",
+        "customerEmail": "james.oconnor@globalretail.com"
       }
     }
   ]

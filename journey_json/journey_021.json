@@ -1,58 +1,295 @@
 {
-  "customer": "Elena Martinez",
-  "journey_summary": "Elena Martinez is reporting a critical system integration failure between SAP and Salesforce that is preventing order synchronization for her manufacturing company.",
+  "customer": "Sophia Ramirez",
+  "journey_summary": "Sophia Ramirez from HealthCare Solutions requests an urgent account downgrade due to budget constraints, triggering complex subscription modifications across Salesforce, SAP contract changes, and service tier adjustments.",
   "journey_events": [
     {
-      "name": "Opportunity",
+      "name": "Account_Review_Initiated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T08:30:00Z",
+      "timestamp": "2026-04-18T09:00:00Z",
       "data": {
-        "OppId": "OPP-782341",
-        "Stage": "Closed-Won",
+        "AccountId": "ACC-5521",
+        "CurrentTier": "Enterprise",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "elena.martinez@precisionmfg.com"
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-04-15T09:45:00Z",
-      "data": {
-        "VBELN": "8000456721",
-        "KUNNR": "0001000020",
-        "customer_id": "CUST0021",
-        "contact_id": "50000020",
-        "customerEmail": "elena.martinez@precisionmfg.com",
-        "NETWR": "45600.00",
-        "WAERK": "USD"
-      }
-    },
-    {
-      "name": "Transcript",
+      "name": "ContactInitiated",
       "platform": "CXone",
-      "timestamp": "2026-04-15T14:20:00Z",
+      "timestamp": "2026-04-18T09:30:00Z",
       "data": {
-        "transcript_id": "TXN_50000020_1713192020",
-        "contact_id": "50000020",
+        "transcript_id": "TXN_SOPHIA_001",
         "customer_id": "CUST0021",
-        "customer_email": "elena.martinez@precisionmfg.com",
-        "transcript_text": "Elena: We have a major problem. Order 8000456721 was created in SAP this morning, but it's not syncing to Salesforce. Our finance team can't reconcile the opportunity OPP-782341 with the actual order. This is blocking our month-end close process."
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "System Event: Sophia Ramirez initiated chat."
       }
     },
     {
-      "name": "ServiceRequest",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-15T14:35:00Z",
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T09:32:00Z",
       "data": {
-        "incident_number": "INC009821",
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "transcript_id": "TXN_SOPHIA_002",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "elena.martinez@precisionmfg.com",
-        "urgencyScore": 9,
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Sophia: Hi, due to budget cuts this quarter, we need to downgrade from Enterprise to Professional tier. We need this effective immediately to reduce our monthly costs."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T09:35:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_003",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Agent: I understand, Sophia. Let me review your current contract and subscription details. A downgrade will require contract amendments in both Salesforce and SAP."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T09:38:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_004",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Sophia: I understand there may be some features we'll lose, but we need to prioritize cost savings right now. Can you walk me through the process?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T09:40:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_005",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Agent: Of course. I'm creating a service request to process your downgrade. Our account management team will handle the contract modifications and ensure a smooth transition."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T09:45:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-334455",
         "status": "active",
-        "sys_id": "1a2b3c4d5e6f7890a1b2c3d4e5f67890"
+        "urgencyScore": 7,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T09:50:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 7,
+        "assigned_to": "Account_Management_Team",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Modification",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T10:15:00Z",
+      "data": {
+        "OppId": "OPP-6677",
+        "Stage": "Contract_Amendment",
+        "Type": "Downgrade",
+        "CurrentAmount": 180000,
+        "NewAmount": 95000,
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T10:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 7,
+        "work_note": "Salesforce contract amendment initiated. Preparing SAP contract modification for customer 0001000020. Annual value reducing from $180K to $95K.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Contract_Amendment_Initiated",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T10:45:00Z",
+      "data": {
+        "KUNNR": "0001000020",
+        "contract_number": "CONT-2026-8821",
+        "status": "Amendment_In_Progress",
+        "current_tier": "Enterprise",
+        "new_tier": "Professional",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Contract_Pricing_Updated",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T11:00:00Z",
+      "data": {
+        "KUNNR": "0001000020",
+        "contract_number": "CONT-2026-8821",
+        "status": "Pricing_Recalculated",
+        "old_annual_value": 180000,
+        "new_annual_value": 95000,
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Service_Tier_Downgrade",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T11:15:00Z",
+      "data": {
+        "KUNNR": "0001000020",
+        "contract_number": "CONT-2026-8821",
+        "status": "Service_Tier_Modified",
+        "features_removed": "Advanced Analytics, Premium Support, Custom Integrations",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T11:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 7,
+        "work_note": "SAP contract amendment completed. Service tier downgraded to Professional. Generating credit memo for prorated refund of $7,083 for remaining Enterprise period.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Credit_Memo_Generated",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T11:45:00Z",
+      "data": {
+        "KUNNR": "0001000020",
+        "credit_memo_number": "CM-2026-1122",
+        "amount": 7083,
+        "status": "Credit_Issued",
+        "reason": "Prorated_Downgrade_Refund",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Closed",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-18T12:00:00Z",
+      "data": {
+        "OppId": "OPP-6677",
+        "Stage": "Closed-Modified",
+        "Type": "Downgrade_Complete",
+        "NewAmount": 95000,
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "Contract_Amendment_Completed",
+      "platform": "SAP",
+      "timestamp": "2026-04-18T12:15:00Z",
+      "data": {
+        "KUNNR": "0001000020",
+        "contract_number": "CONT-2026-8821",
+        "status": "Amendment_Completed_Active",
+        "effective_date": "2026-04-18",
+        "new_tier": "Professional",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-18T12:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-334455",
+        "status": "completed",
+        "urgencyScore": 7,
+        "resolution_code": "Downgrade_Completed_Credit_Issued",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "sophia.ramirez@healthcaresolutions.org"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T12:35:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_006",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Agent: Good news, Sophia! Your account has been successfully downgraded to Professional tier effective immediately. You'll also receive a credit of $7,083 for the prorated refund."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T12:37:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_007",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Sophia: Perfect! That's exactly what we needed. Thank you for processing this so quickly and for the prorated refund. That will help with our budget situation."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-04-18T12:39:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIA_008",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "sophia.ramirez@healthcaresolutions.org",
+        "transcript_text": "Agent: You're welcome! Your new monthly invoice will reflect the Professional tier pricing starting next billing cycle. Please reach out if you have any questions."
       }
     }
   ]

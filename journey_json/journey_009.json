@@ -1,58 +1,272 @@
 {
-  "customer": "Thomas Mueller",
-  "journey_summary": "Thomas Mueller received the wrong product variant and needs an urgent replacement before a major client presentation",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from DataFlow Analytics requests an urgent subscription upgrade with custom SLA requirements. The journey involves Salesforce contract modifications, SAP provisioning challenges, CXone consultation, and ServiceNow change management.",
   "journey_events": [
     {
-      "name": "AccountUpdate",
+      "name": "Opportunity_Stage_Qualification",
       "platform": "Salesforce",
-      "timestamp": "2026-03-25T11:20:00Z",
+      "timestamp": "2026-06-01T09:00:00Z",
       "data": {
-        "OppId": "OPP-667788",
+        "OppId": "OPP-66778",
+        "Stage": "Qualification",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Proposal",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-03T11:00:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Proposal",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-05T13:30:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "ContactInitiated",
+      "platform": "CXone",
+      "timestamp": "2026-06-06T10:00:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_001",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "priya.sharma@dataflow-analytics.com",
+        "transcript_text": "System Event: Priya Sharma initiated chat."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-06T10:02:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_002",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "priya.sharma@dataflow-analytics.com",
+        "transcript_text": "Priya: We need to upgrade from Standard to Enterprise tier immediately. Our current plan doesn't support the data volume we're processing. Can we expedite this?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-06T10:05:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_003",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "priya.sharma@dataflow-analytics.com",
+        "transcript_text": "Agent: Absolutely, Priya. I see you have opportunity OPP-66778 in negotiation. We can fast-track this upgrade. Do you need any custom SLA terms?"
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-06T10:08:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_004",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "priya.sharma@dataflow-analytics.com",
+        "transcript_text": "Priya: Yes, we need 99.99% uptime guarantee and dedicated support. We're running critical analytics for our clients and can't afford downtime."
+      }
+    },
+    {
+      "name": "TranscriptSegment",
+      "platform": "CXone",
+      "timestamp": "2026-06-06T10:12:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_005",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "priya.sharma@dataflow-analytics.com",
+        "transcript_text": "Agent: Understood. I'm updating the opportunity with custom SLA requirements and creating a change request for immediate provisioning."
+      }
+    },
+    {
+      "name": "Opportunity_Updated_Custom_Terms",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-06T10:20:00Z",
+      "data": {
+        "OppId": "OPP-66778",
+        "Stage": "Negotiation",
+        "custom_terms": "99.99_Uptime_SLA_Dedicated_Support",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-06T14:00:00Z",
+      "data": {
+        "OppId": "OPP-66778",
         "Stage": "Closed-Won",
         "customer_id": "CUST0009",
         "contact_id": "50000008",
-        "customerEmail": "t.mueller@automotive-de.com"
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
       }
     },
     {
-      "name": "SalesOrder",
-      "platform": "SAP",
-      "timestamp": "2026-03-25T12:45:00Z",
-      "data": {
-        "VBELN": "8000456789",
-        "KUNNR": "0001000008",
-        "customer_id": "CUST0009",
-        "contact_id": "50000008",
-        "customerEmail": "t.mueller@automotive-de.com",
-        "NETWR": "32000.00",
-        "WAERK": "EUR"
-      }
-    },
-    {
-      "name": "Transcript",
-      "platform": "CXone",
-      "timestamp": "2026-03-27T08:00:00Z",
-      "data": {
-        "transcript_id": "TXN_50000008_1711526400",
-        "contact_id": "50000008",
-        "customer_id": "CUST0009",
-        "customer_email": "t.mueller@automotive-de.com",
-        "transcript_text": "Thomas: This is unacceptable! SAP order 8000456789 was for the Enterprise Edition with German language pack, but you shipped the Standard Edition in English. I have a presentation with BMW executives on Friday and need the correct version immediately!"
-      }
-    },
-    {
-      "name": "ServiceRequest",
+      "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-27T08:20:00Z",
+      "timestamp": "2026-06-06T14:15:00Z",
       "data": {
-        "incident_number": "INC008804",
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-334455",
+        "status": "active",
+        "urgencyScore": 8,
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0009",
         "contact_id": "50000008",
-        "customerEmail": "t.mueller@automotive-de.com",
-        "urgencyScore": 8,
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-06T14:20:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-334455",
         "status": "active",
-        "sys_id": "4d5e6f7a8b9c0123d4e5f6a7b8c90123"
+        "urgencyScore": 8,
+        "assigned_to": "Provisioning_Team",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-06-06T14:30:00Z",
+      "data": {
+        "VBELN": "9000678901",
+        "KUNNR": "0001000008",
+        "status": "In_Creation",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Order_Step_Custom_Config_Required",
+      "platform": "SAP",
+      "timestamp": "2026-06-06T15:00:00Z",
+      "data": {
+        "VBELN": "9000678901",
+        "KUNNR": "0001000008",
+        "status": "Pending_Custom_Configuration",
+        "config_type": "Enterprise_SLA_Setup",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-06T15:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-334455",
+        "status": "active",
+        "urgencyScore": 8,
+        "work_note": "Configuring custom SLA parameters in SAP. Setting up dedicated support queue and 99.99% uptime monitoring.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Order_Step_Config_Completed",
+      "platform": "SAP",
+      "timestamp": "2026-06-06T16:15:00Z",
+      "data": {
+        "VBELN": "9000678901",
+        "KUNNR": "0001000008",
+        "status": "Configuration_Completed",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_In_Progress",
+      "platform": "SAP",
+      "timestamp": "2026-06-06T16:30:00Z",
+      "data": {
+        "VBELN": "9000678901",
+        "KUNNR": "0001000008",
+        "status": "Provisioning_In_Progress",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "Order_Step_Activated",
+      "platform": "SAP",
+      "timestamp": "2026-06-06T17:00:00Z",
+      "data": {
+        "VBELN": "9000678901",
+        "KUNNR": "0001000008",
+        "status": "Service_Activated",
+        "tier": "Enterprise",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-06T17:15:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-334455",
+        "status": "active",
+        "urgencyScore": 8,
+        "work_note": "Enterprise tier successfully activated. Customer notified of upgrade completion and dedicated support contact information.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-06T17:30:00Z",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "CHG-334455",
+        "status": "completed",
+        "urgencyScore": 8,
+        "resolution_code": "Upgrade_Completed_Custom_SLA_Active",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "priya.sharma@dataflow-analytics.com"
       }
     }
   ]
