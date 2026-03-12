@@ -1,292 +1,313 @@
 {
-  "customer": "James Patterson",
-  "journey_summary": "James Patterson from GlobalRetail Inc experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing order fulfillment delays and requiring urgent technical intervention across all platforms.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a logistics company reports a critical delivery failure where goods were marked as delivered but never arrived at the warehouse, requiring urgent investigation and re-shipment coordination.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Qualification",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-05T08:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-15T14:30:00Z",
       "data": {
-        "OppId": "OPP-55123",
-        "Stage": "Qualification",
-        "Amount": 125000,
+        "visitor_id": "VISITOR-LOG-202",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "landing_page": "/tracking/shipment-status",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T14:35:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-202",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "event_object": "tracking_input",
+        "event_action": "search",
+        "metadata": {
+          "tracking_number": "SHIP-9988776655"
+        }
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-15T14:37:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-202",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "page_url": "/support/contact-us",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T14:40:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-202",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "event_object": "emergency_support_button",
+        "event_action": "click",
+        "metadata": {
+          "issue_type": "delivery_failure"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-28T08:00:00Z",
+      "data": {
+        "LeadId": "LD-6633",
+        "Status": "New",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-30T12:00:00Z",
+      "data": {
+        "LeadId": "LD-6633",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-08T11:00:00Z",
+      "timestamp": "2026-04-02T10:00:00Z",
       "data": {
-        "OppId": "OPP-55123",
+        "OppId": "OPP-8899",
         "Stage": "Negotiation",
-        "Amount": 125000,
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-10T15:30:00Z",
+      "timestamp": "2026-04-05T15:00:00Z",
       "data": {
-        "OppId": "OPP-55123",
+        "OppId": "OPP-8899",
         "Stage": "Closed-Won",
-        "Amount": 125000,
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-10T16:00:00Z",
+      "timestamp": "2026-04-06T09:00:00Z",
       "data": {
-        "VBELN": "8000667123",
+        "VBELN": "8800556677",
         "KUNNR": "0001000001",
         "status": "In_Creation",
-        "order_type": "Enterprise_License",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Order_Step_Sync_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-03-10T16:15:00Z",
-      "data": {
-        "VBELN": "8000667123",
-        "KUNNR": "0001000001",
-        "status": "Sync_Error_Salesforce_Connection_Timeout",
-        "error_code": "ERR_SF_SYNC_001",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Order_Step_Retry_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-03-10T16:30:00Z",
-      "data": {
-        "VBELN": "8000667123",
-        "KUNNR": "0001000001",
-        "status": "Sync_Retry_Failed",
-        "error_code": "ERR_SF_SYNC_002",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Order_Step_On_Hold",
-      "platform": "SAP",
-      "timestamp": "2026-03-10T16:45:00Z",
-      "data": {
-        "VBELN": "8000667123",
-        "KUNNR": "0001000001",
-        "status": "On_Hold_Integration_Issue",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:00:00Z",
-      "data": {
-        "transcript_id": "TXN_INIT_JP001",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "System Event: James Patterson initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:02:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_JP002",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "James: Urgent - We closed a $125K deal yesterday (OPP-55123) but I'm not seeing any order confirmation. Our team needs to start implementation by end of week."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:05:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_JP003",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: Let me check your account immediately, James. I see the opportunity is marked as Closed-Won in Salesforce. Checking SAP order status now."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:08:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_JP004",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: I found the issue - SAP order 8000667123 was created but failed to sync back to Salesforce due to an integration error. The order is currently on hold."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:10:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_JP005",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "James: This is critical. We have stakeholders waiting. Can you escalate this to your technical team immediately?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:12:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_JP006",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: Absolutely, James. I'm creating a P1 incident right now and assigning it to our Integration Engineering team. You'll receive updates every 2 hours."
-      }
-    },
-    {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-11T09:15:00Z",
-      "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-773344",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "category": "Integration_Failure",
-        "priority": "P1_Critical",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-11T09:20:00Z",
-      "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-773344",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "assigned_to": "Integration_Engineering_Team",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-11T10:30:00Z",
-      "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-773344",
-        "status": "pending",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Root cause identified: Salesforce API rate limit exceeded during peak hours. SAP middleware unable to complete sync. Implementing manual sync workaround.",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Opportunity_Update_Sync",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-11T11:00:00Z",
-      "data": {
-        "OppId": "OPP-55123",
-        "Stage": "Closed-Won",
-        "SAP_Order_Number": "8000667123",
-        "Sync_Status": "Manual_Sync_Completed",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-03-11T11:15:00Z",
+      "timestamp": "2026-04-06T11:00:00Z",
       "data": {
-        "VBELN": "8000667123",
+        "VBELN": "8800556677",
         "KUNNR": "0001000001",
-        "status": "Released_For_Fulfillment",
+        "status": "Released_For_Delivery",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Order_Step_In_Transit",
+      "platform": "SAP",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "data": {
+        "VBELN": "8800556677",
+        "KUNNR": "0001000001",
+        "status": "In_Transit",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Delivered_Error",
+      "platform": "SAP",
+      "timestamp": "2026-04-12T16:00:00Z",
+      "data": {
+        "VBELN": "8800556677",
+        "KUNNR": "0001000001",
+        "status": "Delivered_Unconfirmed",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T14:45:00Z",
+      "data": {
+        "transcript_id": "TXN_DAVID_002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "d.okafor@logisticspro.ng",
+        "summary": "Customer David Okafor initiated urgent chat reporting SAP Order 8800556677 marked as delivered on April 12 but goods never arrived at Lagos warehouse. Critical production impact."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T14:55:00Z",
+      "data": {
+        "transcript_id": "TXN_DAVID_002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "d.okafor@logisticspro.ng",
+        "summary": "Agent confirmed delivery discrepancy and escalated to logistics investigation team. Creating high-priority incident for carrier investigation."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T15:00:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
+        "incident_number": "INC-556677",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T15:05:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
+        "incident_number": "INC-556677",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Logistics_Investigation_Team",
+        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T11:30:00Z",
+      "timestamp": "2026-04-15T16:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-773344",
-        "status": "pending",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Manual sync successful. Order 8000667123 now released for fulfillment. Implementing permanent fix: API rate limit increase + retry logic enhancement. ETA 48 hours.",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
+        "incident_number": "INC-556677",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Contacted carrier. Delivery was signed by unauthorized person at wrong address. Initiating carrier claim and emergency re-shipment.",
+        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Complete",
+      "name": "Order_Step_Reshipment_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-11T14:00:00Z",
+      "timestamp": "2026-04-15T17:00:00Z",
       "data": {
-        "VBELN": "8000667123",
+        "VBELN": "8800556688",
         "KUNNR": "0001000001",
-        "status": "Provisioning_Complete",
+        "status": "Emergency_Reshipment_Created",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Expedited_Shipping",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T17:30:00Z",
+      "data": {
+        "VBELN": "8800556688",
+        "KUNNR": "0001000001",
+        "status": "Expedited_In_Transit",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T18:00:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
+        "incident_number": "INC-556677",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Emergency reshipment order 8800556688 dispatched via expedited air freight. ETA April 17. No additional charges to customer.",
+        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T18:15:00Z",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Closed-Won",
+        "notes": "Delivery failure resolved with emergency reshipment. Carrier claim filed. Customer satisfaction maintained.",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "d.okafor@logisticspro.ng"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T14:30:00Z",
+      "timestamp": "2026-04-17T10:00:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-773344",
-        "status": "completed",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "resolution_code": "Integration_Fixed_Manual_Sync",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
+        "incident_number": "INC-556677",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Emergency_Reshipment_Delivered_Successfully",
+        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@logisticspro.ng"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-17T10:30:00Z",
+      "data": {
+        "transcript_id": "TXN_DAVID_002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "d.okafor@logisticspro.ng",
+        "summary": "Agent confirmed successful delivery of reshipment order 8800556688. Customer David confirmed receipt and expressed satisfaction with expedited resolution."
       }
     }
   ]

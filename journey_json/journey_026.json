@@ -1,289 +1,326 @@
 {
-  "customer": "James Okonkwo",
-  "journey_summary": "James Okonkwo from GlobalMed Solutions experiences a critical system integration failure preventing access to newly purchased enterprise software, requiring urgent technical intervention across multiple platforms with escalation to engineering teams.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a logistics company faces a critical subscription renewal failure due to payment processing issues, requiring urgent intervention to prevent service interruption and data loss.",
   "journey_events": [
+    {
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-01T06:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-526",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "landing_page": "/account/subscription-status",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-01T06:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-526",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "page_url": "/account/payment-methods",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-01T06:08:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-526",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "event_object": "alert_banner",
+        "event_action": "view",
+        "metadata": {
+          "alert_type": "payment_failed_renewal_at_risk"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-01T06:12:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-526",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "event_object": "support_cta",
+        "event_action": "click",
+        "metadata": {
+          "cta_text": "Contact Support Immediately"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-01T08:00:00Z",
+      "data": {
+        "LeadId": "LD-6626",
+        "Status": "New",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-18T07:00:00Z",
+      "timestamp": "2026-04-03T10:00:00Z",
       "data": {
-        "LeadId": "LD-88776",
+        "LeadId": "LD-6626",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-19T10:00:00Z",
+      "timestamp": "2026-04-05T09:00:00Z",
       "data": {
-        "OppId": "OPP-55432",
+        "OppId": "OPP-5526",
         "Stage": "Discovery",
-        "Product": "Enterprise Integration Suite",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
-      }
-    },
-    {
-      "name": "Opportunity_Stage_Negotiation",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-22T13:00:00Z",
-      "data": {
-        "OppId": "OPP-55432",
-        "Stage": "Negotiation",
-        "Amount": 125000,
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-25T16:00:00Z",
+      "timestamp": "2026-04-10T15:00:00Z",
       "data": {
-        "OppId": "OPP-55432",
+        "OppId": "OPP-5526",
         "Stage": "Closed-Won",
-        "Amount": 125000,
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-25T16:30:00Z",
+      "timestamp": "2026-04-10T15:30:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000654321",
         "KUNNR": "0001000025",
         "status": "In_Creation",
-        "order_type": "Software_License",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-25T17:00:00Z",
+      "timestamp": "2026-04-11T08:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000654321",
         "KUNNR": "0001000025",
-        "status": "Released_For_Provisioning",
+        "status": "Active_Subscription",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Failed",
+      "name": "Order_Step_Renewal_Initiated",
       "platform": "SAP",
-      "timestamp": "2026-04-26T08:00:00Z",
+      "timestamp": "2026-05-01T00:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000654321",
         "KUNNR": "0001000025",
-        "status": "Error_Integration_Sync_Failed",
-        "error_code": "ERR_API_TIMEOUT",
+        "status": "Renewal_Processing",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-26T09:15:00Z",
+      "name": "Order_Step_Payment_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T00:15:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_001",
+        "VBELN": "8000654321",
+        "KUNNR": "0001000025",
+        "status": "Payment_Failed_Card_Declined",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "System Event: James Okonkwo initiated chat."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-26T09:17:00Z",
+      "name": "Order_Step_Grace_Period",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T01:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_002",
+        "VBELN": "8000654321",
+        "KUNNR": "0001000025",
+        "status": "Grace_Period_72_Hours",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "James: We purchased the Enterprise Integration Suite yesterday, but I cannot access the system. Our team needs this operational TODAY for a critical project launch."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-26T09:20:00Z",
+      "timestamp": "2026-05-01T06:15:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_003",
+        "transcript_id": "TXN_DAVID_5025",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "Agent: I understand the urgency, Mr. Okonkwo. I'm seeing order 8000678901 has a provisioning error. Let me escalate this to our technical team immediately."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Customer David Okafor initiated urgent chat regarding subscription renewal failure for Order 8000654321. Customer states payment method should be valid and is concerned about service interruption affecting critical logistics operations."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-01T06:25:00Z",
+      "data": {
+        "transcript_id": "TXN_DAVID_5025",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent verified payment gateway returned decline code from issuing bank. Creating high-priority ticket for payment operations team to investigate and provide alternative payment options."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-26T09:25:00Z",
+      "timestamp": "2026-05-01T06:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890125",
+        "incident_number": "INC-990026",
+        "status": "New",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "short_description": "Critical - Integration Provisioning Failure",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890125",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-26T09:30:00Z",
+      "timestamp": "2026-05-01T06:35:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890125",
+        "incident_number": "INC-990026",
+        "status": "Assigned",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "assigned_to": "Integration_Engineering_Team",
+        "assigned_to": "Payment_Operations_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890125",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-26T10:00:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_004",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "James: Any update? We have 15 developers waiting to start work. This is costing us thousands per hour in delays."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-26T10:15:00Z",
+      "timestamp": "2026-05-01T07:15:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890125",
+        "incident_number": "INC-990026",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Root cause identified: API gateway timeout during license key generation. Manually triggering provisioning workflow.",
+        "work_note": "Contacted payment gateway. Card declined due to international transaction block by issuing bank in Nigeria. Coordinating with customer to provide wire transfer option for immediate renewal.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890125",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
-      }
-    },
-    {
-      "name": "Order_Step_Manual_Intervention",
-      "platform": "SAP",
-      "timestamp": "2026-04-26T10:30:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000025",
-        "status": "Manual_Provisioning_In_Progress",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-26T11:00:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_005",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "Agent: Good news, Mr. Okonkwo. Our engineering team has manually triggered the provisioning. Your system should be accessible within 15 minutes."
-      }
-    },
-    {
-      "name": "Order_Step_Provisioned",
-      "platform": "SAP",
-      "timestamp": "2026-04-26T11:15:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000025",
-        "status": "Provisioned_Active",
-        "license_key": "GMED-ENT-2026-8901",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-26T11:20:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_006",
-        "customer_id": "CUST0026",
-        "contact_id": "50000025",
-        "customer_email": "j.okonkwo@globalmed.com",
-        "transcript_text": "James: Confirmed - we're in! Thank you for the rapid response. Please investigate why this happened to prevent future issues."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-26T11:30:00Z",
+      "timestamp": "2026-05-01T08:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890125",
+        "incident_number": "INC-990026",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "System provisioned successfully. Creating problem ticket for API gateway timeout investigation.",
+        "work_note": "Wire transfer instructions sent to customer. Manual payment confirmation received. Processing subscription renewal override in SAP.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890125",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Manual_Renewal",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T09:00:00Z",
+      "data": {
+        "VBELN": "8000654321",
+        "KUNNR": "0001000025",
+        "status": "Manual_Payment_Confirmed",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Renewed",
+      "platform": "SAP",
+      "timestamp": "2026-05-01T09:15:00Z",
+      "data": {
+        "VBELN": "8000654321",
+        "KUNNR": "0001000025",
+        "status": "Active_Subscription_Renewed",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-26T12:00:00Z",
+      "timestamp": "2026-05-01T09:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "completed",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890125",
+        "incident_number": "INC-990026",
+        "status": "Resolved",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "resolution_code": "Manual_Provisioning_Success",
+        "resolution_code": "Manual_Payment_Processed_Subscription_Renewed",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890125",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-01T09:45:00Z",
+      "data": {
+        "transcript_id": "TXN_DAVID_5025",
+        "customer_id": "CUST0026",
+        "contact_id": "50000025",
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent confirmed subscription successfully renewed via wire transfer. Service continuity maintained with no interruption. Customer David Okafor confirmed access and expressed appreciation for urgent resolution."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-26T12:30:00Z",
+      "timestamp": "2026-05-01T10:00:00Z",
       "data": {
-        "OppId": "OPP-55432",
+        "OppId": "OPP-5526",
         "Stage": "Closed-Won",
-        "Notes": "Critical provisioning issue resolved - customer satisfied with response time",
+        "notes": "Subscription renewed successfully. Payment method updated to wire transfer due to international card restrictions. Customer satisfied with resolution speed.",
         "customer_id": "CUST0026",
         "contact_id": "50000025",
-        "customerEmail": "j.okonkwo@globalmed.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     }
   ]

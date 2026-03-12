@@ -1,279 +1,357 @@
 {
   "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services firm requests an urgent account downgrade due to budget constraints, triggering a complex workflow across Salesforce opportunity modification, SAP contract changes, CXone retention conversation, and ServiceNow change management process.",
+  "journey_summary": "Priya Sharma from a retail technology company requests urgent custom integration feature for SAP inventory sync with third-party warehouse system, requiring sales negotiation, technical feasibility assessment, custom development approval, and implementation coordination.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Review",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-05T10:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RETAIL-303",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "landing_page": "/solutions/custom-integrations",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-05T10:20:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RETAIL-303",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "page_url": "/solutions/sap-integration-services",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-05T10:25:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RETAIL-303",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "event_object": "contact_sales_form",
+        "event_action": "submit",
+        "metadata": {
+          "inquiry_type": "custom_integration",
+          "urgency": "high"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-05T10:30:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RETAIL-303",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "event_object": "chat_widget",
+        "event_action": "open",
+        "metadata": {
+          "chat_source": "solutions_page"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T09:00:00Z",
+      "timestamp": "2026-05-05T10:35:00Z",
       "data": {
-        "OppId": "OPP-99887",
-        "Stage": "Contract_Review",
+        "LeadId": "LD-3399",
+        "Status": "New",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Opportunity_Stage_Modification_Request",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-05T10:40:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_5011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@retailtechsolutions.in",
+        "summary": "Customer Priya Sharma initiated chat requesting custom SAP integration for real-time inventory synchronization with third-party warehouse management system (ShipFast WMS). Customer needs solution deployed by June 15th for peak season preparation."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-05T10:50:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_5011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@retailtechsolutions.in",
+        "summary": "Agent identified custom integration requirement and escalated to Solutions Engineering team. Creating lead in Salesforce for sales team follow-up on custom development opportunity."
+      }
+    },
+    {
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T10:00:00Z",
+      "timestamp": "2026-05-05T14:00:00Z",
       "data": {
-        "OppId": "OPP-99887",
-        "Stage": "Modification_Requested",
-        "modification_type": "Downgrade",
+        "LeadId": "LD-3399",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:30:00Z",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-06T09:00:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_001",
+        "OppId": "OPP-8811",
+        "Stage": "Discovery",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:32:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_002",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "Priya: Hello, I need to discuss downgrading our Enterprise plan to Professional. We're facing budget cuts this quarter and need to reduce our software expenses."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:35:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_003",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "Agent: I understand, Priya. Before we proceed with the downgrade, I'd like to understand your current usage. Are there specific features you're not using that we could optimize instead?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:38:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_004",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "Priya: We're using most features, but we can live without the advanced analytics module. The Professional tier should cover our core needs. This decision is final - it's coming from our CFO."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:42:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_005",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "Agent: I completely understand. Let me process this downgrade for you. I'll create a change request and you should see the updated contract within 24 hours. You'll receive a prorated credit for the remaining Enterprise period."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T10:45:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_006",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@finservices-corp.com",
-        "transcript_text": "Priya: Perfect. Thank you for making this smooth. We appreciate the flexibility."
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T10:50:00Z",
+      "timestamp": "2026-05-06T10:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
-        "status": "active",
-        "urgencyScore": 6,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "category": "Account_Modification_Downgrade",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "New",
+        "urgencyScore": 7,
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T11:00:00Z",
+      "timestamp": "2026-05-06T10:15:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
-        "status": "active",
-        "urgencyScore": 6,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "Account_Management_Team",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Assigned",
+        "urgencyScore": 7,
+        "assigned_to": "Solutions_Architecture_Team",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Opportunity_Stage_Downgrade_Approved",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-07T11:00:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Completed technical feasibility assessment. ShipFast WMS API documentation reviewed. Custom SAP integration is feasible using RFC and REST API middleware. Estimated development time: 3 weeks. Preparing technical proposal and cost estimate.",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T11:30:00Z",
+      "timestamp": "2026-05-08T10:00:00Z",
       "data": {
-        "OppId": "OPP-99887",
-        "Stage": "Downgrade_Approved",
-        "new_tier": "Professional",
-        "previous_tier": "Enterprise",
+        "OppId": "OPP-8811",
+        "Stage": "Negotiation",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T12:00:00Z",
+      "timestamp": "2026-05-09T14:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
-        "status": "pending",
-        "urgencyScore": 6,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Downgrade approved in Salesforce. Initiating SAP contract modification and credit calculation.",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Customer approved technical proposal and pricing. Contract signed. Moving to development phase. Target completion: May 28th for testing before June 15th go-live.",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Order_Step_Contract_Modification",
-      "platform": "SAP",
-      "timestamp": "2026-04-20T12:30:00Z",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-09T15:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000011",
-        "status": "Contract_Modification_In_Progress",
-        "modification_type": "Tier_Downgrade",
+        "OppId": "OPP-8811",
+        "Stage": "Closed-Won",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Order_Step_Credit_Calculation",
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-20T13:00:00Z",
+      "timestamp": "2026-05-10T08:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000011",
-        "status": "Credit_Calculation_Complete",
-        "credit_amount": 15000,
+        "status": "In_Creation",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Order_Step_Contract_Updated",
+      "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-04-20T13:30:00Z",
+      "timestamp": "2026-05-10T09:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000011",
-        "status": "Contract_Updated",
-        "new_contract_value": 60000,
-        "previous_contract_value": 120000,
+        "status": "Released_For_Development",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T14:00:00Z",
+      "timestamp": "2026-05-20T16:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
-        "status": "pending",
-        "urgencyScore": 6,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "SAP contract updated successfully. New annual value: $60,000. Prorated credit of $15,000 applied. Updating service entitlements.",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Custom integration development completed. Middleware deployed. Initial testing shows successful real-time inventory sync between SAP and ShipFast WMS. Scheduling UAT with customer for May 25th.",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Order_Step_Service_Reconfiguration",
+      "name": "Order_Step_Testing",
       "platform": "SAP",
-      "timestamp": "2026-04-20T14:30:00Z",
+      "timestamp": "2026-05-25T10:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000011",
-        "status": "Service_Reconfiguration_In_Progress",
+        "status": "User_Acceptance_Testing",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Order_Step_Service_Active",
-      "platform": "SAP",
-      "timestamp": "2026-04-20T15:00:00Z",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-26T11:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000011",
-        "status": "Service_Active_Professional_Tier",
+        "transcript_id": "TXN_PRIYA_5011B",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customer_email": "priya.sharma@retailtechsolutions.in",
+        "summary": "Customer Priya Sharma contacted support regarding minor data mapping issue discovered during UAT. Inventory quantities showing 10x multiplier error for specific product category."
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-26T13:00:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Identified unit of measure conversion error in mapping configuration. Applied fix to middleware. Redeployed to test environment. Customer retesting now.",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-26T15:00:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_5011B",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "priya.sharma@retailtechsolutions.in",
+        "summary": "Customer confirmed data mapping issue resolved. All inventory quantities now syncing correctly. Customer approved for production deployment."
+      }
+    },
+    {
+      "name": "Order_Step_Deployed",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T08:00:00Z",
+      "data": {
+        "VBELN": "8000990011",
+        "KUNNR": "0001000011",
+        "status": "Production_Deployed",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
+      }
+    },
+    {
+      "name": "Order_Step_Active",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T09:00:00Z",
+      "data": {
+        "VBELN": "8000990011",
+        "KUNNR": "0001000011",
+        "status": "Integration_Active",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T15:15:00Z",
+      "timestamp": "2026-05-28T10:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
-        "status": "completed",
-        "urgencyScore": 6,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "Downgrade_Complete_Credit_Applied",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-334455",
+        "status": "Resolved",
+        "urgencyScore": 7,
+        "resolution_code": "Custom_Integration_Deployed_Successfully",
+        "sys_id": "d4e5f6a7b8c90123def0345678901234",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     },
     {
-      "name": "Opportunity_Closed_Modified",
+      "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T15:30:00Z",
+      "timestamp": "2026-05-28T11:00:00Z",
       "data": {
-        "OppId": "OPP-99887",
-        "Stage": "Closed-Modified",
-        "final_tier": "Professional",
-        "annual_value": 60000,
+        "OppId": "OPP-8811",
+        "Stage": "Closed-Won",
+        "notes": "Custom SAP-ShipFast WMS integration successfully deployed to production. Customer satisfied with delivery timeline and solution quality. Integration live 18 days ahead of peak season deadline.",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@finservices-corp.com"
+        "customerEmail": "priya.sharma@retailtechsolutions.in"
       }
     }
   ]

@@ -1,271 +1,312 @@
 {
-  "customer": "James O'Connor",
-  "journey_summary": "James O'Connor from a manufacturing company experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing delivery delays and requiring emergency technical intervention across all platforms.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a logistics company requests an urgent subscription upgrade but encounters access permission issues preventing system configuration, requiring multi-team coordination across platforms.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Qualification",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-05T08:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-12T06:00:00Z",
       "data": {
-        "OppId": "OPP-9923",
-        "Stage": "Qualification",
+        "visitor_id": "VISITOR-LOG-455",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "landing_page": "/products/subscription-management",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-12T06:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "page_url": "/products/premium-tier-features",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-12T06:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "event_object": "upgrade_cta",
+        "event_action": "click",
+        "metadata": {
+          "target_tier": "Premium_Plus"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-12T06:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "event_object": "contact_sales_form",
+        "event_action": "submit",
+        "metadata": {
+          "urgency": "immediate"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T06:20:00Z",
+      "data": {
+        "LeadId": "LD-7755",
+        "Status": "New",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T07:00:00Z",
+      "data": {
+        "LeadId": "LD-7755",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T08:00:00Z",
+      "data": {
+        "OppId": "OPP-7722",
+        "Stage": "Discovery",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-07T10:30:00Z",
+      "timestamp": "2026-04-12T09:30:00Z",
       "data": {
-        "OppId": "OPP-9923",
+        "OppId": "OPP-7722",
         "Stage": "Negotiation",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-10T15:00:00Z",
+      "timestamp": "2026-04-12T10:00:00Z",
       "data": {
-        "OppId": "OPP-9923",
+        "OppId": "OPP-7722",
         "Stage": "Closed-Won",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-10T15:30:00Z",
+      "timestamp": "2026-04-12T10:15:00Z",
       "data": {
-        "VBELN": "8000567822",
+        "VBELN": "8000889922",
         "KUNNR": "0001000022",
         "status": "In_Creation",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Sync_Failed",
+      "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-03-10T16:00:00Z",
+      "timestamp": "2026-04-12T10:30:00Z",
       "data": {
-        "VBELN": "8000567822",
+        "VBELN": "8000889922",
         "KUNNR": "0001000022",
-        "status": "Integration_Error",
-        "error_code": "SFDC_SYNC_TIMEOUT",
+        "status": "Released_For_Provisioning",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Delivery_Block",
+      "name": "Order_Step_Provisioning_Failed",
       "platform": "SAP",
-      "timestamp": "2026-03-10T16:15:00Z",
+      "timestamp": "2026-04-12T11:00:00Z",
       "data": {
-        "VBELN": "8000567822",
+        "VBELN": "8000889922",
         "KUNNR": "0001000022",
-        "status": "Blocked_Integration_Failure",
+        "status": "Error_Access_Permission_Denied",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "ContactInitiated",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-03-11T09:00:00Z",
+      "timestamp": "2026-04-12T11:30:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_101",
+        "transcript_id": "TXN_INIT_7022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customer_email": "j.oconnor@manufacturingcorp.ie",
-        "transcript_text": "System Event: James O'Connor initiated chat."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Customer David Okafor initiated chat reporting inability to access newly upgraded Premium Plus features. System shows access permission error on Order 8000889922."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-03-11T09:02:00Z",
+      "timestamp": "2026-04-12T11:45:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_102",
+        "transcript_id": "TXN_INIT_7022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customer_email": "j.oconnor@manufacturingcorp.ie",
-        "transcript_text": "James: We closed our deal yesterday (OPP-9923) but I'm not seeing any order confirmation. Our production line is waiting for this equipment. What's the status?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:05:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_103",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customer_email": "j.oconnor@manufacturingcorp.ie",
-        "transcript_text": "Agent: Let me check your account, James. I see the Salesforce opportunity is marked as won, but I'm not seeing the corresponding SAP order. This looks like a system integration issue."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:08:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_104",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customer_email": "j.oconnor@manufacturingcorp.ie",
-        "transcript_text": "James: This is critical. We have a production deadline in 5 days. I need this escalated to your technical team immediately."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-11T09:10:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_105",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customer_email": "j.oconnor@manufacturingcorp.ie",
-        "transcript_text": "Agent: Absolutely, James. I'm creating a priority incident right now and escalating this to our integration team. You'll receive updates every 2 hours."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent identified role conflict between existing Standard tier permissions and new Premium Plus tier. Escalated to Identity and Access Management team."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T09:15:00Z",
+      "timestamp": "2026-04-12T11:50:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-889922",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-990022",
+        "status": "New",
+        "urgencyScore": 8,
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T09:20:00Z",
+      "timestamp": "2026-04-12T12:00:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-889922",
-        "status": "active",
-        "urgencyScore": 10,
-        "assigned_to": "Integration_Engineering_Team",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-990022",
+        "status": "Assigned",
+        "urgencyScore": 8,
+        "assigned_to": "IAM_Security_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T11:00:00Z",
+      "timestamp": "2026-04-12T12:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-889922",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Root cause identified: Salesforce-SAP middleware timeout during order creation. SAP order 8000567822 exists but stuck in Integration_Error state. Initiating manual sync.",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-990022",
+        "status": "Work_in_Progress",
+        "urgencyScore": 8,
+        "work_note": "Identified conflicting role assignments. Customer has both Standard and Premium Plus roles active. Removing Standard role and refreshing permissions.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
-      }
-    },
-    {
-      "name": "Order_Step_Manual_Sync",
-      "platform": "SAP",
-      "timestamp": "2026-03-11T11:30:00Z",
-      "data": {
-        "VBELN": "8000567822",
-        "KUNNR": "0001000022",
-        "status": "Manual_Sync_Initiated",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
-      }
-    },
-    {
-      "name": "Order_Step_Block_Released",
-      "platform": "SAP",
-      "timestamp": "2026-03-11T12:00:00Z",
-      "data": {
-        "VBELN": "8000567822",
-        "KUNNR": "0001000022",
-        "status": "Released",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T12:15:00Z",
+      "timestamp": "2026-04-12T13:00:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-889922",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Manual sync successful. Order 8000567822 now released in SAP. Delivery block removed. Implementing middleware timeout fix to prevent recurrence.",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-990022",
+        "status": "Work_in_Progress",
+        "urgencyScore": 8,
+        "work_note": "Role cleanup completed. Triggering SAP provisioning retry for Order 8000889922 with corrected permissions.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_In_Delivery",
+      "name": "Order_Step_Provisioning_Retry",
       "platform": "SAP",
-      "timestamp": "2026-03-11T14:00:00Z",
+      "timestamp": "2026-04-12T13:15:00Z",
       "data": {
-        "VBELN": "8000567822",
+        "VBELN": "8000889922",
         "KUNNR": "0001000022",
-        "status": "In_Delivery",
+        "status": "Provisioning_In_Progress",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Success",
+      "platform": "SAP",
+      "timestamp": "2026-04-12T13:30:00Z",
+      "data": {
+        "VBELN": "8000889922",
+        "KUNNR": "0001000022",
+        "status": "Provisioning_Completed",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-11T14:30:00Z",
+      "timestamp": "2026-04-12T13:45:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-889922",
-        "status": "completed",
-        "urgencyScore": 10,
-        "resolution_code": "Integration_Fixed_Manual_Sync_Applied",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-990022",
+        "status": "Resolved",
+        "urgencyScore": 8,
+        "resolution_code": "Role_Conflict_Resolved_Access_Granted",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Opportunity_Stage_Delivered",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-11T15:00:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-12T14:00:00Z",
       "data": {
-        "OppId": "OPP-9923",
-        "Stage": "Order_Fulfilled",
+        "transcript_id": "TXN_INIT_7022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "j.oconnor@manufacturingcorp.ie"
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent confirmed Premium Plus tier is now fully provisioned and accessible. Customer David Okafor verified access to all new features and confirmed satisfaction."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-12T14:15:00Z",
+      "data": {
+        "OppId": "OPP-7722",
+        "Stage": "Closed-Won",
+        "notes": "Subscription upgrade completed. Access permission issue resolved by IAM team. Customer successfully onboarded to Premium Plus tier.",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     }
   ]

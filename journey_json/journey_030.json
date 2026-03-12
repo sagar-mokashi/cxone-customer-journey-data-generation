@@ -1,329 +1,343 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services firm requests an urgent subscription upgrade but encounters delivery delays and access permission issues, requiring coordination across all platforms to resolve.",
+  "customer": "Elena Volkov",
+  "journey_summary": "Elena Volkov from a financial services firm reports a critical system access issue preventing her team from accessing the platform after a recent security update, requiring urgent investigation and rollback through coordinated ServiceNow and SAP system administration.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Qualification",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-20T08:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-25T08:00:00Z",
       "data": {
-        "OppId": "OPP-66554",
-        "Stage": "Qualification",
-        "Product": "Enterprise_Subscription_Upgrade",
+        "visitor_id": "VISITOR-FIN-2030",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "landing_page": "/login",
+        "device": "desktop"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-20T10:30:00Z",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-25T08:02:00Z",
       "data": {
-        "OppId": "OPP-66554",
-        "Stage": "Proposal",
-        "Amount": 180000,
+        "visitor_id": "VISITOR-FIN-2030",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "event_object": "login_form",
+        "event_action": "error",
+        "metadata": {
+          "error_code": "AUTH_403",
+          "error_message": "Access denied - insufficient permissions"
+        }
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-25T08:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-2030",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "page_url": "/support/contact-emergency",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-25T08:07:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-2030",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "event_object": "emergency_chat",
+        "event_action": "initiate",
+        "metadata": {
+          "issue_type": "access_denied",
+          "priority": "critical"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-01T09:00:00Z",
+      "data": {
+        "LeadId": "LD-7765",
+        "Status": "New",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "elena.volkov@finservicesgroup.com"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-05T10:30:00Z",
+      "data": {
+        "LeadId": "LD-7765",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "elena.volkov@finservicesgroup.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-08T11:00:00Z",
+      "data": {
+        "OppId": "OPP-6621",
+        "Stage": "Discovery",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "elena.volkov@finservicesgroup.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T14:00:00Z",
+      "data": {
+        "OppId": "OPP-6621",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T15:00:00Z",
+      "timestamp": "2026-03-20T16:00:00Z",
       "data": {
-        "OppId": "OPP-66554",
+        "OppId": "OPP-6621",
         "Stage": "Closed-Won",
-        "Amount": 180000,
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-20T15:30:00Z",
+      "timestamp": "2026-03-20T17:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000997765",
         "KUNNR": "0001000029",
         "status": "In_Creation",
-        "order_type": "Subscription_Upgrade",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "Order_Step_Credit_Check",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-20T16:00:00Z",
+      "timestamp": "2026-03-21T10:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000997765",
         "KUNNR": "0001000029",
-        "status": "Credit_Check_Passed",
+        "status": "Active_Enterprise_Account",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "Order_Step_Delivery_Block",
+      "name": "Order_Step_Security_Update_Applied",
       "platform": "SAP",
-      "timestamp": "2026-04-21T09:00:00Z",
+      "timestamp": "2026-04-24T22:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000997765",
         "KUNNR": "0001000029",
-        "status": "Blocked_Compliance_Review",
-        "block_reason": "Financial_Services_Compliance_Check",
+        "status": "Security_Patch_Applied",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T10:00:00Z",
+      "name": "Order_Step_Access_Error",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T08:00:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_001",
+        "VBELN": "8000997765",
+        "KUNNR": "0001000029",
+        "status": "Access_Permissions_Conflict",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-21T10:02:00Z",
+      "timestamp": "2026-04-25T08:10:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_002",
+        "transcript_id": "TXN_ELENA_5029",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Priya: We upgraded to Enterprise yesterday and I need access urgently for our quarterly audit. Order 8000678901 shows as blocked. What's the holdup?"
+        "customer_email": "elena.volkov@finservicesgroup.com",
+        "summary": "Customer Elena Volkov reported critical access issue affecting entire team (15 users). All users receiving AUTH_403 errors after last night's security update. Business operations halted."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-21T10:05:00Z",
+      "timestamp": "2026-04-25T08:15:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_003",
+        "transcript_id": "TXN_ELENA_5029",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: I see the order is in compliance review. For financial services clients, we have additional security protocols. Let me escalate this to expedite the review."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T10:08:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_004",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Priya: Our auditors arrive tomorrow morning. I need the upgraded features active by end of day today. This is business critical."
+        "customer_email": "elena.volkov@finservicesgroup.com",
+        "summary": "Agent identified P1 critical incident related to security patch deployment. Escalated to System Administration and Security teams for immediate investigation."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T10:15:00Z",
+      "timestamp": "2026-04-25T08:20:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
         "status": "active",
         "urgencyScore": 10,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "short_description": "Urgent subscription upgrade blocked - Compliance review expedite request",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T10:20:00Z",
+      "timestamp": "2026-04-25T08:22:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
         "status": "active",
         "urgencyScore": 10,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "Compliance_Team",
+        "assigned_to": "System_Administration_Team",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T11:30:00Z",
+      "timestamp": "2026-04-25T08:35:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "pending",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
+        "status": "active",
         "urgencyScore": 10,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Compliance review completed. Customer verified against financial services registry. Releasing delivery block in SAP.",
+        "work_note": "Identified root cause: Security patch v2.8.4 incorrectly modified role-based access control (RBAC) policies for enterprise accounts. Affects 12 customers.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Block_Released",
-      "platform": "SAP",
-      "timestamp": "2026-04-21T11:45:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000029",
-        "status": "Block_Released",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning",
-      "platform": "SAP",
-      "timestamp": "2026-04-21T12:00:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000029",
-        "status": "Provisioning_In_Progress",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-04-21T12:30:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000029",
-        "status": "Error_Permission_Conflict",
-        "error_detail": "User role conflict detected",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T12:45:00Z",
+      "timestamp": "2026-04-25T09:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
         "status": "pending",
         "urgencyScore": 10,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Provisioning failed due to existing user permissions. Escalating to IAM team to resolve role conflicts.",
+        "work_note": "Initiating emergency rollback of security patch v2.8.4. Restoring previous RBAC configuration from backup.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T13:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_005",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: Priya, we've cleared compliance but encountered a permission conflict during provisioning. Our IAM team is working on it now."
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Retry",
+      "name": "Order_Step_Rollback_In_Progress",
       "platform": "SAP",
-      "timestamp": "2026-04-21T13:30:00Z",
+      "timestamp": "2026-04-25T09:15:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000997765",
         "KUNNR": "0001000029",
-        "status": "Provisioning_Retry",
+        "status": "Security_Patch_Rollback_In_Progress",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Complete",
+      "name": "Order_Step_Access_Restored",
       "platform": "SAP",
-      "timestamp": "2026-04-21T14:00:00Z",
+      "timestamp": "2026-04-25T09:45:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000997765",
         "KUNNR": "0001000029",
-        "status": "Provisioning_Completed",
+        "status": "Access_Permissions_Restored",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
-      "name": "Order_Step_Activated",
-      "platform": "SAP",
-      "timestamp": "2026-04-21T14:15:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-25T10:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000029",
-        "status": "Service_Activated",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Rollback completed successfully. All affected accounts verified. Access restored for customer KUNNR 0001000029. Testing user authentication.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T14:20:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_006",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: Excellent news! Your Enterprise subscription is now fully active. All upgraded features are available."
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T14:30:00Z",
+      "timestamp": "2026-04-25T10:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "incident_number": "INC-334455",
         "status": "completed",
         "urgencyScore": 10,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "Compliance_Approved_Permissions_Resolved",
+        "resolution_code": "Emergency_Rollback_Access_Restored",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-25T10:45:00Z",
+      "data": {
+        "transcript_id": "TXN_ELENA_5029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "elena.volkov@finservicesgroup.com",
+        "summary": "Agent confirmed access restoration. Customer Elena Volkov verified all 15 team members can now authenticate successfully. Operations resumed. Customer satisfied with rapid response time."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-21T14:45:00Z",
+      "timestamp": "2026-04-25T11:00:00Z",
       "data": {
-        "OppId": "OPP-66554",
-        "SAP_Order_Number": "8000678901",
-        "Provisioning_Status": "Completed",
+        "OppId": "OPP-6621",
+        "Stage": "Closed-Won",
+        "notes": "Critical P1 incident resolved within 3 hours. Security patch rollback successful. Customer relationship maintained through rapid response.",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "elena.volkov@finservicesgroup.com"
       }
     }
   ]

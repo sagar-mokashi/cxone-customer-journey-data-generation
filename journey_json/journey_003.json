@@ -1,325 +1,316 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from FinanceHub Solutions requests an urgent subscription modification to add additional user licenses mid-contract, leading to a complex approval workflow across Salesforce, SAP order amendments, CXone consultation, and ServiceNow change management process.",
+  "customer": "Sophie Dubois",
+  "journey_summary": "Sophie Dubois from a pharmaceutical company requests urgent access to compliance audit data and encounters permission conflicts requiring role reconfiguration across multiple systems and regulatory approval workflows.",
   "journey_events": [
     {
-      "name": "Account_Review",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-20T08:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-PHR-303",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "landing_page": "/compliance/audit-portal",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-20T08:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-PHR-303",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "page_url": "/compliance/data-export-request",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-20T08:08:00Z",
+      "data": {
+        "visitor_id": "VISITOR-PHR-303",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "event_object": "export_form",
+        "event_action": "submit",
+        "metadata": {
+          "data_type": "audit_logs_2025",
+          "regulation": "FDA_21CFR11"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-20T08:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-PHR-303",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "event_object": "error_modal",
+        "event_action": "display",
+        "metadata": {
+          "error_code": "ACCESS_DENIED_INSUFFICIENT_PERMISSIONS"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T10:00:00Z",
+      "timestamp": "2026-02-10T09:00:00Z",
       "data": {
-        "AccountId": "ACC-99887",
-        "Status": "Active_Customer",
-        "Current_Tier": "Professional",
+        "LeadId": "LD-4455",
+        "Status": "New",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:30:00Z",
-      "data": {
-        "transcript_id": "TXN_INIT_PS001",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:32:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_PS002",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "Priya: Hello, we need to add 50 additional user licenses to our Professional plan immediately. Our team has grown faster than expected and we're hitting our license limit."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:35:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_PS003",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "Agent: Congratulations on the growth, Priya! I can definitely help with that. Let me pull up your current contract and calculate the prorated cost for the additional licenses."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:40:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_PS004",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "Agent: Your current contract runs through December 2026. Adding 50 licenses will cost $18,750 prorated for the remaining 9 months. I'll create an amendment opportunity in our system."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:42:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_PS005",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "Priya: That works for our budget. Please proceed. How quickly can the licenses be activated?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-01T10:45:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_PS006",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customer_email": "priya.sharma@financehub.io",
-        "transcript_text": "Agent: Once approved, typically within 4-6 hours. I'll mark this as urgent and keep you updated throughout the process."
-      }
-    },
-    {
-      "name": "Opportunity_Amendment_Created",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T10:50:00Z",
+      "timestamp": "2026-02-15T13:00:00Z",
       "data": {
-        "OppId": "OPP-AMD-44521",
-        "Stage": "Amendment_Requested",
-        "Amount": 18750,
-        "Amendment_Type": "License_Addition",
-        "Parent_Opportunity": "OPP-ORIG-88776",
+        "LeadId": "LD-4455",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Opportunity_Amendment_Approval",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T11:15:00Z",
+      "timestamp": "2026-02-20T10:00:00Z",
       "data": {
-        "OppId": "OPP-AMD-44521",
-        "Stage": "Approval_Pending",
-        "Amount": 18750,
-        "Approver": "Sales_Manager",
+        "OppId": "OPP-7788",
+        "Stage": "Discovery",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Opportunity_Amendment_Approved",
+      "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T11:45:00Z",
+      "timestamp": "2026-03-05T14:00:00Z",
       "data": {
-        "OppId": "OPP-AMD-44521",
-        "Stage": "Approved",
-        "Amount": 18750,
-        "Approved_By": "M.Johnson",
+        "OppId": "OPP-7788",
+        "Stage": "Negotiation",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Opportunity_Amendment_Won",
+      "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T12:00:00Z",
+      "timestamp": "2026-03-15T16:00:00Z",
       "data": {
-        "OppId": "OPP-AMD-44521",
+        "OppId": "OPP-7788",
         "Stage": "Closed-Won",
-        "Amount": 18750,
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Order_Amendment_Created",
+      "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-01T12:10:00Z",
+      "timestamp": "2026-03-16T09:00:00Z",
       "data": {
-        "VBELN": "9000778521",
+        "VBELN": "9900445566",
         "KUNNR": "0001000002",
-        "status": "Amendment_In_Creation",
-        "order_type": "License_Addition",
-        "parent_order": "9000112233",
+        "status": "In_Creation",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Order_Amendment_Validation",
+      "name": "Order_Step_Compliance_Review",
       "platform": "SAP",
-      "timestamp": "2026-04-01T12:20:00Z",
+      "timestamp": "2026-03-16T11:00:00Z",
       "data": {
-        "VBELN": "9000778521",
+        "VBELN": "9900445566",
         "KUNNR": "0001000002",
-        "status": "Validation_In_Progress",
+        "status": "Pending_Compliance_Approval",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Order_Amendment_Validated",
+      "name": "Order_Step_Approved",
       "platform": "SAP",
-      "timestamp": "2026-04-01T12:35:00Z",
+      "timestamp": "2026-03-18T10:00:00Z",
       "data": {
-        "VBELN": "9000778521",
+        "VBELN": "9900445566",
         "KUNNR": "0001000002",
-        "status": "Validation_Passed",
+        "status": "Compliance_Approved_Active",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T08:15:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "sophie.dubois@pharmainnovate.fr",
+        "summary": "Customer Sophie Dubois initiated chat regarding urgent FDA audit data export request. Access denied due to insufficient permissions for compliance audit portal."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T08:25:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "sophie.dubois@pharmainnovate.fr",
+        "summary": "Agent identified role permission conflict between SAP compliance module and Salesforce account settings. Escalating to IT security and compliance team for urgent resolution."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-01T12:40:00Z",
+      "timestamp": "2026-04-20T08:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
         "status": "active",
-        "urgencyScore": 7,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "category": "License_Provisioning",
-        "change_type": "Standard",
+        "urgencyScore": 10,
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-01T12:45:00Z",
+      "timestamp": "2026-04-20T08:35:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
         "status": "active",
-        "urgencyScore": 7,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "License_Provisioning_Team",
+        "urgencyScore": 10,
+        "assigned_to": "IT_Security_Compliance_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-01T13:15:00Z",
+      "timestamp": "2026-04-20T09:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
         "status": "pending",
-        "urgencyScore": 7,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Provisioning 50 additional Professional licenses for FinanceHub Solutions. Updating license pool and user allocation limits.",
+        "urgencyScore": 10,
+        "work_note": "Identified role conflict: User has Salesforce Compliance_Viewer role but missing SAP Z_AUDIT_EXPORT authorization. Requesting approval from Compliance Officer.",
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
-      }
-    },
-    {
-      "name": "Order_Amendment_Provisioning",
-      "platform": "SAP",
-      "timestamp": "2026-04-01T13:30:00Z",
-      "data": {
-        "VBELN": "9000778521",
-        "KUNNR": "0001000002",
-        "status": "Provisioning_In_Progress",
-        "licenses_added": 50,
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
-      }
-    },
-    {
-      "name": "Order_Amendment_Complete",
-      "platform": "SAP",
-      "timestamp": "2026-04-01T14:00:00Z",
-      "data": {
-        "VBELN": "9000778521",
-        "KUNNR": "0001000002",
-        "status": "Provisioning_Complete",
-        "total_licenses": 150,
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
-      }
-    },
-    {
-      "name": "Invoice_Generated",
-      "platform": "SAP",
-      "timestamp": "2026-04-01T14:15:00Z",
-      "data": {
-        "VBELN": "9000778521",
-        "KUNNR": "0001000002",
-        "invoice_number": "INV-2026-1521",
-        "status": "Invoice_Generated",
-        "amount": 18750,
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-01T14:20:00Z",
+      "timestamp": "2026-04-20T10:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
         "status": "pending",
-        "urgencyScore": 7,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "License provisioning complete. Customer now has 150 total Professional licenses. Invoice INV-2026-1521 generated for $18,750.",
+        "urgencyScore": 10,
+        "work_note": "Compliance Officer approved. Adding Z_AUDIT_EXPORT role to SAP user profile and updating Salesforce permissions to Compliance_Auditor level.",
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Permission_Updated",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T11:00:00Z",
+      "data": {
+        "VBELN": "9900445566",
+        "KUNNR": "0001000002",
+        "status": "User_Role_Updated_Audit_Access_Granted",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T11:15:00Z",
+      "data": {
+        "OppId": "OPP-7788",
+        "Stage": "Closed-Won",
+        "notes": "User permissions upgraded to Compliance_Auditor. Full audit data export access granted per regulatory requirements.",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T11:30:00Z",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 10,
+        "work_note": "Permissions synchronized across all systems. User successfully exported audit data. Compliance requirements met.",
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-01T14:30:00Z",
+      "timestamp": "2026-04-20T12:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "CHG-556677",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
+        "incident_number": "INC-334455",
         "status": "completed",
-        "urgencyScore": 7,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "License_Addition_Successful",
+        "urgencyScore": 10,
+        "resolution_code": "Role_Permissions_Reconfigured_Access_Granted",
+        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customerEmail": "sophie.dubois@pharmainnovate.fr"
       }
     },
     {
-      "name": "Account_Updated",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-01T14:35:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T12:15:00Z",
       "data": {
-        "AccountId": "ACC-99887",
-        "Status": "Active_Customer",
-        "Current_Tier": "Professional",
-        "Total_Licenses": 150,
+        "transcript_id": "TXN_SOPHIE_003",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "priya.sharma@financehub.io"
+        "customer_email": "sophie.dubois@pharmainnovate.fr",
+        "summary": "Agent confirmed successful role reconfiguration and audit data export completion. Customer Sophie confirmed FDA audit data received and expressed gratitude for urgent resolution."
       }
     }
   ]

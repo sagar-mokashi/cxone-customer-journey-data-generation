@@ -1,313 +1,331 @@
 {
   "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from MediHealth Systems requests an urgent subscription upgrade mid-contract, requiring complex approval workflows across Salesforce, SAP provisioning changes, and compliance verification through ServiceNow.",
+  "journey_summary": "Priya Sharma from a financial services company requests urgent data export for regulatory compliance audit, requiring coordination across Salesforce account verification, SAP data extraction, and ServiceNow compliance workflow with strict deadline requirements.",
   "journey_events": [
     {
-      "name": "Account_Review",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-06-15T13:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "landing_page": "/compliance/data-export-request",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-06-15T13:03:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "page_url": "/compliance/audit-support",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T13:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "event_object": "form_field",
+        "event_action": "fill",
+        "metadata": {
+          "form_name": "compliance_data_request",
+          "field": "audit_reference_number"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T13:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "event_object": "submit_button",
+        "event_action": "click",
+        "metadata": {
+          "form_name": "compliance_data_request",
+          "urgency": "high"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-06-01T09:00:00Z",
+      "timestamp": "2026-05-20T10:00:00Z",
       "data": {
-        "AccountId": "ACC-33221",
-        "AccountName": "MediHealth Systems",
-        "Current_Tier": "Professional",
+        "LeadId": "LD-4433",
+        "Status": "New",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-06-01T10:30:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_001",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customer_email": "priya.sharma@medihealth.com",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-06-01T10:32:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_002",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customer_email": "priya.sharma@medihealth.com",
-        "transcript_text": "Priya: We need to upgrade from Professional to Enterprise tier immediately. We're onboarding 500 new users next week and need the advanced security features for HIPAA compliance."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-06-01T10:35:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_003",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customer_email": "priya.sharma@medihealth.com",
-        "transcript_text": "Agent: I understand the urgency, Priya. An Enterprise upgrade requires approval due to the compliance features. Let me check your current contract and create an upgrade opportunity."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-06-01T10:38:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_004",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customer_email": "priya.sharma@medihealth.com",
-        "transcript_text": "Priya: Our current contract runs until December, but we're willing to pay the prorated difference. This is critical for our Q3 expansion."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-06-01T10:40:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_005",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customer_email": "priya.sharma@medihealth.com",
-        "transcript_text": "Agent: Perfect. I'm creating an upgrade opportunity and will have our account manager reach out within 2 hours with pricing. We'll also need to run a compliance verification for the healthcare features."
-      }
-    },
-    {
-      "name": "Opportunity_Created",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-06-01T10:45:00Z",
+      "timestamp": "2026-05-22T11:30:00Z",
       "data": {
-        "OppId": "OPP-66778",
-        "Stage": "Qualification",
-        "Type": "Existing Customer - Upgrade",
-        "Amount": 180000,
+        "LeadId": "LD-4433",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-06-01T13:00:00Z",
+      "timestamp": "2026-05-24T09:00:00Z",
       "data": {
-        "OppId": "OPP-66778",
-        "Stage": "Proposal/Price Quote",
-        "Amount": 180000,
-        "Prorated_Amount": 105000,
+        "OppId": "OPP-8899",
+        "Stage": "Discovery",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-06-01T13:15:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "category": "Compliance_Verification",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-06-01T13:20:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "Compliance_Team",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-06-01T15:00:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "HIPAA compliance verification completed. MediHealth Systems meets all requirements for Enterprise tier healthcare features. BAA on file and current.",
-        "customer_id": "CUST0006",
-        "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-06-02T09:00:00Z",
+      "timestamp": "2026-05-28T13:00:00Z",
       "data": {
-        "OppId": "OPP-66778",
-        "Stage": "Negotiation/Review",
-        "Amount": 180000,
-        "Prorated_Amount": 105000,
+        "OppId": "OPP-8899",
+        "Stage": "Negotiation",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-06-02T14:30:00Z",
+      "timestamp": "2026-06-01T15:00:00Z",
       "data": {
-        "OppId": "OPP-66778",
+        "OppId": "OPP-8899",
         "Stage": "Closed-Won",
-        "Amount": 180000,
-        "Prorated_Amount": 105000,
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-06-02T15:00:00Z",
+      "timestamp": "2026-06-02T08:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000998877",
         "KUNNR": "0001000005",
         "status": "In_Creation",
-        "order_type": "Subscription_Upgrade",
-        "order_amount": 105000,
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Order_Step_Compliance_Check",
+      "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-06-02T15:15:00Z",
+      "timestamp": "2026-06-02T09:30:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000998877",
         "KUNNR": "0001000005",
-        "status": "Pending_Compliance_Approval",
+        "status": "Released_For_Delivery",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
+      }
+    },
+    {
+      "name": "Order_Step_Active",
+      "platform": "SAP",
+      "timestamp": "2026-06-02T10:00:00Z",
+      "data": {
+        "VBELN": "8000998877",
+        "KUNNR": "0001000005",
+        "status": "Service_Active",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@finservicesgroup.in"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T13:30:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_6603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@finservicesgroup.in",
+        "summary": "Customer Priya Sharma initiated urgent chat requesting complete data export for regulatory audit. Audit reference AUD-2026-5544. Deadline: June 20, 2026. Requires all transaction data from SAP Order 8000998877."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T13:40:00Z",
+      "data": {
+        "transcript_id": "TXN_PRIYA_6603",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customer_email": "priya.sharma@finservicesgroup.in",
+        "summary": "Agent recognized regulatory compliance requirement and escalated to Compliance team with high priority. Created ServiceNow ticket for data extraction and secure delivery."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T13:45:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@finservicesgroup.in"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T13:50:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 10,
+        "assigned_to": "Compliance_Data_Team",
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-06-02T15:30:00Z",
+      "timestamp": "2026-06-15T14:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Compliance approval granted for SAP order 8000678901. Authorizing Enterprise tier provisioning with HIPAA features enabled.",
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Verified customer identity and audit legitimacy. Audit reference AUD-2026-5544 confirmed with regulatory body. Initiating SAP data extraction for KUNNR 0001000005.",
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Order_Step_Approved",
+      "name": "Order_Step_Data_Extraction_Started",
       "platform": "SAP",
-      "timestamp": "2026-06-02T15:45:00Z",
+      "timestamp": "2026-06-15T15:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000998877",
         "KUNNR": "0001000005",
-        "status": "Compliance_Approved",
+        "status": "Data_Extraction_In_Progress",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Order_Step_Provisioning",
-      "platform": "SAP",
-      "timestamp": "2026-06-02T16:00:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-16T10:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000005",
-        "status": "Provisioning_In_Progress",
-        "tier_upgrade": "Professional_to_Enterprise",
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "SAP data extraction completed. 2,847 transaction records extracted. Preparing encrypted export package with audit trail documentation.",
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Complete",
+      "name": "Order_Step_Data_Extraction_Complete",
       "platform": "SAP",
-      "timestamp": "2026-06-02T16:30:00Z",
+      "timestamp": "2026-06-16T11:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000998877",
         "KUNNR": "0001000005",
-        "status": "Provisioning_Complete",
-        "new_tier": "Enterprise",
-        "features_enabled": "HIPAA_Compliance_Advanced_Security",
+        "status": "Data_Export_Ready",
+        "export_package_id": "EXP-2026-5544",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Order_Step_Activated",
-      "platform": "SAP",
-      "timestamp": "2026-06-02T17:00:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-16T12:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000005",
-        "status": "Service_Activated",
-        "activation_date": "2026-06-02",
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Encrypted data package EXP-2026-5544 uploaded to secure portal. Access credentials sent to customer via secure email. Package includes full audit trail and data dictionary.",
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-06-02T17:15:00Z",
+      "timestamp": "2026-06-16T13:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "d4e5f6a7-b8c9-0123-defg-bc4567890123",
+        "incident_number": "INC-334455",
         "status": "completed",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "Upgrade_Completed_Compliance_Verified",
+        "urgencyScore": 10,
+        "resolution_code": "Compliance_Data_Export_Delivered",
+        "sys_id": "4d5e6f7a8b9c0123defgbc4567890123",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     },
     {
-      "name": "Account_Updated",
-      "platform": "Salesforce",
-      "timestamp": "2026-06-02T17:20:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-06-16T14:00:00Z",
       "data": {
-        "AccountId": "ACC-33221",
-        "AccountName": "MediHealth Systems",
-        "Current_Tier": "Enterprise",
-        "SAP_Order_Number": "8000678901",
-        "Upgrade_Date": "2026-06-02",
+        "transcript_id": "TXN_PRIYA_6603",
         "customer_id": "CUST0006",
         "contact_id": "50000005",
-        "customerEmail": "priya.sharma@medihealth.com"
+        "customer_email": "priya.sharma@finservicesgroup.in",
+        "summary": "Agent confirmed data export package delivered securely. Priya confirmed successful download and verified data completeness. Customer expressed appreciation for meeting tight deadline."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-16T14:30:00Z",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Closed-Won",
+        "notes": "Regulatory compliance data export completed successfully. Customer audit requirements met ahead of deadline. Strong customer satisfaction.",
+        "customer_id": "CUST0006",
+        "contact_id": "50000005",
+        "customerEmail": "priya.sharma@finservicesgroup.in"
       }
     }
   ]

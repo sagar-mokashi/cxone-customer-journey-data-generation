@@ -39,7 +39,7 @@ Role:
 Objective: 
 - Generate {journeys_per_batch} UNIQUE customer journeys with diverse scenarios (Batch {batch_num}).
 - Each journey must consist of GRANULAR interconnected events across different platforms: CXone (Chat Transcripts) and combination of [SAP (ERP), CRM (Salesforce), and ServiceNow (ITSM)].
-- PHASE 2: Include multiple events per platform showing state transitions and business process flows (e.g., Salesforce: Lead → Opportunity → Won; SAP: Order Created → Status Changes; ServiceNow: Incident lifecycle).
+- PHASE 3: Include multiple events per platform showing state transitions and business process flows (e.g., Web data, Tag manager events, Salesforce: Lead → Opportunity → Won; SAP: Order Created → Status Changes; ServiceNow: Incident lifecycle).
 
 CRITICAL - UNIQUE ID REQUIREMENTS:
 - EACH customer journey MUST have a UNIQUE customer_id from this list: {', '.join(customer_ids)}
@@ -66,15 +66,16 @@ You must follow this custom object schema for all ServiceNow ServiceRequest reco
     contact_id: 8-digit numeric identifier (e.g., 50000000, 50000001) - MUST be unique for each journey
     customerEmail: Primary email (PII) - unique per journey.
     urgencyScore: Number (1-10).
-    status: MUST be one of: ["active", "pending", "completed", "failed"].
+    status: Use a consistent lifecycle per journey (either ["active", "pending", "completed", "failed"] or ["New", "Assigned", "Work_in_Progress", "Resolved"]).
     sys_id: 32-character hex string.
 
 Platform Formatting Rules:
 
 SAP: Use 10-digit numeric strings for KUNNR (Customer Number) and VBELN (Sales Order). Include multiple order status events (e.g., In_Creation, Delivery_Block, Provisioning_Failed).
 Salesforce (Reference): Include multiple opportunity stage transitions (Lead_Converted, Opportunity_Stage_Negotiation, Opportunity_Won).
-CXone: Include ContactInitiated event plus multiple TranscriptSegment events with realistic conversation.
-ServiceNow: Include full incident lifecycle (New → Assigned → Work_in_Progress → Resolved).
+CXone: Include interaction lifecycle events (e.g., Interaction_Step_Inquiry, Interaction_Step_AgentEscalation, Interaction_Step_Resolution) with realistic conversation summaries.
+ServiceNow: Include full incident lifecycle (active/pending/completed/failed OR New/Assigned/Work_in_Progress/Resolved depending on scenario style).
+Web/GTM (Phase 3): Include at least 2 Web events and at least 2 GTM events per journey (e.g., Web_Session_Started, Page_View, Tag_Manager_Event, CTA_Click) before or around first CRM interaction.
 Timestamps: Ensure events follow a logical chronological order with realistic time gaps between platform events.
 
 Output Format:
@@ -100,7 +101,7 @@ MANDATORY Instructions:
 - ENSURE EVERY KUNNR in this batch is UNIQUE (no repeats)
 - Vary the customers' industries, company sizes, and geographic regions
 - Vary customer names, emails, and company names across all journeys
-- PHASE 2: Each journey should have 8-12+ events per platform showing realistic business processes (not just single events)
+- PHASE 3: Each journey should include rich multi-step progression (typically 12+ total events across platforms, not isolated single events)
 - YOU MUST CREATE a combination of CXone and all 3 platforms (SAP, Salesforce, ServiceNow) in each journey
 - Focus on creating realistic and coherent narratives that could plausibly occur in a real customer journey
 - Ensure timestamps are realistic and in chronological order within each journey

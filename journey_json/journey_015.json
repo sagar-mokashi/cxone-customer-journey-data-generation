@@ -1,307 +1,330 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services firm requests an urgent account upgrade to enterprise tier, but encounters delivery delays and access permission issues requiring coordination across all systems.",
+  "customer": "Sophie Dubois",
+  "journey_summary": "Sophie Dubois from a financial services firm reports a critical data export failure for regulatory audit requirements, triggering an urgent investigation into system access permissions and data integrity issues across multiple platforms.",
   "journey_events": [
+    {
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-20T08:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-890",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "landing_page": "/compliance/data-export",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-20T08:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-890",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "page_url": "/compliance/audit-reports",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-20T08:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-890",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "event_object": "export_button",
+        "event_action": "click",
+        "metadata": {
+          "export_type": "regulatory_audit",
+          "date_range": "2025-Q4"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-20T08:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-890",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "event_object": "error_modal",
+        "event_action": "display",
+        "metadata": {
+          "error_code": "EXPORT_FAILED_403",
+          "error_message": "Insufficient permissions"
+        }
+      }
+    },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T07:00:00Z",
+      "timestamp": "2026-03-01T09:00:00Z",
       "data": {
-        "LeadId": "LD-4455",
+        "LeadId": "LD-9900",
         "Status": "New",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T09:00:00Z",
+      "timestamp": "2026-03-05T10:30:00Z",
       "data": {
-        "LeadId": "LD-4455",
+        "LeadId": "LD-9900",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T11:00:00Z",
+      "timestamp": "2026-03-08T11:00:00Z",
       "data": {
-        "OppId": "OPP-3389",
-        "Stage": "Proposal",
+        "OppId": "OPP-7788",
+        "Stage": "Discovery",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T14:00:00Z",
+      "data": {
+        "OppId": "OPP-7788",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T15:00:00Z",
+      "timestamp": "2026-03-20T10:00:00Z",
       "data": {
-        "OppId": "OPP-3389",
+        "OppId": "OPP-7788",
         "Stage": "Closed-Won",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-20T15:30:00Z",
+      "timestamp": "2026-03-20T11:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000014",
         "status": "In_Creation",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Credit_Check",
-      "platform": "SAP",
-      "timestamp": "2026-03-20T16:00:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000014",
-        "status": "Credit_Check_Passed",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Delivery_Block",
-      "platform": "SAP",
-      "timestamp": "2026-03-21T08:00:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000014",
-        "status": "Blocked_Compliance_Review_Required",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T09:00:00Z",
-      "data": {
-        "transcript_id": "TXN_INIT_5014",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T09:02:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5014_01",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Priya: We upgraded to Enterprise tier yesterday, but I see order 8000678901 is blocked for compliance review. We need access urgently for our quarterly audit."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T09:05:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5014_02",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: I understand the urgency, Priya. Financial services accounts require additional compliance verification. Let me expedite this review process for you."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T09:08:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5014_03",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Priya: How long will this take? We have auditors arriving tomorrow and need full system access."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T09:10:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5014_04",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: I'm creating a high-priority ticket for our compliance team. They'll fast-track your review and provision access within 3 hours."
-      }
-    },
-    {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-21T09:15:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 9,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-21T09:20:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 9,
-        "assigned_to": "Compliance_Team",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-21T10:00:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 9,
-        "work_note": "Compliance documentation verified for financial services tier. Approving enterprise access permissions.",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Compliance_Approved",
-      "platform": "SAP",
-      "timestamp": "2026-03-21T10:30:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000014",
-        "status": "Compliance_Approved",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning",
-      "platform": "SAP",
-      "timestamp": "2026-03-21T11:00:00Z",
-      "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000014",
-        "status": "Provisioning_In_Progress",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-03-21T11:30:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 9,
-        "work_note": "Enterprise tier provisioned. Configuring role-based access controls and audit logging features.",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Order_Step_Completed",
       "platform": "SAP",
-      "timestamp": "2026-03-21T12:00:00Z",
+      "timestamp": "2026-03-25T10:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000014",
-        "status": "Provisioning_Complete",
+        "status": "Service_Active",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Access_Error",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T08:20:00Z",
+      "data": {
+        "VBELN": "8000990011",
+        "KUNNR": "0001000014",
+        "status": "Data_Export_Permission_Error",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T08:30:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_5014",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Customer Sophie Dubois initiated urgent chat regarding critical data export failure for regulatory audit. Error 403 - Insufficient permissions. Audit deadline is in 48 hours."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-04-20T08:40:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_5014",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Agent identified critical compliance issue with data export permissions. Escalating to security and compliance team for immediate investigation and resolution. P1 priority due to regulatory deadline."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T08:45:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T08:50:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
+        "status": "active",
+        "urgencyScore": 10,
+        "assigned_to": "Security_Compliance_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T09:15:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Investigating permission mismatch. Customer role in SAP shows compliance_viewer but Salesforce shows compliance_admin. Role synchronization failure detected.",
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T09:45:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Root cause identified: Role provisioning script failed during initial setup. Manually updating SAP role to compliance_admin with data export permissions.",
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Permissions_Updated",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T10:00:00Z",
+      "data": {
+        "VBELN": "8000990011",
+        "KUNNR": "0001000014",
+        "status": "Permissions_Updated_Compliance_Admin",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-20T10:15:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Permissions updated successfully. Testing data export functionality for Q4 2025 audit data. Export completed successfully. Verifying data integrity.",
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Export_Successful",
+      "platform": "SAP",
+      "timestamp": "2026-04-20T10:30:00Z",
+      "data": {
+        "VBELN": "8000990011",
+        "KUNNR": "0001000014",
+        "status": "Data_Export_Completed",
+        "customer_id": "CUST0015",
+        "contact_id": "50000014",
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-21T12:15:00Z",
+      "timestamp": "2026-04-20T10:45:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
+        "incident_number": "INC-990011",
         "status": "completed",
-        "urgencyScore": 9,
-        "resolution_code": "Enterprise_Access_Provisioned",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "resolution_code": "Permission_Sync_Fixed_Export_Successful",
+        "sys_id": "4d5e6f7a8b9c0123def0345678901234",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-03-21T12:20:00Z",
+      "timestamp": "2026-04-20T11:00:00Z",
       "data": {
-        "transcript_id": "TXN_MSG_5014_05",
+        "transcript_id": "TXN_SOPHIE_5014",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Agent: Great news, Priya! Your enterprise tier access has been fully provisioned. All audit logging and compliance features are now active."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-21T12:22:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5014_06",
-        "customer_id": "CUST0015",
-        "contact_id": "50000014",
-        "customer_email": "priya.sharma@financialservices.com",
-        "transcript_text": "Priya: Perfect timing! Thank you for expediting this. I can confirm access is working on my end."
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Agent confirmed permission issue resolved and data export completed successfully. Customer Sophie verified audit data integrity and confirmed all required reports are now accessible for regulatory submission."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-03-21T12:30:00Z",
+      "timestamp": "2026-04-20T11:15:00Z",
       "data": {
-        "OppId": "OPP-3389",
+        "OppId": "OPP-7788",
         "Stage": "Closed-Won",
-        "notes": "Enterprise tier successfully provisioned with compliance approval. Customer satisfied with expedited delivery.",
+        "notes": "Critical permission sync issue resolved. Role provisioning script failure corrected. Customer able to complete regulatory audit export within deadline.",
         "customer_id": "CUST0015",
         "contact_id": "50000014",
-        "customerEmail": "priya.sharma@financialservices.com"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     }
   ]

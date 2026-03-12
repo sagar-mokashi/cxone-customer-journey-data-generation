@@ -1,272 +1,313 @@
 {
   "customer": "Maria Chen",
-  "journey_summary": "Maria Chen from a healthcare provider encounters a critical billing dispute after receiving an invoice with unexpected charges. The issue escalates through multiple systems requiring investigation across Salesforce, SAP, CXone, and ServiceNow.",
+  "journey_summary": "Maria Chen from a healthcare technology company experiences a critical billing dispute after an unexpected invoice charge for services not yet delivered, requiring escalation through multiple systems and eventual refund processing.",
   "journey_events": [
     {
-      "name": "Lead_Converted",
-      "platform": "Salesforce",
-      "timestamp": "2026-02-10T09:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-10T09:00:00Z",
       "data": {
-        "LeadId": "LD-8821",
-        "ConvertedStatus": "Qualified",
+        "visitor_id": "VISITOR-HEALTH-201",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "landing_page": "/billing/invoice-history",
+        "device": "desktop"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
-      "platform": "Salesforce",
-      "timestamp": "2026-02-15T10:30:00Z",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-10T09:05:00Z",
       "data": {
-        "OppId": "OPP-7821",
-        "Stage": "Proposal",
+        "visitor_id": "VISITOR-HEALTH-201",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "page_url": "/billing/invoice-detail/INV-998877",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T09:08:00Z",
+      "data": {
+        "visitor_id": "VISITOR-HEALTH-201",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "event_object": "dispute_button",
+        "event_action": "click",
+        "metadata": {
+          "invoice_id": "INV-998877",
+          "amount": "45000.00"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T09:12:00Z",
+      "data": {
+        "visitor_id": "VISITOR-HEALTH-201",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "event_object": "chat_widget",
+        "event_action": "open",
+        "metadata": {
+          "source": "billing_page"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T10:00:00Z",
+      "data": {
+        "LeadId": "LD-7788",
+        "Status": "New",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T14:30:00Z",
+      "data": {
+        "LeadId": "LD-7788",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-20T11:00:00Z",
+      "data": {
+        "OppId": "OPP-3344",
+        "Stage": "Discovery",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-02-20T14:00:00Z",
+      "timestamp": "2026-03-25T16:00:00Z",
       "data": {
-        "OppId": "OPP-7821",
+        "OppId": "OPP-3344",
         "Stage": "Negotiation",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-02-25T16:00:00Z",
+      "timestamp": "2026-04-01T10:00:00Z",
       "data": {
-        "OppId": "OPP-7821",
+        "OppId": "OPP-3344",
         "Stage": "Closed-Won",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-02-25T16:30:00Z",
+      "timestamp": "2026-04-01T11:00:00Z",
       "data": {
-        "VBELN": "8000456789",
+        "VBELN": "8000445566",
         "KUNNR": "0001000012",
         "status": "In_Creation",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Order_Step_Credit_Check",
+      "name": "Order_Step_Billing_Error",
       "platform": "SAP",
-      "timestamp": "2026-02-25T17:00:00Z",
+      "timestamp": "2026-04-05T08:00:00Z",
       "data": {
-        "VBELN": "8000456789",
+        "VBELN": "8000445566",
         "KUNNR": "0001000012",
-        "status": "Credit_Check_Passed",
+        "status": "Billing_Document_Created_Prematurely",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Invoice_Generated",
       "platform": "SAP",
-      "timestamp": "2026-02-26T08:00:00Z",
+      "timestamp": "2026-04-05T09:00:00Z",
       "data": {
-        "VBELN": "8000456789",
+        "VBELN": "8000445566",
         "KUNNR": "0001000012",
-        "status": "Released_For_Delivery",
+        "status": "Invoice_INV-998877_Generated",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Created",
-      "platform": "SAP",
-      "timestamp": "2026-03-01T09:00:00Z",
-      "data": {
-        "VBELN": "8000456789",
-        "KUNNR": "0001000012",
-        "invoice_number": "INV-2026-3345",
-        "status": "Invoice_Generated",
-        "amount": "125000.00",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
-      }
-    },
-    {
-      "name": "Invoice_Disputed",
-      "platform": "SAP",
-      "timestamp": "2026-03-05T10:30:00Z",
-      "data": {
-        "VBELN": "8000456789",
-        "KUNNR": "0001000012",
-        "invoice_number": "INV-2026-3345",
-        "status": "Disputed_Pricing_Error",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-03-05T10:15:00Z",
+      "timestamp": "2026-04-10T09:15:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_5012",
+        "transcript_id": "TXN_MARIA_5012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customer_email": "maria.chen@healthcareprovider.com",
-        "transcript_text": "System Event: Maria Chen initiated chat."
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Customer Maria Chen initiated chat regarding unexpected invoice INV-998877 for $45,000 for services not yet delivered. Order 8000445566 is still in provisioning phase."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-03-05T10:17:00Z",
+      "timestamp": "2026-04-10T09:25:00Z",
       "data": {
-        "transcript_id": "TXN_MSG_5012_01",
+        "transcript_id": "TXN_MARIA_5012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customer_email": "maria.chen@healthcareprovider.com",
-        "transcript_text": "Maria: I just received invoice INV-2026-3345 for $125,000, but our agreed contract price was $95,000. This is a significant discrepancy."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-05T10:19:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5012_02",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customer_email": "maria.chen@healthcareprovider.com",
-        "transcript_text": "Agent: I apologize for the confusion, Maria. Let me pull up your contract details and investigate this billing error immediately."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-05T10:22:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5012_03",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customer_email": "maria.chen@healthcareprovider.com",
-        "transcript_text": "Maria: This needs to be resolved urgently. We cannot process payment until the invoice reflects the correct amount."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-05T10:25:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_5012_04",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customer_email": "maria.chen@healthcareprovider.com",
-        "transcript_text": "Agent: Understood. I'm creating a high-priority ticket for our billing team to review and correct this immediately. You'll receive updates within 2 hours."
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Agent confirmed billing error - invoice generated before service delivery. Escalating to billing operations for immediate invoice reversal and refund processing."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-05T10:30:00Z",
+      "timestamp": "2026-04-10T09:30:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992211",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
+        "incident_number": "INC-556677",
         "status": "active",
         "urgencyScore": 9,
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-05T10:35:00Z",
+      "timestamp": "2026-04-10T09:35:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992211",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
+        "incident_number": "INC-556677",
         "status": "active",
         "urgencyScore": 9,
-        "assigned_to": "Billing_Dispute_Team",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "assigned_to": "Billing_Operations_Team",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-05T11:15:00Z",
+      "timestamp": "2026-04-10T10:00:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992211",
-        "status": "active",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
+        "incident_number": "INC-556677",
+        "status": "pending",
         "urgencyScore": 9,
-        "work_note": "Reviewed contract OPP-7821. Confirmed pricing error in SAP. Standard rate applied instead of negotiated rate. Initiating invoice correction.",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Verified invoice INV-998877 generated in error. Order 8000445566 still in provisioning. Initiating invoice cancellation in SAP.",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Corrected",
+      "name": "Order_Step_Invoice_Cancelled",
       "platform": "SAP",
-      "timestamp": "2026-03-05T12:00:00Z",
+      "timestamp": "2026-04-10T10:30:00Z",
       "data": {
-        "VBELN": "8000456789",
+        "VBELN": "8000445566",
         "KUNNR": "0001000012",
-        "invoice_number": "INV-2026-3345-REV",
-        "status": "Invoice_Revised",
-        "amount": "95000.00",
+        "status": "Invoice_Cancelled",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-10T11:00:00Z",
+      "data": {
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
+        "incident_number": "INC-556677",
+        "status": "pending",
+        "urgencyScore": 9,
+        "work_note": "Invoice cancelled successfully. Processing credit memo and refund for $45,000 to customer account.",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Order_Step_Credit_Issued",
+      "platform": "SAP",
+      "timestamp": "2026-04-10T11:30:00Z",
+      "data": {
+        "VBELN": "8000445566",
+        "KUNNR": "0001000012",
+        "status": "Credit_Memo_Issued",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-05T12:30:00Z",
+      "timestamp": "2026-04-10T12:00:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992211",
+        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
+        "incident_number": "INC-556677",
         "status": "completed",
         "urgencyScore": 9,
-        "resolution_code": "Invoice_Corrected_Pricing_Error",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "resolution_code": "Billing_Error_Corrected_Refund_Issued",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-10T12:15:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_5012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Agent confirmed invoice cancellation and credit memo issued. Customer Maria confirmed receipt of credit notification and expressed satisfaction with resolution speed."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-03-05T13:00:00Z",
+      "timestamp": "2026-04-10T12:30:00Z",
       "data": {
-        "OppId": "OPP-7821",
+        "OppId": "OPP-3344",
         "Stage": "Closed-Won",
-        "notes": "Billing dispute resolved. Corrected invoice issued.",
+        "notes": "Billing error resolved. Invoice cancelled and credit issued. Customer satisfied with response time.",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthcareprovider.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     }
   ]

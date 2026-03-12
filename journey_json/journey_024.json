@@ -1,282 +1,329 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services firm requests an urgent subscription upgrade but encounters access permission conflicts across systems, requiring coordinated resolution through Salesforce account management, SAP provisioning, CXone support, and ServiceNow access control.",
+  "customer": "Elena Popescu",
+  "journey_summary": "Elena Popescu from a financial services firm requests urgent data export for regulatory compliance audit, encountering SAP data extraction failures and requiring coordinated resolution across compliance and technical teams.",
   "journey_events": [
     {
-      "name": "Lead_Converted",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-15T07:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-15T09:00:00Z",
       "data": {
-        "LeadId": "LD-6624",
-        "ConvertedStatus": "Qualified",
+        "visitor_id": "VISITOR-FIN-633",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "landing_page": "/compliance/data-export-portal",
+        "device": "desktop"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-16T09:00:00Z",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-15T09:05:00Z",
       "data": {
-        "OppId": "OPP-3324",
-        "Stage": "Proposal",
+        "visitor_id": "VISITOR-FIN-633",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "page_url": "/compliance/audit-request-form",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T09:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-633",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "event_object": "export_request_form",
+        "event_action": "submit",
+        "metadata": {
+          "export_type": "full_transaction_history",
+          "date_range": "2025-01-01_to_2026-04-15"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T09:12:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-633",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "event_object": "urgent_support_button",
+        "event_action": "click",
+        "metadata": {
+          "reason": "regulatory_deadline"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-01T10:00:00Z",
+      "data": {
+        "LeadId": "LD-6633",
+        "Status": "New",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "elena.popescu@finservices.ro"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-05T11:00:00Z",
+      "data": {
+        "LeadId": "LD-6633",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "elena.popescu@finservices.ro"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-08T09:00:00Z",
+      "data": {
+        "OppId": "OPP-8833",
+        "Stage": "Discovery",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "elena.popescu@finservices.ro"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-12T14:00:00Z",
+      "data": {
+        "OppId": "OPP-8833",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-18T13:00:00Z",
+      "timestamp": "2026-03-15T10:00:00Z",
       "data": {
-        "OppId": "OPP-3324",
+        "OppId": "OPP-8833",
         "Stage": "Closed-Won",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-18T13:30:00Z",
+      "timestamp": "2026-03-15T11:00:00Z",
       "data": {
-        "VBELN": "8000678923",
+        "VBELN": "8000990023",
         "KUNNR": "0001000023",
         "status": "In_Creation",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-03-18T14:00:00Z",
+      "timestamp": "2026-03-15T12:00:00Z",
       "data": {
-        "VBELN": "8000678923",
+        "VBELN": "8000990023",
         "KUNNR": "0001000023",
-        "status": "Released",
+        "status": "Released_Active",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Started",
+      "name": "Order_Step_Data_Export_Requested",
       "platform": "SAP",
-      "timestamp": "2026-03-18T15:00:00Z",
+      "timestamp": "2026-04-15T09:15:00Z",
       "data": {
-        "VBELN": "8000678923",
+        "VBELN": "8000990023",
         "KUNNR": "0001000023",
-        "status": "Provisioning_In_Progress",
+        "status": "Data_Export_Initiated",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-03-19T08:00:00Z",
+      "name": "Order_Step_Export_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-04-15T09:45:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_201",
+        "VBELN": "8000990023",
+        "KUNNR": "0001000023",
+        "status": "Error_Data_Volume_Exceeded_Limit",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-03-19T08:02:00Z",
+      "timestamp": "2026-04-15T10:00:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_202",
+        "transcript_id": "TXN_INIT_8023",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "Priya: Good morning. We upgraded to the Premium tier yesterday, but I'm getting access denied errors when trying to use the advanced analytics module. Can you help?"
+        "customer_email": "elena.popescu@finservices.ro",
+        "summary": "Customer Elena Popescu initiated urgent chat regarding failed data export for regulatory audit. Deadline is April 18th. Export request for Order 8000990023 failed due to data volume limits."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-03-19T08:05:00Z",
+      "timestamp": "2026-04-15T10:15:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_203",
+        "transcript_id": "TXN_INIT_8023",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "Agent: Hello Priya, let me check your account. I can see your order 8000678923 is in provisioning status. The access permissions should have been updated automatically. Let me investigate this."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-19T08:08:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_204",
-        "customer_id": "CUST0024",
-        "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "Priya: This is time-sensitive. We have a client presentation at 2 PM today and need access to the analytics dashboard. Is there a way to expedite this?"
+        "customer_email": "elena.popescu@finservices.ro",
+        "summary": "Agent recognized regulatory urgency and escalated to Compliance Operations and Data Engineering teams for immediate manual extraction process."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-19T08:15:00Z",
+      "timestamp": "2026-04-15T10:20:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-990023",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
         "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-19T08:20:00Z",
+      "timestamp": "2026-04-15T10:25:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-990023",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
         "status": "active",
-        "urgencyScore": 8,
-        "assigned_to": "Access_Management_Team",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "assigned_to": "Compliance_Data_Engineering_Team",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-19T09:00:00Z",
+      "timestamp": "2026-04-15T11:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-990023",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
         "status": "pending",
-        "urgencyScore": 8,
-        "work_note": "Issue identified: Role conflict in identity management system. Customer has both Standard and Premium roles assigned, causing permission denial. Removing legacy Standard role.",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "work_note": "Regulatory audit export request confirmed. Data volume is 2.3TB exceeding standard export limit. Initiating batch segmented extraction process.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-03-19T09:15:00Z",
-      "data": {
-        "VBELN": "8000678923",
-        "KUNNR": "0001000023",
-        "status": "Provisioning_Error_Role_Conflict",
-        "customer_id": "CUST0024",
-        "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-19T09:45:00Z",
+      "timestamp": "2026-04-15T13:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-990023",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
         "status": "pending",
-        "urgencyScore": 8,
-        "work_note": "Legacy role removed. Triggering SAP provisioning retry with clean Premium role assignment.",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "work_note": "Batch extraction completed. Data compiled into 5 encrypted archive files. Uploading to secure compliance portal with access credentials.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Retry",
+      "name": "Order_Step_Export_Completed",
       "platform": "SAP",
-      "timestamp": "2026-03-19T10:00:00Z",
+      "timestamp": "2026-04-15T13:30:00Z",
       "data": {
-        "VBELN": "8000678923",
+        "VBELN": "8000990023",
         "KUNNR": "0001000023",
-        "status": "Provisioning_Retry_Initiated",
+        "status": "Data_Export_Completed_Manual",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Complete",
-      "platform": "SAP",
-      "timestamp": "2026-03-19T10:30:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-15T14:00:00Z",
       "data": {
-        "VBELN": "8000678923",
-        "KUNNR": "0001000023",
-        "status": "Provisioning_Complete",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "All 5 archive files uploaded successfully. Access credentials sent to customer via secure email. Data integrity verification completed.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-19T10:45:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_205",
-        "customer_id": "CUST0024",
-        "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "Agent: Great news, Priya! The access issue has been resolved. You should now have full access to the Premium analytics module. Can you try logging in again?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-03-19T10:48:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_206",
-        "customer_id": "CUST0024",
-        "contact_id": "50000023",
-        "customer_email": "priya.sharma@financialservices.in",
-        "transcript_text": "Priya: Perfect! I can access everything now. Thank you for the quick resolution. This will definitely help with our presentation today."
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-03-19T11:00:00Z",
+      "timestamp": "2026-04-15T14:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-990023",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-101123",
         "status": "completed",
-        "urgencyScore": 8,
-        "resolution_code": "Role_Conflict_Resolved_Access_Granted",
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
+        "urgencyScore": 10,
+        "resolution_code": "Manual_Compliance_Export_Delivered",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     },
     {
-      "name": "Opportunity_Stage_Active",
-      "platform": "Salesforce",
-      "timestamp": "2026-03-19T11:30:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-15T15:00:00Z",
       "data": {
-        "OppId": "OPP-3324",
-        "Stage": "Active_Customer",
+        "transcript_id": "TXN_INIT_8023",
         "customer_id": "CUST0024",
         "contact_id": "50000023",
-        "customerEmail": "priya.sharma@financialservices.in"
+        "customer_email": "elena.popescu@finservices.ro",
+        "summary": "Agent confirmed all data export files are available on secure portal. Customer Elena Popescu verified successful download and expressed gratitude for meeting the urgent regulatory deadline."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T15:30:00Z",
+      "data": {
+        "OppId": "OPP-8833",
+        "Stage": "Closed-Won",
+        "notes": "Urgent regulatory compliance data export completed successfully. Manual batch extraction process executed due to volume constraints. Customer audit deadline met.",
+        "customer_id": "CUST0024",
+        "contact_id": "50000023",
+        "customerEmail": "elena.popescu@finservices.ro"
       }
     }
   ]

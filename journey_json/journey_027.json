@@ -1,300 +1,329 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from FinanceHub Corp requests an urgent subscription upgrade to premium tier but encounters compliance verification delays, requiring coordination between sales, legal, and technical teams across multiple platforms.",
+  "customer": "Sophie Dubois",
+  "journey_summary": "Sophie Dubois from a financial services firm encounters a critical compliance audit request requiring immediate data export and system access verification across multiple platforms, with strict regulatory deadlines.",
   "journey_events": [
+    {
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-06-15T07:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-827",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "landing_page": "/compliance/data-export",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-06-15T07:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-827",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "page_url": "/compliance/audit-request-form",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T07:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-827",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "event_object": "form_field",
+        "event_action": "input",
+        "metadata": {
+          "field_name": "audit_reference_number",
+          "value": "AUD-2026-FR-8827"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T07:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-827",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "event_object": "submit_button",
+        "event_action": "click",
+        "metadata": {
+          "form_type": "urgent_compliance_request"
+        }
+      }
+    },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-28T08:00:00Z",
+      "timestamp": "2026-05-01T09:00:00Z",
       "data": {
-        "LeadId": "LD-99887",
+        "LeadId": "LD-4427",
         "Status": "New",
-        "Source": "Inbound_Request",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-28T09:30:00Z",
+      "timestamp": "2026-05-05T10:30:00Z",
       "data": {
-        "LeadId": "LD-99887",
+        "LeadId": "LD-4427",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
-      "name": "Opportunity_Stage_Qualification",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-28T10:00:00Z",
+      "timestamp": "2026-05-08T11:00:00Z",
       "data": {
-        "OppId": "OPP-66543",
-        "Stage": "Qualification",
-        "Product": "Premium Compliance Suite",
+        "OppId": "OPP-3327",
+        "Stage": "Discovery",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-28T11:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_001",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-28T11:02:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_002",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Priya: We need to upgrade from Standard to Premium tier immediately. We have a regulatory audit starting next week and need the advanced compliance features."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-28T11:05:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_003",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Agent: I understand the urgency, Ms. Sharma. The Premium tier requires additional compliance verification due to financial services regulations. Let me start that process right away."
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-28T11:15:00Z",
+      "timestamp": "2026-05-15T14:00:00Z",
       "data": {
-        "OppId": "OPP-66543",
+        "OppId": "OPP-3327",
         "Stage": "Negotiation",
-        "Amount": 85000,
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-28T11:20:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "short_description": "Premium Upgrade - Compliance Verification Required",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-28T11:25:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "Compliance_Verification_Team",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-28T14:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_004",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Priya: I received an email about compliance verification. How long will this take? We're under extreme time pressure."
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-28T14:30:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Compliance documents received. Initiating expedited review due to customer audit timeline.",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-29T09:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_005",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Agent: Good morning, Ms. Sharma. Your compliance verification has been approved. We're now processing your upgrade to Premium tier."
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-29T09:15:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "Compliance approved. Triggering SAP order creation for Premium tier upgrade.",
-        "customer_id": "CUST0027",
-        "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-29T09:30:00Z",
+      "timestamp": "2026-05-20T16:00:00Z",
       "data": {
-        "OppId": "OPP-66543",
+        "OppId": "OPP-3327",
         "Stage": "Closed-Won",
-        "Amount": 85000,
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-29T10:00:00Z",
+      "timestamp": "2026-05-20T16:30:00Z",
       "data": {
-        "VBELN": "8000789012",
+        "VBELN": "8000998877",
         "KUNNR": "0001000026",
         "status": "In_Creation",
-        "order_type": "Subscription_Upgrade",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-29T10:30:00Z",
+      "timestamp": "2026-05-21T08:00:00Z",
       "data": {
-        "VBELN": "8000789012",
+        "VBELN": "8000998877",
         "KUNNR": "0001000026",
-        "status": "Released_For_Provisioning",
+        "status": "Active_Enterprise_Tier",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
-      "name": "Order_Step_Provisioned",
+      "name": "Order_Step_Compliance_Flag",
       "platform": "SAP",
-      "timestamp": "2026-04-29T11:00:00Z",
+      "timestamp": "2026-06-15T07:20:00Z",
       "data": {
-        "VBELN": "8000789012",
+        "VBELN": "8000998877",
         "KUNNR": "0001000026",
-        "status": "Provisioned_Active",
-        "tier": "Premium_Compliance",
+        "status": "Compliance_Audit_Requested",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-29T11:15:00Z",
+      "timestamp": "2026-06-15T07:30:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_006",
+        "transcript_id": "TXN_SOPHIE_5026",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Agent: Ms. Sharma, your Premium tier upgrade is complete. All advanced compliance features are now active in your account."
+        "customer_email": "sophie.dubois@financecorp.fr",
+        "summary": "Customer Sophie Dubois initiated urgent chat regarding regulatory compliance audit AUD-2026-FR-8827. Requires complete data export for Order 8000998877 including all transaction logs, user access records, and system configurations. Deadline: 48 hours per French financial regulator ACPR."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-29T11:18:00Z",
+      "timestamp": "2026-06-15T07:45:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_007",
+        "transcript_id": "TXN_SOPHIE_5026",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customer_email": "priya.sharma@financehub.com",
-        "transcript_text": "Priya: Excellent! I can see all the new features. Thank you for expediting this - you've saved us from a potential audit issue."
+        "customer_email": "sophie.dubois@financecorp.fr",
+        "summary": "Agent recognized critical regulatory compliance request with legal deadline. Escalating to compliance operations team and legal department for immediate priority handling. Creating P1 incident."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T07:50:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T07:55:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
+        "status": "active",
+        "urgencyScore": 10,
+        "assigned_to": "Compliance_Operations_Team",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T09:00:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Initiated comprehensive data extraction from SAP, Salesforce, and internal audit logs for KUNNR 0001000026. Legal team reviewing data classification and redaction requirements per GDPR and French banking regulations.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T14:00:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Data extraction complete. Generated encrypted audit package containing: transaction logs (2,847 records), user access logs (156 events), system configuration snapshots, and compliance certifications. Package size: 2.3GB. Awaiting legal approval for release.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Audit_Package_Ready",
+      "platform": "SAP",
+      "timestamp": "2026-06-15T15:00:00Z",
+      "data": {
+        "VBELN": "8000998877",
+        "KUNNR": "0001000026",
+        "status": "Audit_Package_Generated",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T16:00:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
+        "status": "active",
+        "urgencyScore": 10,
+        "work_note": "Legal approval received. Secure download link generated with 7-day expiration and audit trail logging. Sending credentials to customer via encrypted email.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Audit_Delivered",
+      "platform": "SAP",
+      "timestamp": "2026-06-15T16:30:00Z",
+      "data": {
+        "VBELN": "8000998877",
+        "KUNNR": "0001000026",
+        "status": "Audit_Package_Delivered",
+        "customer_id": "CUST0027",
+        "contact_id": "50000026",
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-29T11:30:00Z",
+      "timestamp": "2026-06-15T17:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901226",
+        "incident_number": "INC-110027",
         "status": "completed",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "Upgrade_Completed_Compliance_Verified",
+        "urgencyScore": 10,
+        "resolution_code": "Compliance_Audit_Package_Delivered",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901226",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     },
     {
-      "name": "Order_Step_Completed",
-      "platform": "SAP",
-      "timestamp": "2026-04-29T12:00:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T17:30:00Z",
       "data": {
-        "VBELN": "8000789012",
-        "KUNNR": "0001000026",
-        "status": "Order_Completed",
+        "transcript_id": "TXN_SOPHIE_5026",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customer_email": "sophie.dubois@financecorp.fr",
+        "summary": "Agent confirmed secure audit package delivered with all requested data. Customer Sophie Dubois confirmed successful download and verified package integrity. Expressed satisfaction with rapid turnaround meeting regulatory deadline with 30 hours to spare."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-29T12:30:00Z",
+      "timestamp": "2026-06-15T18:00:00Z",
       "data": {
-        "OppId": "OPP-66543",
+        "OppId": "OPP-3327",
         "Stage": "Closed-Won",
-        "Notes": "Expedited compliance verification and upgrade completed successfully",
+        "notes": "Compliance audit request fulfilled successfully within regulatory deadline. Customer highly satisfied with compliance team responsiveness. Strengthened relationship with financial services vertical.",
         "customer_id": "CUST0027",
         "contact_id": "50000026",
-        "customerEmail": "priya.sharma@financehub.com"
+        "customerEmail": "sophie.dubois@financecorp.fr"
       }
     }
   ]

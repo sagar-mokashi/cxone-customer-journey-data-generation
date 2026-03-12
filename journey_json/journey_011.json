@@ -1,303 +1,360 @@
 {
-  "customer": "James Okonkwo",
-  "journey_summary": "James Okonkwo from a manufacturing company experiences a critical system integration failure where SAP order data is not syncing to their internal systems, requiring urgent technical support through CXone and a comprehensive ServiceNow incident lifecycle.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a financial services firm experiences a critical subscription renewal failure due to expired payment method, leading to service suspension, urgent escalation, and multi-platform coordination to restore access before month-end reporting deadline.",
   "journey_events": [
     {
-      "name": "Lead_Converted",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-15T06:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-22T06:45:00Z",
       "data": {
-        "LeadId": "LD-88776",
-        "ConvertedStatus": "Qualified",
+        "visitor_id": "VISITOR-FIN-502",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "landing_page": "/account/subscription-status",
+        "device": "tablet"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-15T08:00:00Z",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-22T06:50:00Z",
       "data": {
-        "OppId": "OPP-55443",
-        "Stage": "Proposal_Submitted",
+        "visitor_id": "VISITOR-FIN-502",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "event_object": "alert_banner",
+        "event_action": "view",
+        "metadata": {
+          "alert_type": "payment_failed",
+          "subscription_id": "SUB-ENT-9988"
+        }
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-22T06:52:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-502",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "page_url": "/account/payment-methods",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-22T06:55:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-502",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "event_object": "update_payment_button",
+        "event_action": "click",
+        "metadata": {
+          "payment_method_type": "credit_card"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-10T09:00:00Z",
+      "data": {
+        "LeadId": "LD-6655",
+        "Status": "New",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "d.okafor@globalfinancecorp.com"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-15T11:30:00Z",
+      "data": {
+        "LeadId": "LD-6655",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "d.okafor@globalfinancecorp.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-18T10:00:00Z",
+      "data": {
+        "OppId": "OPP-4422",
+        "Stage": "Discovery",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T10:00:00Z",
+      "timestamp": "2026-02-25T14:00:00Z",
       "data": {
-        "OppId": "OPP-55443",
+        "OppId": "OPP-4422",
         "Stage": "Negotiation",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T14:00:00Z",
+      "timestamp": "2026-03-01T16:00:00Z",
       "data": {
-        "OppId": "OPP-55443",
+        "OppId": "OPP-4422",
         "Stage": "Closed-Won",
-        "Amount": 125000,
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-15T14:30:00Z",
+      "timestamp": "2026-03-02T08:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778899",
         "KUNNR": "0001000010",
         "status": "In_Creation",
-        "order_type": "Enterprise_Integration_Package",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-04-15T15:00:00Z",
+      "timestamp": "2026-03-02T09:30:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778899",
         "KUNNR": "0001000010",
-        "status": "Released_For_Provisioning",
+        "status": "Released_For_Delivery",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Started",
+      "name": "Order_Step_Subscription_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-15T15:30:00Z",
+      "timestamp": "2026-03-05T10:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778899",
         "KUNNR": "0001000010",
-        "status": "Provisioning_In_Progress",
+        "status": "Subscription_Active",
+        "subscription_id": "SUB-ENT-9988",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "Order_Step_Integration_Failed",
+      "name": "Order_Step_Renewal_Failed",
       "platform": "SAP",
-      "timestamp": "2026-04-15T16:00:00Z",
+      "timestamp": "2026-04-20T02:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778900",
         "KUNNR": "0001000010",
-        "status": "Integration_Failure_API_Timeout",
-        "error_code": "API_SYNC_ERROR_500",
+        "status": "Renewal_Payment_Failed",
+        "subscription_id": "SUB-ENT-9988",
+        "error_code": "PAYMENT_METHOD_EXPIRED",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T07:00:00Z",
+      "name": "Order_Step_Service_Suspended",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T00:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_001",
+        "VBELN": "8000778900",
+        "KUNNR": "0001000010",
+        "status": "Service_Suspended_Payment_Overdue",
+        "subscription_id": "SUB-ENT-9988",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "j.okonkwo@manufacturing-global.com",
-        "transcript_text": "System Event: James Okonkwo initiated chat."
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-16T07:02:00Z",
+      "timestamp": "2026-04-22T07:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_002",
+        "transcript_id": "TXN_DAVID_5010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "j.okonkwo@manufacturing-global.com",
-        "transcript_text": "James: Urgent - Our SAP order 8000567890 shows an integration failure. We need this system live by tomorrow for our production line. This is critical."
+        "customer_email": "d.okafor@globalfinancecorp.com",
+        "summary": "Customer David Okafor initiated urgent chat regarding suspended enterprise subscription SUB-ENT-9988. Customer states critical month-end financial reporting deadline is April 25th and requires immediate service restoration. Payment method has been updated."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-16T07:05:00Z",
+      "timestamp": "2026-04-22T07:10:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_003",
+        "transcript_id": "TXN_DAVID_5010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "j.okonkwo@manufacturing-global.com",
-        "transcript_text": "Agent: I understand the urgency, James. I can see the API timeout error on order 8000567890. This requires our integration engineering team. I'm escalating this to Priority 1 immediately."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T07:08:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_004",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customer_email": "j.okonkwo@manufacturing-global.com",
-        "transcript_text": "James: Thank you. We have 50 workers waiting on this system. Please keep me updated every hour."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T07:10:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_005",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customer_email": "j.okonkwo@manufacturing-global.com",
-        "transcript_text": "Agent: Absolutely. You'll receive hourly updates. Our senior integration engineer will be assigned within 15 minutes."
+        "customer_email": "d.okafor@globalfinancecorp.com",
+        "summary": "Agent confirmed payment method updated but SAP subscription still showing suspended status. Creating critical priority ticket for billing operations to manually process renewal and restore service access."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T07:15:00Z",
+      "timestamp": "2026-04-22T07:15:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
         "incident_number": "INC-112233",
-        "status": "active",
+        "status": "New",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "category": "Integration_Failure_Critical",
+        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T07:20:00Z",
+      "timestamp": "2026-04-22T07:20:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
         "incident_number": "INC-112233",
-        "status": "active",
+        "status": "Assigned",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "assigned_to": "Senior_Integration_Engineer_Team",
+        "assigned_to": "Subscription_Billing_Team",
+        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T08:00:00Z",
+      "timestamp": "2026-04-22T07:45:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
         "incident_number": "INC-112233",
-        "status": "pending",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Root cause identified: API gateway timeout due to increased payload size. Implementing connection pool optimization and retry logic.",
+        "work_note": "Verified new payment method on file. Manually triggering subscription renewal process in SAP for SUB-ENT-9988. Processing payment for renewal order 8000778900.",
+        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-16T09:30:00Z",
-      "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-112233",
-        "status": "pending",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Configuration changes deployed to production. Initiating manual retry of order 8000567890 provisioning.",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Retry",
+      "name": "Order_Step_Payment_Processed",
       "platform": "SAP",
-      "timestamp": "2026-04-16T09:45:00Z",
+      "timestamp": "2026-04-22T08:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778900",
         "KUNNR": "0001000010",
-        "status": "Provisioning_Retry_In_Progress",
+        "status": "Payment_Successful",
+        "subscription_id": "SUB-ENT-9988",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Success",
+      "name": "Order_Step_Subscription_Renewed",
       "platform": "SAP",
-      "timestamp": "2026-04-16T10:15:00Z",
+      "timestamp": "2026-04-22T08:15:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000778900",
         "KUNNR": "0001000010",
-        "status": "Provisioning_Complete",
+        "status": "Subscription_Renewed",
+        "subscription_id": "SUB-ENT-9988",
+        "renewal_date": "2027-04-20",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
+      }
+    },
+    {
+      "name": "Order_Step_Service_Restored",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T08:30:00Z",
+      "data": {
+        "VBELN": "8000778900",
+        "KUNNR": "0001000010",
+        "status": "Service_Active",
+        "subscription_id": "SUB-ENT-9988",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T10:30:00Z",
+      "timestamp": "2026-04-22T08:35:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
         "incident_number": "INC-112233",
-        "status": "pending",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Provisioning successful. System integration verified. Running end-to-end tests with customer environment.",
+        "work_note": "Subscription renewal completed successfully. Service access restored. Customer can now access all enterprise features. Sending confirmation email with updated subscription details.",
+        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T11:00:00Z",
+      "timestamp": "2026-04-22T08:45:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
         "incident_number": "INC-112233",
-        "status": "completed",
+        "status": "Resolved",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "resolution_code": "Integration_Fixed_System_Live",
+        "resolution_code": "Subscription_Renewed_Service_Restored",
+        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     },
     {
-      "name": "Order_Step_Activated",
-      "platform": "SAP",
-      "timestamp": "2026-04-16T11:15:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-22T09:00:00Z",
       "data": {
-        "VBELN": "8000567890",
-        "KUNNR": "0001000010",
-        "status": "Active_In_Production",
+        "transcript_id": "TXN_DAVID_5010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "j.okonkwo@manufacturing-global.com"
+        "customer_email": "d.okafor@globalfinancecorp.com",
+        "summary": "Agent confirmed subscription renewal processed and service fully restored. Customer David Okafor verified access to all systems and confirmed ability to proceed with month-end reporting. Customer expressed appreciation for urgent resolution."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-22T09:15:00Z",
+      "data": {
+        "OppId": "OPP-4422",
+        "Stage": "Closed-Won",
+        "notes": "Subscription renewal issue resolved. Payment method updated. Service restored within 2 hours of customer contact. Customer satisfaction maintained.",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "d.okafor@globalfinancecorp.com"
       }
     }
   ]

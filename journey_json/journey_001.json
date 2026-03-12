@@ -1,281 +1,271 @@
 {
   "customer": "Maria Chen",
-  "journey_summary": "Maria Chen from TechVision Corp encounters a billing dispute where an invoice shows duplicate charges for a subscription upgrade, leading to a full investigation across Salesforce, SAP, CXone support chat, and ServiceNow resolution.",
+  "journey_summary": "Maria Chen from a retail company experiences a billing dispute after receiving an invoice with unexpected charges for services not ordered, requiring investigation across SAP billing records, Salesforce account review, and ServiceNow dispute resolution.",
   "journey_events": [
+    {
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-10T09:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RET-101",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "landing_page": "/billing/invoice-history",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-10T09:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RET-101",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "page_url": "/billing/invoice/INV-2024-8877",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T09:08:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RET-101",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "event_object": "dispute_button",
+        "event_action": "click",
+        "metadata": {
+          "invoice_id": "INV-2024-8877"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T09:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RET-101",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "event_object": "chat_widget",
+        "event_action": "open",
+        "metadata": {
+          "source": "billing_page"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T10:00:00Z",
+      "data": {
+        "LeadId": "LD-7821",
+        "Status": "New",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "maria.chen@retailglobal.com"
+      }
+    },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-02-10T09:00:00Z",
+      "timestamp": "2026-03-18T14:00:00Z",
       "data": {
-        "LeadId": "LD-8821",
+        "LeadId": "LD-7821",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-02-12T14:30:00Z",
+      "timestamp": "2026-03-20T11:00:00Z",
       "data": {
-        "OppId": "OPP-77821",
-        "Stage": "Proposal",
-        "Amount": 45000,
+        "OppId": "OPP-4421",
+        "Stage": "Discovery",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
-      }
-    },
-    {
-      "name": "Opportunity_Stage_Negotiation",
-      "platform": "Salesforce",
-      "timestamp": "2026-02-15T10:15:00Z",
-      "data": {
-        "OppId": "OPP-77821",
-        "Stage": "Negotiation",
-        "Amount": 42000,
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-02-18T16:00:00Z",
+      "timestamp": "2026-03-25T16:00:00Z",
       "data": {
-        "OppId": "OPP-77821",
+        "OppId": "OPP-4421",
         "Stage": "Closed-Won",
-        "Amount": 42000,
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-02-19T08:00:00Z",
+      "timestamp": "2026-03-26T09:00:00Z",
       "data": {
-        "VBELN": "7000445821",
+        "VBELN": "7000123456",
         "KUNNR": "0001000000",
         "status": "In_Creation",
-        "order_type": "Subscription_Upgrade",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
-      }
-    },
-    {
-      "name": "Order_Step_Credit_Check",
-      "platform": "SAP",
-      "timestamp": "2026-02-19T08:30:00Z",
-      "data": {
-        "VBELN": "7000445821",
-        "KUNNR": "0001000000",
-        "status": "Credit_Check_Passed",
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-02-19T09:00:00Z",
+      "timestamp": "2026-03-26T10:30:00Z",
       "data": {
-        "VBELN": "7000445821",
+        "VBELN": "7000123456",
         "KUNNR": "0001000000",
-        "status": "Released_For_Billing",
+        "status": "Released",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
-      "name": "Invoice_Created",
+      "name": "Order_Step_Billing_Error",
       "platform": "SAP",
-      "timestamp": "2026-02-19T10:00:00Z",
+      "timestamp": "2026-04-08T08:00:00Z",
       "data": {
-        "VBELN": "7000445821",
+        "VBELN": "7000123456",
         "KUNNR": "0001000000",
-        "invoice_number": "INV-2026-0821",
-        "status": "Invoice_Generated",
-        "amount": 42000,
+        "status": "Billing_Mismatch_Detected",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
-      "name": "Invoice_Created",
-      "platform": "SAP",
-      "timestamp": "2026-02-19T10:05:00Z",
-      "data": {
-        "VBELN": "7000445821",
-        "KUNNR": "0001000000",
-        "invoice_number": "INV-2026-0822",
-        "status": "Invoice_Generated",
-        "amount": 42000,
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-02-20T13:00:00Z",
+      "timestamp": "2026-04-10T09:15:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_MC001",
+        "transcript_id": "TXN_MARIA_001",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "System Event: Maria Chen initiated chat."
+        "customer_email": "maria.chen@retailglobal.com",
+        "summary": "Customer Maria Chen initiated chat regarding unexpected charges on invoice INV-2024-8877 totaling $15,000 for premium services never ordered."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-02-20T13:02:00Z",
+      "timestamp": "2026-04-10T09:25:00Z",
       "data": {
-        "transcript_id": "TXN_MSG_MC002",
+        "transcript_id": "TXN_MARIA_001",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Maria: Hi, I just received two invoices for the same order - INV-2026-0821 and INV-2026-0822, both for $42,000. This appears to be a duplicate billing error."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-02-20T13:04:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_MC003",
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Agent: Thank you for bringing this to our attention, Maria. Let me check your account and SAP order 7000445821 immediately."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-02-20T13:08:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_MC004",
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Agent: I can confirm there are indeed two invoices generated. I'm creating a high-priority ticket to investigate and reverse the duplicate charge."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-02-20T13:10:00Z",
-      "data": {
-        "transcript_id": "TXN_MSG_MC005",
-        "customer_id": "CUST0001",
-        "contact_id": "50000000",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Maria: Thank you. This is urgent as our finance team needs to close the books this week. Please expedite."
+        "customer_email": "maria.chen@retailglobal.com",
+        "summary": "Agent verified order history and confirmed billing discrepancy. Escalating to billing dispute team for investigation."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-02-20T13:15:00Z",
+      "timestamp": "2026-04-10T09:30:00Z",
       "data": {
         "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992201",
+        "incident_number": "INC-990011",
         "status": "active",
-        "urgencyScore": 9,
+        "urgencyScore": 7,
         "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
-        "category": "Billing_Dispute",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-02-20T13:20:00Z",
+      "timestamp": "2026-04-10T09:35:00Z",
       "data": {
         "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992201",
+        "incident_number": "INC-990011",
         "status": "active",
-        "urgencyScore": 9,
+        "urgencyScore": 7,
+        "assigned_to": "Billing_Dispute_Team",
         "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
-        "assigned_to": "Finance_Operations_Team",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-02-20T14:30:00Z",
+      "timestamp": "2026-04-10T10:15:00Z",
       "data": {
         "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992201",
+        "incident_number": "INC-990011",
         "status": "pending",
-        "urgencyScore": 9,
+        "urgencyScore": 7,
+        "work_note": "Reviewed SAP order 7000123456 and Salesforce OPP-4421. Found duplicate line items added during billing cycle. Initiating credit memo process.",
         "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
-        "work_note": "Investigation shows SAP billing job ran twice due to system timeout. Invoice INV-2026-0822 identified as duplicate. Initiating reversal process.",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
-      "name": "Invoice_Reversed",
+      "name": "Order_Step_Credit_Issued",
       "platform": "SAP",
-      "timestamp": "2026-02-20T15:00:00Z",
+      "timestamp": "2026-04-10T11:00:00Z",
       "data": {
-        "VBELN": "7000445821",
+        "VBELN": "7000123456",
         "KUNNR": "0001000000",
-        "invoice_number": "INV-2026-0822",
-        "status": "Invoice_Reversed",
-        "reversal_reason": "Duplicate_Billing_Error",
+        "status": "Credit_Memo_Issued",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-02-20T15:15:00Z",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-10T11:15:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992201",
-        "status": "pending",
-        "urgencyScore": 9,
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
-        "work_note": "Duplicate invoice INV-2026-0822 successfully reversed in SAP. Customer will only be charged once ($42,000). Notifying customer.",
+        "OppId": "OPP-4421",
+        "Stage": "Closed-Won",
+        "notes": "Billing dispute resolved. Credit memo issued for $15,000 duplicate charges.",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-02-20T15:30:00Z",
+      "timestamp": "2026-04-10T11:30:00Z",
       "data": {
         "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-992201",
+        "incident_number": "INC-990011",
         "status": "completed",
-        "urgencyScore": 9,
+        "urgencyScore": 7,
+        "resolution_code": "Billing_Error_Corrected_Credit_Issued",
         "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
-        "resolution_code": "Duplicate_Invoice_Reversed",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@retailglobal.com"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-10T11:45:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "maria.chen@retailglobal.com",
+        "summary": "Agent confirmed credit memo issued and corrected invoice sent. Customer Maria satisfied with resolution and confirmed receipt of updated invoice."
       }
     }
   ]

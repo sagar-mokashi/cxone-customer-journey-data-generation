@@ -1,313 +1,327 @@
 {
-  "customer": "James Patterson",
-  "journey_summary": "James Patterson from GlobalRetail Inc experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing order fulfillment delays and requiring emergency technical intervention.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a logistics company requests an urgent subscription upgrade to premium tier with additional API access, experiences SAP provisioning delays, and requires ServiceNow technical configuration support to enable advanced features.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Qualification",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-15T07:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-15T13:00:00Z",
       "data": {
-        "OppId": "OPP-9432",
-        "Stage": "Qualification",
-        "Amount": 89500,
+        "visitor_id": "VISITOR-LOG-455",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "landing_page": "/products/api-documentation",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-15T13:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "page_url": "/pricing/premium-tier",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T13:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "event_object": "upgrade_cta",
+        "event_action": "click",
+        "metadata": {
+          "target_tier": "premium",
+          "current_tier": "standard"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-15T13:18:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-455",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "event_object": "contact_sales_form",
+        "event_action": "submit",
+        "metadata": {
+          "urgency": "immediate",
+          "request_type": "upgrade"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T13:20:00Z",
+      "data": {
+        "LeadId": "LD-4455",
+        "Status": "New",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T13:45:00Z",
+      "data": {
+        "LeadId": "LD-4455",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-15T14:00:00Z",
+      "data": {
+        "OppId": "OPP-9988",
+        "Stage": "Discovery",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T10:30:00Z",
+      "timestamp": "2026-04-15T15:30:00Z",
       "data": {
-        "OppId": "OPP-9432",
+        "OppId": "OPP-9988",
         "Stage": "Negotiation",
-        "Amount": 89500,
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T14:00:00Z",
+      "timestamp": "2026-04-15T16:00:00Z",
       "data": {
-        "OppId": "OPP-9432",
+        "OppId": "OPP-9988",
         "Stage": "Closed-Won",
-        "Amount": 89500,
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Customer_Master_Created",
-      "platform": "SAP",
-      "timestamp": "2026-04-15T14:15:00Z",
-      "data": {
-        "KUNNR": "0001000019",
-        "NAME1": "GlobalRetail Inc",
-        "customer_id": "CUST0020",
-        "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-15T14:30:00Z",
+      "timestamp": "2026-04-15T16:15:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000998877",
         "KUNNR": "0001000019",
         "status": "In_Creation",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Sync_Failed",
+      "name": "Order_Step_Pending_Approval",
       "platform": "SAP",
-      "timestamp": "2026-04-15T14:45:00Z",
+      "timestamp": "2026-04-15T16:30:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000998877",
         "KUNNR": "0001000019",
-        "status": "Sync_Error_Salesforce_Connection_Timeout",
+        "status": "Pending_Contract_Approval",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Delivery_Block",
+      "name": "Order_Step_Approved",
       "platform": "SAP",
-      "timestamp": "2026-04-15T15:00:00Z",
+      "timestamp": "2026-04-16T09:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000998877",
         "KUNNR": "0001000019",
-        "status": "Blocked_Integration_Failure",
+        "status": "Approved_For_Provisioning",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T08:00:00Z",
+      "name": "Order_Step_Provisioning_Delayed",
+      "platform": "SAP",
+      "timestamp": "2026-04-16T10:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_001",
+        "VBELN": "8000998877",
+        "KUNNR": "0001000019",
+        "status": "Provisioning_Delayed_API_Config_Required",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "System Event: James Patterson initiated chat."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-16T08:02:00Z",
+      "timestamp": "2026-04-16T11:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_002",
+        "transcript_id": "TXN_INIT_9988",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "James: We closed our deal yesterday (OPP-9432), but I'm not seeing any order confirmation or tracking information. What's the status?"
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Customer David Okafor initiated chat requesting status update on premium tier upgrade. Order 8000998877 shows provisioning delay. Customer needs API access enabled urgently for production deployment."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-16T08:05:00Z",
+      "timestamp": "2026-04-16T11:15:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_003",
+        "transcript_id": "TXN_INIT_9988",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: Let me check your order status in our system. I see order 8000567890 was created but shows a sync error with Salesforce."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T08:08:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_004",
-        "customer_id": "CUST0020",
-        "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "James: This is critical! We need this order fulfilled by end of week for our store rollout. Can you escalate this to your technical team immediately?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T08:10:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_005",
-        "customer_id": "CUST0020",
-        "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: Absolutely, James. I'm creating a high-priority incident for our integration team to resolve this sync issue right away."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent identified that premium tier upgrade requires manual API configuration and rate limit adjustments. Escalated to technical provisioning team with high priority."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T08:15:00Z",
+      "timestamp": "2026-04-16T11:20:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-998800",
+        "status": "New",
+        "urgencyScore": 8,
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T08:20:00Z",
+      "timestamp": "2026-04-16T11:25:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
-        "urgencyScore": 10,
-        "assigned_to": "Integration_Engineering_Team",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-998800",
+        "status": "Assigned",
+        "urgencyScore": 8,
+        "assigned_to": "API_Provisioning_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T09:30:00Z",
+      "timestamp": "2026-04-16T12:00:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
-        "urgencyScore": 10,
-        "work_note": "Investigating SAP-Salesforce middleware. API authentication token expired. Regenerating credentials and restarting sync service.",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-998800",
+        "status": "Work_in_Progress",
+        "urgencyScore": 8,
+        "work_note": "Configuring premium tier API access for customer CUST0020. Increasing rate limits from 1000/hour to 10000/hour. Enabling advanced webhook endpoints.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T10:15:00Z",
+      "timestamp": "2026-04-16T12:45:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
-        "urgencyScore": 10,
-        "work_note": "Sync service restarted. Manually triggering order 8000567890 sync with Salesforce OPP-9432. Monitoring for successful completion.",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-998800",
+        "status": "Work_in_Progress",
+        "urgencyScore": 8,
+        "work_note": "API configuration completed. Generated new API keys with premium tier permissions. Testing webhook endpoints - all tests successful. Updating SAP order status.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Sync_Success",
+      "name": "Order_Step_Provisioning_Complete",
       "platform": "SAP",
-      "timestamp": "2026-04-16T10:30:00Z",
+      "timestamp": "2026-04-16T13:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000998877",
         "KUNNR": "0001000019",
-        "status": "Sync_Completed_Salesforce",
+        "status": "Provisioning_Complete",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Block_Released",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-16T10:45:00Z",
+      "timestamp": "2026-04-16T13:15:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000998877",
         "KUNNR": "0001000019",
-        "status": "Released_For_Delivery",
+        "status": "Service_Active",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "Order_Step_In_Transit",
-      "platform": "SAP",
-      "timestamp": "2026-04-16T11:00:00Z",
-      "data": {
-        "VBELN": "8000567890",
-        "KUNNR": "0001000019",
-        "status": "Goods_Issued_In_Transit",
-        "customer_id": "CUST0020",
-        "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-16T11:15:00Z",
-      "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
-        "urgencyScore": 10,
-        "work_note": "Order successfully synced and released for delivery. Implementing automated token refresh to prevent future authentication failures.",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "customer_id": "CUST0020",
-        "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-16T11:30:00Z",
+      "timestamp": "2026-04-16T13:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "completed",
-        "urgencyScore": 10,
-        "resolution_code": "Integration_Fixed_Order_Released",
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-998800",
+        "status": "Resolved",
+        "urgencyScore": 8,
+        "resolution_code": "Premium_Tier_API_Configured_Successfully",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customerEmail": "j.patterson@globalretail.com"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-16T11:35:00Z",
+      "timestamp": "2026-04-16T14:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_006",
+        "transcript_id": "TXN_INIT_9988",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "Agent: Great news, James! The integration issue has been resolved. Your order 8000567890 is now in transit and should arrive by Thursday."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent confirmed premium tier upgrade is complete with API access enabled. Provided David with new API credentials and documentation links. Customer tested API endpoints successfully and confirmed satisfaction."
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-16T11:37:00Z",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-16T14:05:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_007",
+        "OppId": "OPP-9988",
+        "Stage": "Closed-Won",
+        "notes": "Premium tier upgrade completed successfully. API configuration and provisioning completed within 24 hours. Customer confirmed production deployment successful.",
         "customer_id": "CUST0020",
         "contact_id": "50000019",
-        "customer_email": "j.patterson@globalretail.com",
-        "transcript_text": "James: Excellent! Thank you for the quick turnaround. That timeline works perfectly for our rollout schedule."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     }
   ]

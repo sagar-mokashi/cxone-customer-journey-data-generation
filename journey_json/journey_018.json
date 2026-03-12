@@ -1,346 +1,332 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services firm requests urgent subscription upgrade with custom compliance requirements, leading to complex approval workflow across multiple systems and regulatory verification.",
+  "customer": "Sophie Dubois",
+  "journey_summary": "Sophie Dubois from a financial services firm encounters a compliance audit requirement necessitating urgent data export and system access logs, triggering a complex multi-platform investigation involving Salesforce data retrieval, SAP audit trail extraction, and ServiceNow compliance workflow.",
   "journey_events": [
     {
-      "name": "ContactInitiated",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T13:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-06-15T09:00:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_001",
+        "visitor_id": "VISITOR-FIN-889",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "System Event: Priya Sharma initiated chat."
+        "landing_page": "/compliance/data-export-portal",
+        "device": "desktop"
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T13:02:00Z",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-06-15T09:03:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_002",
+        "visitor_id": "VISITOR-FIN-889",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Priya: We need to upgrade our subscription to the Enterprise Compliance tier immediately. We have a regulatory audit starting next week and need the enhanced data retention features."
+        "page_url": "/compliance/audit-requirements",
+        "device": "desktop"
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T13:05:00Z",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T09:08:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_003",
+        "visitor_id": "VISITOR-FIN-889",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Agent: I understand the urgency, Priya. The Enterprise Compliance tier includes advanced audit logging and 10-year data retention. Let me create an opportunity for this upgrade."
+        "event_object": "compliance_form",
+        "event_action": "submit",
+        "metadata": {
+          "request_type": "regulatory_audit",
+          "data_range": "2025-01-01_to_2026-06-15"
+        }
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T13:08:00Z",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-06-15T09:12:00Z",
       "data": {
-        "transcript_id": "TXN_PRIYA_004",
+        "visitor_id": "VISITOR-FIN-889",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Priya: Perfect. We also need SOC 2 Type II certification documentation and a BAA agreement for GDPR compliance. Can these be expedited?"
+        "event_object": "urgent_support_button",
+        "event_action": "click",
+        "metadata": {
+          "urgency_reason": "regulatory_deadline_48hrs"
+        }
       }
     },
     {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-20T13:10:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_005",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Agent: Absolutely. I'm flagging this as a compliance-critical upgrade. Our legal team will prioritize the documentation."
-      }
-    },
-    {
-      "name": "Opportunity_Stage_Qualification",
+      "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T13:15:00Z",
+      "timestamp": "2026-05-01T10:00:00Z",
       "data": {
-        "OppId": "OPP-33221",
-        "Stage": "Qualification",
-        "Amount": 95000,
-        "OpportunityType": "Subscription_Upgrade",
+        "LeadId": "LD-4433",
+        "Status": "New",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
+      "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T14:00:00Z",
+      "timestamp": "2026-05-05T11:30:00Z",
       "data": {
-        "OppId": "OPP-33221",
-        "Stage": "Proposal",
-        "Amount": 95000,
-        "OpportunityType": "Subscription_Upgrade",
+        "LeadId": "LD-4433",
+        "ConvertedStatus": "Qualified",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T14:15:00Z",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-08T09:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "category": "Compliance_Documentation_Request",
+        "OppId": "OPP-2211",
+        "Stage": "Discovery",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T14:20:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "assigned_to": "Compliance_Legal_Team",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T15:30:00Z",
-      "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "SOC 2 Type II report prepared. BAA agreement drafted for GDPR compliance. Awaiting customer signature.",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-20T16:00:00Z",
+      "timestamp": "2026-05-15T14:00:00Z",
       "data": {
-        "OppId": "OPP-33221",
+        "OppId": "OPP-2211",
         "Stage": "Negotiation",
-        "Amount": 95000,
-        "OpportunityType": "Subscription_Upgrade",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T09:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_006",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Agent: Priya, your compliance documentation is ready for review. I've sent the SOC 2 report and BAA agreement to your email."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-21T09:03:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_007",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Priya: Received. I'll have our legal team review today. Assuming everything checks out, we can proceed with the upgrade immediately."
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-21T15:00:00Z",
+      "timestamp": "2026-05-20T16:00:00Z",
       "data": {
-        "OppId": "OPP-33221",
+        "OppId": "OPP-2211",
         "Stage": "Closed-Won",
-        "Amount": 95000,
-        "OpportunityType": "Subscription_Upgrade",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-21T15:30:00Z",
+      "timestamp": "2026-05-21T09:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000017",
         "status": "In_Creation",
-        "order_value": 95000,
-        "order_type": "Subscription_Upgrade",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Order_Step_Compliance_Check",
+      "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-04-21T16:00:00Z",
+      "timestamp": "2026-05-21T10:30:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000017",
-        "status": "Compliance_Verification_In_Progress",
+        "status": "Released_Active",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T09:15:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_5017",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Customer Sophie Dubois initiated urgent chat regarding regulatory audit requirement. Needs complete data export including all transaction logs, access records, and system audit trails for period Jan 2025 to present. Deadline is 48 hours."
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T09:25:00Z",
+      "data": {
+        "transcript_id": "TXN_SOPHIE_5017",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Agent recognized regulatory compliance urgency and escalated to compliance team. Created high-priority ServiceNow ticket for coordinated data extraction across all platforms."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T09:30:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 9,
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T09:35:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
+        "status": "active",
+        "urgencyScore": 9,
+        "assigned_to": "Compliance_Data_Team",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T16:30:00Z",
+      "timestamp": "2026-06-15T10:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
         "status": "pending",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "work_note": "BAA agreement signed and returned. All compliance documentation verified. Approving SAP order for provisioning.",
+        "urgencyScore": 9,
+        "work_note": "Initiating data extraction from Salesforce for Opportunity OPP-2211 and all related activities. Extracting customer interaction history and communication logs.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Order_Step_Compliance_Approved",
+      "name": "Order_Step_Audit_Extraction",
       "platform": "SAP",
-      "timestamp": "2026-04-21T17:00:00Z",
+      "timestamp": "2026-06-15T10:30:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000017",
-        "status": "Compliance_Approved",
+        "status": "Audit_Trail_Extraction_In_Progress",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Order_Step_Provisioning",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T11:00:00Z",
+      "data": {
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 9,
+        "work_note": "Extracting SAP transaction logs for Order 8000990011 including all status changes, user access logs, and system modifications. Compiling audit trail documentation.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "sophie.dubois@financeservices.fr"
+      }
+    },
+    {
+      "name": "Order_Step_Audit_Complete",
       "platform": "SAP",
-      "timestamp": "2026-04-22T08:00:00Z",
+      "timestamp": "2026-06-15T12:00:00Z",
       "data": {
-        "VBELN": "8000678901",
+        "VBELN": "8000990011",
         "KUNNR": "0001000017",
-        "status": "Provisioning_In_Progress",
+        "status": "Audit_Trail_Extraction_Complete",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Complete",
-      "platform": "SAP",
-      "timestamp": "2026-04-22T10:00:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T13:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000017",
-        "status": "Provisioning_Complete",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 9,
+        "work_note": "Compiling comprehensive compliance package: Salesforce data export (45 records), SAP audit trails (128 transactions), CXone interaction logs (12 sessions). Encrypting files per GDPR requirements.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Order_Step_Activated",
-      "platform": "SAP",
-      "timestamp": "2026-04-22T10:30:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-15T14:00:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000017",
-        "status": "Service_Activated",
-        "subscription_tier": "Enterprise_Compliance",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
+        "status": "pending",
+        "urgencyScore": 9,
+        "work_note": "Compliance package ready. Secure download link generated with 72-hour expiration. Notifying customer with access instructions and data inventory summary.",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-22T11:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_008",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Agent: Priya, excellent news! Your Enterprise Compliance tier has been activated. All enhanced features including 10-year data retention are now live."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-22T11:02:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_009",
-        "customer_id": "CUST0018",
-        "contact_id": "50000017",
-        "customer_email": "priya.sharma@finservices.in",
-        "transcript_text": "Priya: Perfect timing! Our audit starts tomorrow. Thank you for the expedited processing. This was exactly what we needed."
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T11:30:00Z",
+      "timestamp": "2026-06-15T14:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
-        "incident_number": "INC-556677",
+        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+        "incident_number": "INC-334455",
         "status": "completed",
-        "urgencyScore": 8,
-        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
-        "resolution_code": "Compliance_Upgrade_Completed_Documentation_Provided",
+        "urgencyScore": 9,
+        "resolution_code": "Compliance_Data_Export_Complete",
+        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     },
     {
-      "name": "Invoice_Created",
-      "platform": "SAP",
-      "timestamp": "2026-04-22T12:00:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-06-15T14:45:00Z",
       "data": {
-        "VBELN": "8000678901",
-        "KUNNR": "0001000017",
-        "invoice_number": "9100345678",
-        "invoice_amount": 95000,
-        "status": "Invoice_Posted",
-        "billing_period": "Annual_Subscription",
+        "transcript_id": "TXN_SOPHIE_5017",
         "customer_id": "CUST0018",
         "contact_id": "50000017",
-        "customerEmail": "priya.sharma@finservices.in"
+        "customer_email": "sophie.dubois@financeservices.fr",
+        "summary": "Agent provided secure download link and detailed data inventory. Sophie confirmed successful download of all compliance documentation and expressed appreciation for rapid turnaround meeting regulatory deadline."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-15T15:00:00Z",
+      "data": {
+        "OppId": "OPP-2211",
+        "Stage": "Closed-Won",
+        "notes": "Regulatory audit data export completed within 6 hours. Full compliance package delivered. Customer satisfied with response time and data completeness.",
+        "customer_id": "CUST0018",
+        "contact_id": "50000017",
+        "customerEmail": "sophie.dubois@financeservices.fr"
       }
     }
   ]

@@ -1,262 +1,312 @@
 {
   "customer": "Maria Chen",
-  "journey_summary": "Maria Chen from TechVision Industries encounters a billing dispute after an unexpected invoice charge. The issue spans Salesforce opportunity tracking, SAP billing corrections, CXone support chat, and ServiceNow incident resolution.",
+  "journey_summary": "Maria Chen from a healthcare technology company experiences a critical billing dispute after an unexpected invoice charge, leading to a complex investigation across Salesforce, SAP, and ServiceNow with multiple escalations.",
   "journey_events": [
     {
-      "name": "Opportunity_Stage_Proposal",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-10T09:00:00Z",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-04-10T08:30:00Z",
       "data": {
-        "OppId": "OPP-78901",
-        "Stage": "Proposal",
+        "visitor_id": "VISITOR-HEALTH-201",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "landing_page": "/billing/invoice-history",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-04-10T08:32:00Z",
+      "data": {
+        "visitor_id": "VISITOR-HEALTH-201",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "page_url": "/billing/dispute-form",
+        "device": "desktop"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T08:35:00Z",
+      "data": {
+        "visitor_id": "VISITOR-HEALTH-201",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "event_object": "download_button",
+        "event_action": "click",
+        "metadata": {
+          "document_type": "invoice_INV-887654"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-04-10T08:40:00Z",
+      "data": {
+        "visitor_id": "VISITOR-HEALTH-201",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "event_object": "chat_widget",
+        "event_action": "open",
+        "metadata": {
+          "intent": "billing_dispute"
+        }
+      }
+    },
+    {
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T09:00:00Z",
+      "data": {
+        "LeadId": "LD-8821",
+        "Status": "New",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T10:30:00Z",
+      "data": {
+        "LeadId": "LD-8821",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-20T14:00:00Z",
+      "data": {
+        "OppId": "OPP-7743",
+        "Stage": "Discovery",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T14:30:00Z",
+      "timestamp": "2026-03-25T11:00:00Z",
       "data": {
-        "OppId": "OPP-78901",
+        "OppId": "OPP-7743",
         "Stage": "Negotiation",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T10:00:00Z",
+      "timestamp": "2026-04-01T09:00:00Z",
       "data": {
-        "OppId": "OPP-78901",
+        "OppId": "OPP-7743",
         "Stage": "Closed-Won",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-15T11:00:00Z",
+      "timestamp": "2026-04-01T10:00:00Z",
       "data": {
-        "VBELN": "7000456789",
+        "VBELN": "8000887654",
         "KUNNR": "0001000006",
         "status": "In_Creation",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
-      }
-    },
-    {
-      "name": "Order_Step_Credit_Check",
-      "platform": "SAP",
-      "timestamp": "2026-04-15T11:30:00Z",
-      "data": {
-        "VBELN": "7000456789",
-        "KUNNR": "0001000006",
-        "status": "Credit_Check_Passed",
-        "customer_id": "CUST0007",
-        "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-04-15T12:00:00Z",
+      "timestamp": "2026-04-01T11:30:00Z",
       "data": {
-        "VBELN": "7000456789",
+        "VBELN": "8000887654",
         "KUNNR": "0001000006",
-        "status": "Released_To_Delivery",
+        "status": "Released_For_Billing",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Created",
+      "name": "Order_Step_Billing_Error",
       "platform": "SAP",
-      "timestamp": "2026-04-16T08:00:00Z",
+      "timestamp": "2026-04-05T08:00:00Z",
       "data": {
-        "VBELN": "7000456789",
+        "VBELN": "8000887654",
         "KUNNR": "0001000006",
-        "invoice_number": "INV-2026-4567",
-        "status": "Invoice_Generated",
-        "amount": "125000.00",
+        "status": "Billing_Duplicate_Charge_Detected",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Error_Detected",
-      "platform": "SAP",
-      "timestamp": "2026-04-18T09:30:00Z",
-      "data": {
-        "VBELN": "7000456789",
-        "KUNNR": "0001000006",
-        "invoice_number": "INV-2026-4567",
-        "status": "Pricing_Error_Detected",
-        "error_code": "DUPLICATE_LINE_ITEM",
-        "customer_id": "CUST0007",
-        "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
-      }
-    },
-    {
-      "name": "ContactInitiated",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-18T10:00:00Z",
+      "timestamp": "2026-04-10T08:45:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_001",
+        "transcript_id": "TXN_MARIA_5006",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "System Event: Maria Chen initiated chat."
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Customer Maria Chen initiated chat regarding unexpected duplicate charge on invoice INV-887654 for SAP Order 8000887654. Customer states she was charged twice for the same service."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-18T10:02:00Z",
+      "timestamp": "2026-04-10T09:00:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_002",
+        "transcript_id": "TXN_MARIA_5006",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Maria: Hi, I just received invoice INV-2026-4567 for $125,000, but our agreed contract amount was $95,000. There seems to be a duplicate charge."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-18T10:05:00Z",
-      "data": {
-        "transcript_id": "TXN_MARIA_003",
-        "customer_id": "CUST0007",
-        "contact_id": "50000006",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Agent: Thank you for bringing this to our attention, Maria. Let me pull up your order 7000456789 and review the invoice details."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-18T10:08:00Z",
-      "data": {
-        "transcript_id": "TXN_MARIA_004",
-        "customer_id": "CUST0007",
-        "contact_id": "50000006",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Agent: I can see there's a duplicate line item on the invoice. I'm creating a priority ticket to have our billing team issue a corrected invoice immediately."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-18T10:10:00Z",
-      "data": {
-        "transcript_id": "TXN_MARIA_005",
-        "customer_id": "CUST0007",
-        "contact_id": "50000006",
-        "customer_email": "maria.chen@techvision.com",
-        "transcript_text": "Maria: Thank you. This is urgent as our finance team needs to process payment by end of week."
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Agent confirmed duplicate billing entry in SAP system and escalated to billing operations team for immediate investigation and refund processing."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-18T10:15:00Z",
+      "timestamp": "2026-04-10T09:05:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
         "incident_number": "INC-990011",
         "status": "active",
         "urgencyScore": 9,
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-18T10:20:00Z",
+      "timestamp": "2026-04-10T09:10:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
         "incident_number": "INC-990011",
         "status": "active",
         "urgencyScore": 9,
         "assigned_to": "Billing_Operations_Team",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-18T11:00:00Z",
+      "timestamp": "2026-04-10T10:30:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
         "incident_number": "INC-990011",
-        "status": "active",
+        "status": "pending",
         "urgencyScore": 9,
-        "work_note": "Confirmed duplicate line item in SAP invoice INV-2026-4567. Initiating credit memo process and generating corrected invoice.",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "work_note": "Confirmed duplicate billing entry in SAP. Root cause: automated billing script ran twice due to system timeout. Initiating refund process for $12,450.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Cancelled",
+      "name": "Order_Step_Credit_Memo_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-18T11:30:00Z",
+      "timestamp": "2026-04-10T11:00:00Z",
       "data": {
-        "VBELN": "7000456789",
+        "VBELN": "8000887655",
         "KUNNR": "0001000006",
-        "invoice_number": "INV-2026-4567",
-        "status": "Invoice_Cancelled",
+        "status": "Credit_Memo_Issued",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
-      "name": "Invoice_Corrected",
-      "platform": "SAP",
-      "timestamp": "2026-04-18T12:00:00Z",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-04-10T11:15:00Z",
       "data": {
-        "VBELN": "7000456789",
-        "KUNNR": "0001000006",
-        "invoice_number": "INV-2026-4567-R1",
-        "status": "Invoice_Generated",
-        "amount": "95000.00",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "incident_number": "INC-990011",
+        "status": "pending",
+        "urgencyScore": 9,
+        "work_note": "Credit memo 8000887655 created in SAP. Refund will be processed within 3-5 business days. Implementing safeguards to prevent future duplicate billing.",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Order_Step_Refund_Processed",
+      "platform": "SAP",
+      "timestamp": "2026-04-10T11:30:00Z",
+      "data": {
+        "VBELN": "8000887655",
+        "KUNNR": "0001000006",
+        "status": "Refund_Completed",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-18T12:15:00Z",
+      "timestamp": "2026-04-10T12:00:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
         "incident_number": "INC-990011",
         "status": "completed",
         "urgencyScore": 9,
-        "resolution_code": "Invoice_Corrected_Reissued",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "resolution_code": "Duplicate_Billing_Refunded",
+        "sys_id": "3c4d5e6f7a8b9012cdef123456789012",
         "customer_id": "CUST0007",
         "contact_id": "50000006",
-        "customerEmail": "maria.chen@techvision.com"
+        "customerEmail": "maria.chen@healthtechsolutions.com"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-04-10T12:15:00Z",
+      "data": {
+        "transcript_id": "TXN_MARIA_5006",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customer_email": "maria.chen@healthtechsolutions.com",
+        "summary": "Agent confirmed refund has been processed and customer will receive credit within 3-5 business days. Maria expressed satisfaction with the resolution speed and thoroughness."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-10T12:30:00Z",
+      "data": {
+        "OppId": "OPP-7743",
+        "Stage": "Closed-Won",
+        "notes": "Billing dispute resolved successfully. Duplicate charge refunded. Customer satisfaction maintained.",
+        "customer_id": "CUST0007",
+        "contact_id": "50000006",
+        "customerEmail": "maria.chen@healthtechsolutions.com"
       }
     }
   ]

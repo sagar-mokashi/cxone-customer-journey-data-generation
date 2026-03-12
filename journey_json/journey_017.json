@@ -1,324 +1,327 @@
 {
-  "customer": "James Okonkwo",
-  "journey_summary": "James Okonkwo from a manufacturing company experiences a critical system integration failure where SAP order data fails to sync with Salesforce, causing delivery delays and requiring emergency technical intervention.",
+  "customer": "David Okafor",
+  "journey_summary": "David Okafor from a logistics company requests an urgent subscription upgrade to handle seasonal demand, but encounters SAP provisioning delays and system access issues requiring immediate technical intervention and account configuration changes.",
   "journey_events": [
+    {
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-02T06:00:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-445",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "landing_page": "/products/subscription-tiers",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-02T06:05:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-445",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "page_url": "/products/enterprise-plus-features",
+        "device": "tablet"
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-02T06:10:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-445",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "event_object": "upgrade_calculator",
+        "event_action": "interaction",
+        "metadata": {
+          "current_tier": "Professional",
+          "target_tier": "Enterprise_Plus"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-02T06:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-LOG-445",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "event_object": "contact_sales_button",
+        "event_action": "click",
+        "metadata": {
+          "urgency": "immediate",
+          "reason": "seasonal_capacity"
+        }
+      }
+    },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-05T10:00:00Z",
+      "timestamp": "2026-05-02T06:20:00Z",
       "data": {
-        "LeadId": "LD-99887",
-        "LeadSource": "Trade_Show",
+        "LeadId": "LD-6655",
+        "Status": "New",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-08T11:30:00Z",
+      "timestamp": "2026-05-02T07:00:00Z",
       "data": {
-        "LeadId": "LD-99887",
+        "LeadId": "LD-6655",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Opportunity_Stage_Qualification",
+      "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-08T12:00:00Z",
+      "timestamp": "2026-05-02T07:30:00Z",
       "data": {
-        "OppId": "OPP-55443",
-        "Stage": "Qualification",
-        "Amount": 285000,
+        "OppId": "OPP-9988",
+        "Stage": "Discovery",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Opportunity_Stage_Proposal",
+      "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-10T15:00:00Z",
+      "timestamp": "2026-05-02T08:30:00Z",
       "data": {
-        "OppId": "OPP-55443",
-        "Stage": "Proposal",
-        "Amount": 285000,
+        "OppId": "OPP-9988",
+        "Stage": "Negotiation",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-14T16:30:00Z",
+      "timestamp": "2026-05-02T09:00:00Z",
       "data": {
-        "OppId": "OPP-55443",
+        "OppId": "OPP-9988",
         "Stage": "Closed-Won",
-        "Amount": 285000,
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-14T17:00:00Z",
+      "timestamp": "2026-05-02T09:15:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000889900",
         "KUNNR": "0001000016",
         "status": "In_Creation",
-        "order_value": 285000,
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Sync_Failed",
+      "name": "Order_Step_Upgrade_Processing",
       "platform": "SAP",
-      "timestamp": "2026-04-14T17:15:00Z",
+      "timestamp": "2026-05-02T09:30:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000889900",
         "KUNNR": "0001000016",
-        "status": "Sync_Error_Salesforce_Connection_Timeout",
+        "status": "Upgrade_Processing",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Retry_Failed",
+      "name": "Order_Step_Provisioning_Delayed",
       "platform": "SAP",
-      "timestamp": "2026-04-14T18:00:00Z",
+      "timestamp": "2026-05-02T10:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000889900",
         "KUNNR": "0001000016",
-        "status": "Sync_Error_API_Authentication_Failed",
+        "status": "Provisioning_Delayed_Capacity_Check",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "ContactInitiated",
+      "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-15T08:00:00Z",
+      "timestamp": "2026-05-02T11:00:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_001",
+        "transcript_id": "TXN_DAVID_5016",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "System Event: James Okonkwo initiated chat."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Customer David Okafor initiated urgent chat regarding Enterprise Plus upgrade delay on Order 8000889900. Seasonal peak starts in 48 hours and requires immediate capacity increase."
       }
     },
     {
-      "name": "TranscriptSegment",
+      "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-15T08:02:00Z",
+      "timestamp": "2026-05-02T11:10:00Z",
       "data": {
-        "transcript_id": "TXN_JAMES_002",
+        "transcript_id": "TXN_DAVID_5016",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "James: We closed opportunity OPP-55443 yesterday, but I'm not seeing any order confirmation or tracking information. This is urgent as we need delivery by end of month."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T08:05:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_003",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "Agent: Let me check your order status in our systems, James. I see SAP order 8000567890 was created but shows sync errors with Salesforce."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T08:08:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_004",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "Agent: This appears to be a technical integration issue. I'm escalating this to our IT team immediately as this is blocking your order processing."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T08:10:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_005",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "James: This is critical. We have production schedules dependent on this equipment. Please treat this as highest priority."
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent recognized business-critical urgency and escalated to provisioning team with P1 priority. Created ServiceNow ticket for immediate action."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T08:15:00Z",
+      "timestamp": "2026-05-02T11:15:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-112233",
+        "status": "New",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "category": "Integration_Failure",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T08:20:00Z",
+      "timestamp": "2026-05-02T11:20:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-112233",
+        "status": "Assigned",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "assigned_to": "Integration_Engineering_Team",
+        "assigned_to": "Cloud_Provisioning_Team",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T09:30:00Z",
+      "timestamp": "2026-05-02T11:45:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "active",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-112233",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Root cause: Salesforce API certificate expired at midnight. Regenerating certificate and updating SAP middleware configuration.",
+        "work_note": "Bypassing standard capacity approval workflow. Allocating dedicated resources for Enterprise Plus tier. Provisioning infrastructure now.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
+      }
+    },
+    {
+      "name": "Order_Step_Provisioning_Active",
+      "platform": "SAP",
+      "timestamp": "2026-05-02T12:15:00Z",
+      "data": {
+        "VBELN": "8000889900",
+        "KUNNR": "0001000016",
+        "status": "Provisioning_Active",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T10:45:00Z",
+      "timestamp": "2026-05-02T12:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "pending",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-112233",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "work_note": "Certificate updated. Testing sync for order 8000567890. Monitoring for successful data transfer.",
+        "work_note": "Infrastructure provisioned. Configuring user access permissions and API rate limits for Enterprise Plus tier.",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Sync_Success",
+      "name": "Order_Step_Access_Configuration",
       "platform": "SAP",
-      "timestamp": "2026-04-15T11:00:00Z",
+      "timestamp": "2026-05-02T13:00:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000889900",
         "KUNNR": "0001000016",
-        "status": "Sync_Successful",
+        "status": "Access_Configuration_Complete",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Completed",
       "platform": "SAP",
-      "timestamp": "2026-04-15T11:15:00Z",
+      "timestamp": "2026-05-02T13:15:00Z",
       "data": {
-        "VBELN": "8000567890",
+        "VBELN": "8000889900",
         "KUNNR": "0001000016",
-        "status": "Released_To_Delivery",
+        "status": "Upgrade_Complete_Active",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T11:30:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_006",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "Agent: Great news, James! The integration issue has been resolved. Your order 8000567890 is now processing normally and has been released for delivery."
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T11:32:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_007",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "James: Excellent. Can you confirm the delivery timeline is still on track for end of month?"
-      }
-    },
-    {
-      "name": "TranscriptSegment",
-      "platform": "CXone",
-      "timestamp": "2026-04-15T11:35:00Z",
-      "data": {
-        "transcript_id": "TXN_JAMES_008",
-        "customer_id": "CUST0017",
-        "contact_id": "50000016",
-        "customer_email": "j.okonkwo@globalmanufacturing.co.uk",
-        "transcript_text": "Agent: Yes, confirmed. Estimated delivery is April 28th. You'll receive tracking information within 24 hours."
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T12:00:00Z",
+      "timestamp": "2026-05-02T13:30:00Z",
       "data": {
-        "requestId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-        "incident_number": "INC-778899",
-        "status": "completed",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "incident_number": "INC-112233",
+        "status": "Resolved",
         "urgencyScore": 10,
-        "sys_id": "2b3c4d5e6f7a8901bcdef12345678901",
-        "resolution_code": "API_Certificate_Renewed_Sync_Restored",
+        "resolution_code": "Expedited_Provisioning_Complete",
+        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     },
     {
-      "name": "Order_Step_In_Transit",
-      "platform": "SAP",
-      "timestamp": "2026-04-25T14:00:00Z",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-02T13:45:00Z",
       "data": {
-        "VBELN": "8000567890",
-        "KUNNR": "0001000016",
-        "status": "In_Transit",
-        "tracking_number": "TRK998877665544",
+        "transcript_id": "TXN_DAVID_5016",
         "customer_id": "CUST0017",
         "contact_id": "50000016",
-        "customerEmail": "j.okonkwo@globalmanufacturing.co.uk"
+        "customer_email": "d.okafor@globallogistics.ng",
+        "summary": "Agent confirmed Enterprise Plus upgrade is live with full capacity. David tested system access and confirmed all features operational. Customer expressed gratitude for rapid resolution."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-02T14:00:00Z",
+      "data": {
+        "OppId": "OPP-9988",
+        "Stage": "Closed-Won",
+        "notes": "Urgent upgrade completed within 4 hours. Customer ready for seasonal peak operations. Excellent service recovery.",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "d.okafor@globallogistics.ng"
       }
     }
   ]
