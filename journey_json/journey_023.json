@@ -1,312 +1,459 @@
 {
-  "customer": "David Okafor",
-  "journey_summary": "David Okafor from a logistics company requests an urgent subscription upgrade but encounters access permission issues preventing system configuration, requiring multi-team coordination across platforms.",
+  "customer": "Elena Volkov",
+  "journey_summary": "Elena Volkov from a pharmaceutical distribution company requests an urgent subscription downgrade due to budget constraints, requiring coordination across Salesforce contract modification, SAP billing adjustment, ServiceNow change management, and CXone customer retention efforts.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-12T06:00:00Z",
+      "timestamp": "2026-05-18T14:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-456",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "landing_page": "/products/subscription-management",
-        "device": "tablet"
+        "landing_page": "/account/subscription-management",
+        "device": "mobile"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-12T06:05:00Z",
+      "timestamp": "2026-05-18T14:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-456",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "page_url": "/products/premium-tier-features",
-        "device": "tablet"
+        "page_url": "/account/change-subscription-tier",
+        "device": "mobile"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-12T06:10:00Z",
+      "timestamp": "2026-05-18T14:10:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-456",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "event_object": "upgrade_cta",
-        "event_action": "click",
+        "event_object": "downgrade_option",
+        "event_action": "view",
         "metadata": {
-          "target_tier": "Premium_Plus"
+          "current_tier": "enterprise",
+          "target_tier": "professional"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-12T06:15:00Z",
+      "timestamp": "2026-05-18T14:15:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-456",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "event_object": "contact_sales_form",
-        "event_action": "submit",
+        "event_object": "contact_retention_team",
+        "event_action": "click",
         "metadata": {
-          "urgency": "immediate"
+          "reason": "budget_constraints",
+          "urgency": "high"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T06:20:00Z",
+      "timestamp": "2026-03-10T10:00:00Z",
       "data": {
-        "LeadId": "LD-7755",
+        "LeadId": "LD-6632",
         "Status": "New",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T07:00:00Z",
+      "timestamp": "2026-03-12T13:00:00Z",
       "data": {
-        "LeadId": "LD-7755",
+        "LeadId": "LD-6632",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T08:00:00Z",
+      "timestamp": "2026-03-15T09:30:00Z",
       "data": {
-        "OppId": "OPP-7722",
+        "OppId": "OPP-9932",
         "Stage": "Discovery",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T09:30:00Z",
+      "timestamp": "2026-03-20T15:00:00Z",
       "data": {
-        "OppId": "OPP-7722",
+        "OppId": "OPP-9932",
         "Stage": "Negotiation",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T10:00:00Z",
+      "timestamp": "2026-03-25T16:30:00Z",
       "data": {
-        "OppId": "OPP-7722",
+        "OppId": "OPP-9932",
         "Stage": "Closed-Won",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-12T10:15:00Z",
+      "timestamp": "2026-03-26T08:00:00Z",
       "data": {
-        "VBELN": "8000889922",
+        "VBELN": "8000334455",
         "KUNNR": "0001000022",
         "status": "In_Creation",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-12T10:30:00Z",
+      "timestamp": "2026-03-26T10:00:00Z",
       "data": {
-        "VBELN": "8000889922",
+        "VBELN": "8000334455",
         "KUNNR": "0001000022",
-        "status": "Released_For_Provisioning",
+        "status": "Enterprise_Tier_Active",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-04-12T11:00:00Z",
-      "data": {
-        "VBELN": "8000889922",
-        "KUNNR": "0001000022",
-        "status": "Error_Access_Permission_Denied",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-12T11:30:00Z",
+      "timestamp": "2026-05-18T14:20:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_7022",
+        "transcript_id": "TXN_ELENA_0022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Customer David Okafor initiated chat reporting inability to access newly upgraded Premium Plus features. System shows access permission error on Order 8000889922."
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "summary": "Customer Elena Volkov initiated chat requesting urgent subscription downgrade from Enterprise to Professional tier due to budget reallocation. Customer needs change effective immediately to avoid next billing cycle..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Retention_Alert",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T14:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-9932",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "status": "Retention_Alert_Downgrade_Request_Detected"
+      }
+    },
+    {
+      "name": "MidOffice_Account_Review",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T14:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_0022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "worker_action": "Reviewing_Account_History_Usage_Patterns"
+      }
+    },
+    {
+      "name": "BackOffice_Retention_Analysis",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T14:28:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-9932",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "status": "Analyzing_Retention_Options_Discount_Eligibility"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-12T11:45:00Z",
+      "timestamp": "2026-05-18T14:35:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_7022",
+        "transcript_id": "TXN_ELENA_0022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Agent identified role conflict between existing Standard tier permissions and new Premium Plus tier. Escalated to Identity and Access Management team."
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "summary": "Agent offered retention discount but customer confirmed budget constraints require downgrade. Escalating to account management for contract modification approval..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-12T11:50:00Z",
+      "timestamp": "2026-05-18T14:40:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-990022",
-        "status": "New",
-        "urgencyScore": 8,
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "CHG-334455",
+        "status": "active",
+        "urgencyScore": 7,
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "BackOffice_Change_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-18T14:42:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "action": "Routing_To_Subscription_Management_Team"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-12T12:00:00Z",
+      "timestamp": "2026-05-18T14:45:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-990022",
-        "status": "Assigned",
-        "urgencyScore": 8,
-        "assigned_to": "IAM_Security_Team",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "CHG-334455",
+        "status": "active",
+        "urgencyScore": 7,
+        "assigned_to": "Subscription_Change_Team",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-12T12:30:00Z",
+      "name": "Parallel_Contract_Review",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T14:50:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-990022",
-        "status": "Work_in_Progress",
-        "urgencyScore": 8,
-        "work_note": "Identified conflicting role assignments. Customer has both Standard and Premium Plus roles active. Removing Standard role and refreshing permissions.",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "OppId": "OPP-9932",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "status": "Reviewing_Contract_Terms_Early_Modification_Penalty"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-12T13:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-990022",
-        "status": "Work_in_Progress",
-        "urgencyScore": 8,
-        "work_note": "Role cleanup completed. Triggering SAP provisioning retry for Order 8000889922 with corrected permissions.",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Retry",
-      "platform": "SAP",
-      "timestamp": "2026-04-12T13:15:00Z",
-      "data": {
-        "VBELN": "8000889922",
-        "KUNNR": "0001000022",
-        "status": "Provisioning_In_Progress",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "Order_Step_Provisioning_Success",
-      "platform": "SAP",
-      "timestamp": "2026-04-12T13:30:00Z",
-      "data": {
-        "VBELN": "8000889922",
-        "KUNNR": "0001000022",
-        "status": "Provisioning_Completed",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "ServiceRequest_Resolved",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-12T13:45:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-990022",
-        "status": "Resolved",
-        "urgencyScore": 8,
-        "resolution_code": "Role_Conflict_Resolved_Access_Granted",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
-        "customer_id": "CUST0023",
-        "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "Interaction_Step_Resolution",
+      "name": "MidOffice_Entitlement_Check",
       "platform": "CXone",
-      "timestamp": "2026-04-12T14:00:00Z",
+      "timestamp": "2026-05-18T15:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "transcript_id": "TXN_INIT_7022",
+        "transcript_id": "TXN_ELENA_0022",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Agent confirmed Premium Plus tier is now fully provisioned and accessible. Customer David Okafor verified access to all new features and confirmed satisfaction."
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "action": "Verified_No_Early_Termination_Penalty_Applies"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-18T15:15:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "CHG-334455",
+        "status": "pending",
+        "urgencyScore": 7,
+        "work_note": "Contract review completed. Customer eligible for immediate downgrade without penalty. Preparing SAP billing adjustment and Salesforce contract amendment...",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Amendment",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T15:30:00Z",
+      "data": {
+        "OppId": "OPP-9932",
+        "Stage": "Contract_Amendment_In_Progress",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "BackOffice_SAP_Billing_Prep",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T15:35:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000334456",
+        "KUNNR": "0001000022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "status": "Preparing_Prorated_Credit_Calculation"
+      }
+    },
+    {
+      "name": "Order_Step_Downgrade_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T15:45:00Z",
+      "data": {
+        "VBELN": "8000334456",
+        "KUNNR": "0001000022",
+        "status": "Processing_Tier_Downgrade_Enterprise_To_Professional",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "Order_Step_Credit_Calculated",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T16:00:00Z",
+      "data": {
+        "VBELN": "8000334456",
+        "KUNNR": "0001000022",
+        "status": "Prorated_Credit_Calculated",
+        "credit_amount": "3750.00",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "Parallel_Feature_Access_Update",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T16:10:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000334456",
+        "KUNNR": "0001000022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru",
+        "status": "Updating_Feature_Access_Professional_Tier_Entitlements"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-18T16:20:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "CHG-334455",
+        "status": "pending",
+        "urgencyScore": 7,
+        "work_note": "Downgrade processed in SAP. Prorated credit of $3,750 applied to account. Professional tier features activated...",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "Order_Step_Downgrade_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T16:30:00Z",
+      "data": {
+        "VBELN": "8000334456",
+        "KUNNR": "0001000022",
+        "status": "Professional_Tier_Active",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-12T14:15:00Z",
+      "timestamp": "2026-05-18T16:40:00Z",
       "data": {
-        "OppId": "OPP-7722",
-        "Stage": "Closed-Won",
-        "notes": "Subscription upgrade completed. Access permission issue resolved by IAM team. Customer successfully onboarded to Premium Plus tier.",
+        "OppId": "OPP-9932",
+        "Stage": "Contract_Amended",
+        "notes": "Subscription downgraded from Enterprise to Professional tier. Prorated credit issued. Customer retention attempted but budget constraints confirmed...",
         "customer_id": "CUST0023",
         "contact_id": "50000022",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-18T16:45:00Z",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "CHG-334455",
+        "status": "completed",
+        "urgencyScore": 7,
+        "resolution_code": "Subscription_Downgrade_Completed_Credit_Applied",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customerEmail": "elena.volkov@pharmadistro.ru"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T16:55:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_0022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "disposition_code": "Downgrade_Completed_Retention_Attempted"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T16:58:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_0022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "acw_duration": "150s"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T17:00:00Z",
+      "data": {
+        "transcript_id": "TXN_ELENA_0022",
+        "customer_id": "CUST0023",
+        "contact_id": "50000022",
+        "customer_email": "elena.volkov@pharmadistro.ru",
+        "summary": "Agent confirmed subscription successfully downgraded to Professional tier effective immediately. Prorated credit of $3,750 applied to account. Customer satisfied with quick turnaround and will consider upgrading again in Q4..."
       }
     }
   ]

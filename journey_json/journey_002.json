@@ -1,107 +1,121 @@
 {
-  "customer": "David Okafor",
-  "journey_summary": "David Okafor from a logistics company reports a critical delivery failure where goods were marked as delivered but never arrived at the warehouse, requiring urgent investigation and re-shipment coordination.",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from a financial services firm experiences critical system access issues preventing her team from accessing the platform during month-end closing, requiring urgent investigation across SAP user management, Salesforce entitlement verification, and ServiceNow access provisioning.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-15T14:30:00Z",
+      "timestamp": "2026-05-28T08:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-202",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "landing_page": "/tracking/shipment-status",
-        "device": "tablet"
-      }
-    },
-    {
-      "name": "Tag_Manager_Event",
-      "platform": "GTM",
-      "timestamp": "2026-04-15T14:35:00Z",
-      "data": {
-        "visitor_id": "VISITOR-LOG-202",
-        "customer_id": "CUST0002",
-        "contact_id": "50000001",
-        "event_object": "tracking_input",
-        "event_action": "search",
-        "metadata": {
-          "tracking_number": "SHIP-9988776655"
-        }
+        "landing_page": "/login",
+        "device": "laptop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-15T14:37:00Z",
+      "timestamp": "2026-05-28T08:02:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-202",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "page_url": "/support/contact-us",
-        "device": "tablet"
+        "page_url": "/login/error/access-denied",
+        "device": "laptop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-15T14:40:00Z",
+      "timestamp": "2026-05-28T08:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-202",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "event_object": "emergency_support_button",
+        "event_object": "login_attempt",
+        "event_action": "failed",
+        "metadata": {
+          "error_code": "ACCESS_DENIED_403",
+          "user_role": "finance_manager"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-28T08:08:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-334",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "event_object": "support_chat_button",
         "event_action": "click",
         "metadata": {
-          "issue_type": "delivery_failure"
+          "urgency": "critical",
+          "issue_type": "access_denied"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-28T08:00:00Z",
+      "timestamp": "2026-03-10T10:00:00Z",
       "data": {
-        "LeadId": "LD-6633",
+        "LeadId": "LD-7723",
         "Status": "New",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-30T12:00:00Z",
+      "timestamp": "2026-03-15T13:00:00Z",
       "data": {
-        "LeadId": "LD-6633",
+        "LeadId": "LD-7723",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T09:30:00Z",
+      "data": {
+        "OppId": "OPP-8845",
+        "Stage": "Discovery",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-02T10:00:00Z",
+      "timestamp": "2026-03-25T15:00:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8845",
         "Stage": "Negotiation",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-05T15:00:00Z",
+      "timestamp": "2026-04-05T16:00:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8845",
         "Stage": "Closed-Won",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
@@ -109,205 +123,352 @@
       "platform": "SAP",
       "timestamp": "2026-04-06T09:00:00Z",
       "data": {
-        "VBELN": "8800556677",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
         "status": "In_Creation",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Provisioning",
       "platform": "SAP",
-      "timestamp": "2026-04-06T11:00:00Z",
+      "timestamp": "2026-04-06T10:30:00Z",
       "data": {
-        "VBELN": "8800556677",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
-        "status": "Released_For_Delivery",
+        "status": "User_Provisioning_In_Progress",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_In_Transit",
+      "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-04-08T07:00:00Z",
+      "timestamp": "2026-04-08T14:00:00Z",
       "data": {
-        "VBELN": "8800556677",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
-        "status": "In_Transit",
+        "status": "Service_Active_Users_Provisioned",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Delivered_Error",
+      "name": "Order_Step_License_Expired",
       "platform": "SAP",
-      "timestamp": "2026-04-12T16:00:00Z",
+      "timestamp": "2026-05-28T00:00:00Z",
       "data": {
-        "VBELN": "8800556677",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
-        "status": "Delivered_Unconfirmed",
+        "status": "License_Expired_Access_Suspended",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-15T14:45:00Z",
+      "timestamp": "2026-05-28T08:15:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_002",
+        "transcript_id": "TXN_PRIYA_0002",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customer_email": "d.okafor@logisticspro.ng",
-        "summary": "Customer David Okafor initiated urgent chat reporting SAP Order 8800556677 marked as delivered on April 12 but goods never arrived at Lagos warehouse. Critical production impact."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Customer Priya Sharma initiated urgent chat - entire finance team unable to access platform during critical month-end closing period..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Entitlement_Check",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-28T08:17:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-8845",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "notes": "Automated entitlement verification triggered - checking license status"
+      }
+    },
+    {
+      "name": "MidOffice_Account_Lookup",
+      "platform": "CXone",
+      "timestamp": "2026-05-28T08:20:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "worker_action": "Retrieved_SAP_Account_0001000001_License_Status"
+      }
+    },
+    {
+      "name": "Parallel_SAP_License_Audit",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T08:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "6655443322",
+        "KUNNR": "0001000001",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "License_Audit_Detected_Expired_Subscription"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-15T14:55:00Z",
+      "timestamp": "2026-05-28T08:25:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_002",
+        "transcript_id": "TXN_PRIYA_0002",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customer_email": "d.okafor@logisticspro.ng",
-        "summary": "Agent confirmed delivery discrepancy and escalated to logistics investigation team. Creating high-priority incident for carrier investigation."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Agent identified license expiration issue - subscription renewal payment not processed. Escalating to account management for immediate renewal..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T15:00:00Z",
+      "timestamp": "2026-05-28T08:30:00Z",
       "data": {
-        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
-        "incident_number": "INC-556677",
-        "status": "New",
-        "urgencyScore": 9,
-        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "INC-665544",
+        "status": "active",
+        "urgencyScore": 10,
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "BackOffice_Emergency_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-28T08:32:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "action": "Emergency_Routing_To_License_Management_Team"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T15:05:00Z",
+      "timestamp": "2026-05-28T08:35:00Z",
       "data": {
-        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
-        "incident_number": "INC-556677",
-        "status": "Assigned",
-        "urgencyScore": 9,
-        "assigned_to": "Logistics_Investigation_Team",
-        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "INC-665544",
+        "status": "pending",
+        "urgencyScore": 10,
+        "assigned_to": "Enterprise_License_Team",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "MidOffice_Payment_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-28T08:45:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "action": "Verified_Renewal_Payment_Pending_Finance_Approval"
+      }
+    },
+    {
+      "name": "Parallel_Finance_Override",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T08:50:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "6655443323",
+        "KUNNR": "0001000001",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "Emergency_License_Extension_Authorized"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T16:30:00Z",
+      "timestamp": "2026-05-28T09:00:00Z",
       "data": {
-        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
-        "incident_number": "INC-556677",
-        "status": "Work_in_Progress",
-        "urgencyScore": 9,
-        "work_note": "Contacted carrier. Delivery was signed by unauthorized person at wrong address. Initiating carrier claim and emergency re-shipment.",
-        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "INC-665544",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Emergency license extension approved for 72 hours while renewal payment processes. Activating temporary access...",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Reshipment_Created",
+      "name": "Order_Step_Emergency_Reactivation",
       "platform": "SAP",
-      "timestamp": "2026-04-15T17:00:00Z",
+      "timestamp": "2026-05-28T09:15:00Z",
       "data": {
-        "VBELN": "8800556688",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
-        "status": "Emergency_Reshipment_Created",
+        "status": "Emergency_Access_Restored_Temporary",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Expedited_Shipping",
+      "name": "BackOffice_User_Sync",
       "platform": "SAP",
-      "timestamp": "2026-04-15T17:30:00Z",
+      "timestamp": "2026-05-28T09:20:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "8800556688",
+        "VBELN": "6655443322",
         "KUNNR": "0001000001",
-        "status": "Expedited_In_Transit",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "User_Access_Rights_Synchronized_All_Users"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-15T18:00:00Z",
+      "timestamp": "2026-05-28T09:30:00Z",
       "data": {
-        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
-        "incident_number": "INC-556677",
-        "status": "Work_in_Progress",
-        "urgencyScore": 9,
-        "work_note": "Emergency reshipment order 8800556688 dispatched via expedited air freight. ETA April 17. No additional charges to customer.",
-        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "INC-665544",
+        "status": "pending",
+        "urgencyScore": 10,
+        "work_note": "Access restored for all 45 users. Customer confirmed team can now login. Coordinating with finance for permanent renewal...",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Opportunity_Updated",
+      "name": "Parallel_Renewal_Processing",
       "platform": "Salesforce",
-      "timestamp": "2026-04-15T18:15:00Z",
+      "timestamp": "2026-05-28T10:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "OppId": "OPP-8899",
-        "Stage": "Closed-Won",
-        "notes": "Delivery failure resolved with emergency reshipment. Carrier claim filed. Customer satisfaction maintained.",
+        "OppId": "OPP-8846",
+        "Stage": "Renewal_Processing",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "notes": "Annual renewal opportunity created - expedited processing"
+      }
+    },
+    {
+      "name": "Order_Step_Renewal_Confirmed",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T14:00:00Z",
+      "data": {
+        "VBELN": "6655443323",
+        "KUNNR": "0001000001",
+        "status": "Renewal_Payment_Confirmed",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Order_Step_License_Renewed",
+      "platform": "SAP",
+      "timestamp": "2026-05-28T14:30:00Z",
+      "data": {
+        "VBELN": "6655443323",
+        "KUNNR": "0001000001",
+        "status": "License_Renewed_Active_12_Months",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-17T10:00:00Z",
+      "timestamp": "2026-05-28T15:00:00Z",
       "data": {
-        "requestId": "c2d3e4f5-a6b7-8901-cdef-ab2345678901",
-        "incident_number": "INC-556677",
-        "status": "Resolved",
-        "urgencyScore": 9,
-        "resolution_code": "Emergency_Reshipment_Delivered_Successfully",
-        "sys_id": "3c4d5e6f7a8b9012cdefab2345678901",
+        "requestId": "c2d3e4f5-a6b7-8901-cdef-456789012345",
+        "incident_number": "INC-665544",
+        "status": "completed",
+        "urgencyScore": 10,
+        "resolution_code": "License_Expired_Emergency_Renewal_Completed",
+        "sys_id": "c2d3e4f5a6b78901cdef456789012345",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customerEmail": "d.okafor@logisticspro.ng"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-28T15:15:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "disposition_code": "Critical_Access_Issue_Resolved_License_Renewed"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-28T15:18:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0002",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "acw_duration": "200s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-17T10:30:00Z",
+      "timestamp": "2026-05-28T15:30:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_002",
+        "transcript_id": "TXN_PRIYA_0002",
         "customer_id": "CUST0002",
         "contact_id": "50000001",
-        "customer_email": "d.okafor@logisticspro.ng",
-        "summary": "Agent confirmed successful delivery of reshipment order 8800556688. Customer David confirmed receipt and expressed satisfaction with expedited resolution."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Agent confirmed license renewal completed and permanent access restored. Customer expressed gratitude for emergency response during critical business period..."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-28T15:45:00Z",
+      "data": {
+        "OppId": "OPP-8846",
+        "Stage": "Closed-Won",
+        "notes": "Critical access issue resolved with emergency license extension. Annual renewal processed successfully. Customer satisfaction maintained...",
+        "customer_id": "CUST0002",
+        "contact_id": "50000001",
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     }
   ]

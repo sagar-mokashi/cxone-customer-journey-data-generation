@@ -1,120 +1,122 @@
 {
-  "customer": "Sophie Dubois",
-  "journey_summary": "Sophie Dubois from a pharmaceutical company requests urgent access to compliance audit data and encounters permission conflicts requiring role reconfiguration across multiple systems and regulatory approval workflows.",
+  "customer": "Carlos Rodriguez",
+  "journey_summary": "Carlos Rodriguez from a retail company experiences a critical SAP integration failure causing order synchronization errors between e-commerce platform and ERP system, requiring investigation across SAP middleware, Salesforce data integrity checks, and ServiceNow technical resolution.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-20T08:00:00Z",
+      "timestamp": "2026-06-03T10:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-PHR-303",
+        "visitor_id": "VISITOR-RET-556",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "landing_page": "/compliance/audit-portal",
+        "landing_page": "/admin/integrations",
         "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-20T08:05:00Z",
+      "timestamp": "2026-06-03T10:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-PHR-303",
+        "visitor_id": "VISITOR-RET-556",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "page_url": "/compliance/data-export-request",
+        "page_url": "/admin/integrations/sap-status",
         "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-20T08:08:00Z",
+      "timestamp": "2026-06-03T10:08:00Z",
       "data": {
-        "visitor_id": "VISITOR-PHR-303",
+        "visitor_id": "VISITOR-RET-556",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "event_object": "export_form",
-        "event_action": "submit",
+        "event_object": "integration_status",
+        "event_action": "view",
         "metadata": {
-          "data_type": "audit_logs_2025",
-          "regulation": "FDA_21CFR11"
+          "integration_type": "SAP_ERP",
+          "status": "error",
+          "failed_syncs": "127"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-20T08:10:00Z",
+      "timestamp": "2026-06-03T10:12:00Z",
       "data": {
-        "visitor_id": "VISITOR-PHR-303",
+        "visitor_id": "VISITOR-RET-556",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "event_object": "error_modal",
-        "event_action": "display",
+        "event_object": "emergency_support_button",
+        "event_action": "click",
         "metadata": {
-          "error_code": "ACCESS_DENIED_INSUFFICIENT_PERMISSIONS"
+          "issue_type": "integration_failure",
+          "severity": "critical"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-02-10T09:00:00Z",
+      "timestamp": "2026-02-15T11:00:00Z",
       "data": {
-        "LeadId": "LD-4455",
+        "LeadId": "LD-9934",
         "Status": "New",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-02-15T13:00:00Z",
+      "timestamp": "2026-02-20T14:00:00Z",
       "data": {
-        "LeadId": "LD-4455",
+        "LeadId": "LD-9934",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-02-20T10:00:00Z",
+      "timestamp": "2026-02-25T10:30:00Z",
       "data": {
-        "OppId": "OPP-7788",
+        "OppId": "OPP-5567",
         "Stage": "Discovery",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-05T14:00:00Z",
+      "timestamp": "2026-03-05T13:00:00Z",
       "data": {
-        "OppId": "OPP-7788",
+        "OppId": "OPP-5567",
         "Stage": "Negotiation",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T16:00:00Z",
+      "timestamp": "2026-03-15T15:30:00Z",
       "data": {
-        "OppId": "OPP-7788",
+        "OppId": "OPP-5567",
         "Stage": "Closed-Won",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
@@ -122,195 +124,379 @@
       "platform": "SAP",
       "timestamp": "2026-03-16T09:00:00Z",
       "data": {
-        "VBELN": "9900445566",
+        "VBELN": "5544332211",
         "KUNNR": "0001000002",
         "status": "In_Creation",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
-      "name": "Order_Step_Compliance_Review",
+      "name": "Order_Step_Integration_Setup",
       "platform": "SAP",
       "timestamp": "2026-03-16T11:00:00Z",
       "data": {
-        "VBELN": "9900445566",
+        "VBELN": "5544332211",
         "KUNNR": "0001000002",
-        "status": "Pending_Compliance_Approval",
+        "status": "Integration_Configuration_In_Progress",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
-      "name": "Order_Step_Approved",
+      "name": "Order_Step_Integration_Active",
       "platform": "SAP",
-      "timestamp": "2026-03-18T10:00:00Z",
+      "timestamp": "2026-03-18T14:00:00Z",
       "data": {
-        "VBELN": "9900445566",
+        "VBELN": "5544332211",
         "KUNNR": "0001000002",
-        "status": "Compliance_Approved_Active",
+        "status": "Integration_Active_Sync_Running",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Degraded",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T08:00:00Z",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "status": "Sync_Performance_Degraded",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T09:30:00Z",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "status": "Sync_Failed_Connection_Timeout",
+        "error_code": "IDOC_TIMEOUT_500",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-20T08:15:00Z",
+      "timestamp": "2026-06-03T10:20:00Z",
       "data": {
-        "transcript_id": "TXN_SOPHIE_003",
+        "transcript_id": "TXN_CARLOS_0003",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customer_email": "sophie.dubois@pharmainnovate.fr",
-        "summary": "Customer Sophie Dubois initiated chat regarding urgent FDA audit data export request. Access denied due to insufficient permissions for compliance audit portal."
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "summary": "Customer Carlos Rodriguez initiated critical support chat - SAP integration failing with 127 orders stuck in sync queue. E-commerce orders not reaching ERP system..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Integration_Alert",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-03T10:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-5567",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "notes": "Integration health monitor triggered alert - SAP sync failure detected"
+      }
+    },
+    {
+      "name": "MidOffice_System_Diagnostics",
+      "platform": "CXone",
+      "timestamp": "2026-06-03T10:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "worker_action": "Initiated_SAP_Integration_Diagnostics_KUNNR_0001000002"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Middleware_Check",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T10:28:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "status": "Middleware_Health_Check_Detected_Certificate_Expiry"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-20T08:25:00Z",
+      "timestamp": "2026-06-03T10:35:00Z",
       "data": {
-        "transcript_id": "TXN_SOPHIE_003",
+        "transcript_id": "TXN_CARLOS_0003",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customer_email": "sophie.dubois@pharmainnovate.fr",
-        "summary": "Agent identified role permission conflict between SAP compliance module and Salesforce account settings. Escalating to IT security and compliance team for urgent resolution."
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "summary": "Agent identified root cause - SSL certificate expired on SAP middleware connector. Escalating to integration engineering team for immediate certificate renewal..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T08:30:00Z",
+      "timestamp": "2026-06-03T10:40:00Z",
       "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "active",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-554433",
+        "status": "New",
         "urgencyScore": 10,
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "BackOffice_Priority_Assignment",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-03T10:42:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "action": "P1_Critical_Routing_To_Integration_DevOps"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T08:35:00Z",
+      "timestamp": "2026-06-03T10:45:00Z",
       "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "active",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-554433",
+        "status": "Assigned",
         "urgencyScore": 10,
-        "assigned_to": "IT_Security_Compliance_Team",
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "assigned_to": "SAP_Integration_Engineering",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T09:00:00Z",
+      "name": "MidOffice_Certificate_Analysis",
+      "platform": "CXone",
+      "timestamp": "2026-06-03T11:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Identified role conflict: User has Salesforce Compliance_Viewer role but missing SAP Z_AUDIT_EXPORT authorization. Requesting approval from Compliance Officer.",
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "transcript_id": "TXN_CARLOS_0003",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "action": "Confirmed_SSL_Certificate_Expired_2026-06-01"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T10:30:00Z",
-      "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Compliance Officer approved. Adding Z_AUDIT_EXPORT role to SAP user profile and updating Salesforce permissions to Compliance_Auditor level.",
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
-      }
-    },
-    {
-      "name": "Order_Step_Permission_Updated",
+      "name": "BackOffice_Certificate_Renewal",
       "platform": "SAP",
-      "timestamp": "2026-04-20T11:00:00Z",
+      "timestamp": "2026-06-03T11:15:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "9900445566",
+        "VBELN": "5544332211",
         "KUNNR": "0001000002",
-        "status": "User_Role_Updated_Audit_Access_Granted",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
-      }
-    },
-    {
-      "name": "Opportunity_Updated",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-20T11:15:00Z",
-      "data": {
-        "OppId": "OPP-7788",
-        "Stage": "Closed-Won",
-        "notes": "User permissions upgraded to Compliance_Auditor. Full audit data export access granted per regulatory requirements.",
-        "customer_id": "CUST0003",
-        "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "status": "Certificate_Renewal_In_Progress"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T11:30:00Z",
+      "timestamp": "2026-06-03T11:30:00Z",
       "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "active",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-554433",
+        "status": "Work_in_Progress",
         "urgencyScore": 10,
-        "work_note": "Permissions synchronized across all systems. User successfully exported audit data. Compliance requirements met.",
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "work_note": "SSL certificate renewed and deployed to middleware connector. Testing connection to SAP backend...",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Order_Step_Connection_Restored",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T11:45:00Z",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "status": "Connection_Restored_Testing_Sync",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Parallel_Queue_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T12:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "status": "Processing_Queued_Orders_127_Pending"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-03T12:30:00Z",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-554433",
+        "status": "Work_in_Progress",
+        "urgencyScore": 10,
+        "work_note": "Sync queue processing successfully. 95 of 127 orders synchronized. Remaining orders processing...",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "MidOffice_Data_Validation",
+      "platform": "CXone",
+      "timestamp": "2026-06-03T13:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "action": "Validated_Order_Data_Integrity_All_Orders_Synced"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T13:15:00Z",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "status": "All_Queued_Orders_Synchronized_Successfully",
+        "orders_processed": "127",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Order_Step_Integration_Healthy",
+      "platform": "SAP",
+      "timestamp": "2026-06-03T13:30:00Z",
+      "data": {
+        "VBELN": "5544332211",
+        "KUNNR": "0001000002",
+        "status": "Integration_Healthy_Real_Time_Sync_Active",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "BackOffice_Monitoring_Enhanced",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-03T13:40:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx",
+        "action": "Implemented_Certificate_Expiry_Monitoring_Alert"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T12:00:00Z",
+      "timestamp": "2026-06-03T14:00:00Z",
       "data": {
-        "requestId": "d3e4f5a6-b7c8-9012-def0-bc3456789012",
-        "incident_number": "INC-334455",
-        "status": "completed",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-554433",
+        "status": "Resolved",
         "urgencyScore": 10,
-        "resolution_code": "Role_Permissions_Reconfigured_Access_Granted",
-        "sys_id": "4d5e6f7a8b9c0123def0bc3456789012",
+        "resolution_code": "Integration_Failure_Certificate_Renewed_Sync_Restored",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customerEmail": "sophie.dubois@pharmainnovate.fr"
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-06-03T14:10:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "disposition_code": "Critical_Integration_Failure_Resolved"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-06-03T14:13:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0003",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "acw_duration": "180s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-20T12:15:00Z",
+      "timestamp": "2026-06-03T14:20:00Z",
       "data": {
-        "transcript_id": "TXN_SOPHIE_003",
+        "transcript_id": "TXN_CARLOS_0003",
         "customer_id": "CUST0003",
         "contact_id": "50000002",
-        "customer_email": "sophie.dubois@pharmainnovate.fr",
-        "summary": "Agent confirmed successful role reconfiguration and audit data export completion. Customer Sophie confirmed FDA audit data received and expressed gratitude for urgent resolution."
+        "customer_email": "carlos.rodriguez@urbanretail.mx",
+        "summary": "Agent confirmed SAP integration fully restored with all 127 queued orders successfully synchronized. Certificate monitoring implemented to prevent future issues..."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-03T14:30:00Z",
+      "data": {
+        "OppId": "OPP-5567",
+        "Stage": "Closed-Won",
+        "notes": "Critical SAP integration failure resolved. SSL certificate renewed, all orders synchronized. Enhanced monitoring deployed. Customer operations restored...",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "carlos.rodriguez@urbanretail.mx"
       }
     }
   ]

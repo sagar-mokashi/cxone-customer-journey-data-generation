@@ -1,108 +1,109 @@
 {
-  "customer": "David Okafor",
-  "journey_summary": "David Okafor from a financial services firm experiences a critical subscription renewal failure due to expired payment method, leading to service suspension, urgent escalation, and multi-platform coordination to restore access before month-end reporting deadline.",
+  "customer": "Priya Sharma",
+  "journey_summary": "Priya Sharma from a financial services firm requests an urgent contract modification and service tier downgrade due to budget constraints, requiring coordination across Salesforce opportunity management, SAP contract amendments, ServiceNow change requests, and CXone customer retention discussions.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-22T06:45:00Z",
+      "timestamp": "2026-05-20T14:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-502",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "landing_page": "/account/subscription-status",
-        "device": "tablet"
-      }
-    },
-    {
-      "name": "Tag_Manager_Event",
-      "platform": "GTM",
-      "timestamp": "2026-04-22T06:50:00Z",
-      "data": {
-        "visitor_id": "VISITOR-FIN-502",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "event_object": "alert_banner",
-        "event_action": "view",
-        "metadata": {
-          "alert_type": "payment_failed",
-          "subscription_id": "SUB-ENT-9988"
-        }
+        "landing_page": "/account/subscription-management",
+        "device": "mobile"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-22T06:52:00Z",
+      "timestamp": "2026-05-20T14:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-502",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "page_url": "/account/payment-methods",
-        "device": "tablet"
+        "page_url": "/account/contract-details",
+        "device": "mobile"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-22T06:55:00Z",
+      "timestamp": "2026-05-20T14:10:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-502",
+        "visitor_id": "VISITOR-FIN-334",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "event_object": "update_payment_button",
+        "event_object": "modify_contract_link",
         "event_action": "click",
         "metadata": {
-          "payment_method_type": "credit_card"
+          "current_tier": "enterprise",
+          "intent": "downgrade"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-20T14:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-FIN-334",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "event_object": "chat_with_account_manager",
+        "event_action": "click",
+        "metadata": {
+          "request_type": "contract_modification",
+          "urgency": "high"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-02-10T09:00:00Z",
+      "timestamp": "2026-02-10T10:00:00Z",
       "data": {
-        "LeadId": "LD-6655",
+        "LeadId": "LD-7789",
         "Status": "New",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-02-15T11:30:00Z",
+      "timestamp": "2026-02-15T13:00:00Z",
       "data": {
-        "LeadId": "LD-6655",
+        "LeadId": "LD-7789",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-02-18T10:00:00Z",
+      "timestamp": "2026-02-18T09:30:00Z",
       "data": {
-        "OppId": "OPP-4422",
+        "OppId": "OPP-8845",
         "Stage": "Discovery",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-02-25T14:00:00Z",
+      "timestamp": "2026-02-25T15:00:00Z",
       "data": {
-        "OppId": "OPP-4422",
+        "OppId": "OPP-8845",
         "Stage": "Negotiation",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
@@ -110,251 +111,364 @@
       "platform": "Salesforce",
       "timestamp": "2026-03-01T16:00:00Z",
       "data": {
-        "OppId": "OPP-4422",
+        "OppId": "OPP-8845",
         "Stage": "Closed-Won",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-02T08:00:00Z",
+      "timestamp": "2026-03-02T08:30:00Z",
       "data": {
-        "VBELN": "8000778899",
+        "VBELN": "8000667788",
         "KUNNR": "0001000010",
         "status": "In_Creation",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Released",
-      "platform": "SAP",
-      "timestamp": "2026-03-02T09:30:00Z",
-      "data": {
-        "VBELN": "8000778899",
-        "KUNNR": "0001000010",
-        "status": "Released_For_Delivery",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
-      }
-    },
-    {
-      "name": "Order_Step_Subscription_Active",
+      "name": "Order_Step_Contract_Active",
       "platform": "SAP",
       "timestamp": "2026-03-05T10:00:00Z",
       "data": {
-        "VBELN": "8000778899",
+        "VBELN": "8000667788",
         "KUNNR": "0001000010",
-        "status": "Subscription_Active",
-        "subscription_id": "SUB-ENT-9988",
+        "status": "Contract_Active_Enterprise_Tier",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
-      }
-    },
-    {
-      "name": "Order_Step_Renewal_Failed",
-      "platform": "SAP",
-      "timestamp": "2026-04-20T02:00:00Z",
-      "data": {
-        "VBELN": "8000778900",
-        "KUNNR": "0001000010",
-        "status": "Renewal_Payment_Failed",
-        "subscription_id": "SUB-ENT-9988",
-        "error_code": "PAYMENT_METHOD_EXPIRED",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
-      }
-    },
-    {
-      "name": "Order_Step_Service_Suspended",
-      "platform": "SAP",
-      "timestamp": "2026-04-22T00:00:00Z",
-      "data": {
-        "VBELN": "8000778900",
-        "KUNNR": "0001000010",
-        "status": "Service_Suspended_Payment_Overdue",
-        "subscription_id": "SUB-ENT-9988",
-        "customer_id": "CUST0011",
-        "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-22T07:00:00Z",
+      "timestamp": "2026-05-20T14:20:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5010",
+        "transcript_id": "TXN_PRIYA_0010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "d.okafor@globalfinancecorp.com",
-        "summary": "Customer David Okafor initiated urgent chat regarding suspended enterprise subscription SUB-ENT-9988. Customer states critical month-end financial reporting deadline is April 25th and requires immediate service restoration. Payment method has been updated."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Customer Priya Sharma initiated chat requesting urgent contract modification to downgrade from Enterprise to Professional tier due to budget constraints..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Account_Review",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-20T14:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-8845",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "Account_Health_Check_Triggered_Downgrade_Risk"
+      }
+    },
+    {
+      "name": "MidOffice_Contract_Analysis",
+      "platform": "CXone",
+      "timestamp": "2026-05-20T14:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "worker_action": "Reviewing_Contract_Terms_Early_Termination_Clauses"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Contract_Lookup",
+      "platform": "SAP",
+      "timestamp": "2026-05-20T14:27:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000667788",
+        "KUNNR": "0001000010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "Contract_Details_Retrieved_Amendment_Eligible"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-22T07:10:00Z",
+      "timestamp": "2026-05-20T14:30:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5010",
+        "transcript_id": "TXN_PRIYA_0010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "d.okafor@globalfinancecorp.com",
-        "summary": "Agent confirmed payment method updated but SAP subscription still showing suspended status. Creating critical priority ticket for billing operations to manually process renewal and restore service access."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Agent confirmed customer is eligible for mid-contract tier change. Escalating to Account Management for retention discussion..."
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-20T14:35:00Z",
+      "data": {
+        "OppId": "OPP-8845-AMD",
+        "Stage": "Negotiation",
+        "notes": "Contract amendment opportunity created for tier downgrade discussion",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T07:15:00Z",
+      "timestamp": "2026-05-20T14:40:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
-        "incident_number": "INC-112233",
-        "status": "New",
-        "urgencyScore": 10,
-        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "CHG-445566",
+        "status": "active",
+        "urgencyScore": 7,
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "BackOffice_Retention_Alert",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-20T14:42:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "action": "Retention_Team_Notified_High_Value_Account"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T07:20:00Z",
+      "timestamp": "2026-05-20T14:45:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Assigned",
-        "urgencyScore": 10,
-        "assigned_to": "Subscription_Billing_Team",
-        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "CHG-445566",
+        "status": "active",
+        "urgencyScore": 7,
+        "assigned_to": "Contract_Management_Team",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "MidOffice_Retention_Offer_Prep",
+      "platform": "CXone",
+      "timestamp": "2026-05-20T15:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "action": "Preparing_Retention_Offer_Discount_Options"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T07:45:00Z",
+      "timestamp": "2026-05-20T15:30:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Work_in_Progress",
-        "urgencyScore": 10,
-        "work_note": "Verified new payment method on file. Manually triggering subscription renewal process in SAP for SUB-ENT-9988. Processing payment for renewal order 8000778900.",
-        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "CHG-445566",
+        "status": "pending",
+        "urgencyScore": 7,
+        "work_note": "Account Manager discussed retention options. Customer agreed to Professional tier with 15% discount instead of downgrade...",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Payment_Processed",
-      "platform": "SAP",
-      "timestamp": "2026-04-22T08:00:00Z",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-20T16:00:00Z",
       "data": {
-        "VBELN": "8000778900",
-        "KUNNR": "0001000010",
-        "status": "Payment_Successful",
-        "subscription_id": "SUB-ENT-9988",
+        "OppId": "OPP-8845-AMD",
+        "Stage": "Closed-Won",
+        "notes": "Contract amendment approved. Customer retained at Professional tier with discount...",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
-      "name": "Order_Step_Subscription_Renewed",
+      "name": "BackOffice_Contract_Amendment_Prep",
       "platform": "SAP",
-      "timestamp": "2026-04-22T08:15:00Z",
+      "timestamp": "2026-05-20T16:15:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "8000778900",
+        "VBELN": "8000667789",
         "KUNNR": "0001000010",
-        "status": "Subscription_Renewed",
-        "subscription_id": "SUB-ENT-9988",
-        "renewal_date": "2027-04-20",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "Amendment_Document_Generation_In_Progress"
       }
     },
     {
-      "name": "Order_Step_Service_Restored",
+      "name": "Order_Step_Amendment_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-22T08:30:00Z",
+      "timestamp": "2026-05-20T16:30:00Z",
       "data": {
-        "VBELN": "8000778900",
+        "VBELN": "8000667789",
         "KUNNR": "0001000010",
-        "status": "Service_Active",
-        "subscription_id": "SUB-ENT-9988",
+        "status": "Contract_Amendment_Created",
+        "reference_contract": "8000667788",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Order_Step_Amendment_Pending_Approval",
+      "platform": "SAP",
+      "timestamp": "2026-05-21T09:00:00Z",
+      "data": {
+        "VBELN": "8000667789",
+        "KUNNR": "0001000010",
+        "status": "Amendment_Pending_Finance_Approval",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Parallel_Finance_Review",
+      "platform": "SAP",
+      "timestamp": "2026-05-21T10:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000667789",
+        "KUNNR": "0001000010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in",
+        "status": "Finance_Team_Reviewing_Discount_Authorization"
+      }
+    },
+    {
+      "name": "Order_Step_Amendment_Approved",
+      "platform": "SAP",
+      "timestamp": "2026-05-21T11:00:00Z",
+      "data": {
+        "VBELN": "8000667789",
+        "KUNNR": "0001000010",
+        "status": "Amendment_Approved",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Order_Step_Contract_Updated",
+      "platform": "SAP",
+      "timestamp": "2026-05-21T12:00:00Z",
+      "data": {
+        "VBELN": "8000667788",
+        "KUNNR": "0001000010",
+        "status": "Contract_Updated_Professional_Tier_With_Discount",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T08:35:00Z",
+      "timestamp": "2026-05-21T12:15:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Work_in_Progress",
-        "urgencyScore": 10,
-        "work_note": "Subscription renewal completed successfully. Service access restored. Customer can now access all enterprise features. Sending confirmation email with updated subscription details.",
-        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "CHG-445566",
+        "status": "pending",
+        "urgencyScore": 7,
+        "work_note": "Contract amendment processed in SAP. Updated contract documents sent to customer...",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-22T08:45:00Z",
+      "timestamp": "2026-05-21T13:00:00Z",
       "data": {
-        "requestId": "c3d4e5f6-a7b8-9012-cdef-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Resolved",
-        "urgencyScore": 10,
-        "resolution_code": "Subscription_Renewed_Service_Restored",
-        "sys_id": "c3d4e5f6a7b89012cdef234567890123",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "CHG-445566",
+        "status": "completed",
+        "urgencyScore": 7,
+        "resolution_code": "Contract_Amendment_Completed_Customer_Retained",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-21T13:10:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "disposition_code": "Contract_Modified_Customer_Retained_With_Discount"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-21T13:12:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_PRIYA_0010",
+        "customer_id": "CUST0011",
+        "contact_id": "50000010",
+        "customer_email": "priya.sharma@globalfinance.in",
+        "acw_duration": "90s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-22T09:00:00Z",
+      "timestamp": "2026-05-21T13:15:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5010",
+        "transcript_id": "TXN_PRIYA_0010",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customer_email": "d.okafor@globalfinancecorp.com",
-        "summary": "Agent confirmed subscription renewal processed and service fully restored. Customer David Okafor verified access to all systems and confirmed ability to proceed with month-end reporting. Customer expressed appreciation for urgent resolution."
+        "customer_email": "priya.sharma@globalfinance.in",
+        "summary": "Agent confirmed contract amendment completed. Customer retained at Professional tier with 15% discount. Updated contract documents delivered..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T09:15:00Z",
+      "timestamp": "2026-05-21T13:30:00Z",
       "data": {
-        "OppId": "OPP-4422",
+        "OppId": "OPP-8845",
         "Stage": "Closed-Won",
-        "notes": "Subscription renewal issue resolved. Payment method updated. Service restored within 2 hours of customer contact. Customer satisfaction maintained.",
+        "notes": "Contract amendment successful. Customer retained with Professional tier and discount. Churn risk mitigated...",
         "customer_id": "CUST0011",
         "contact_id": "50000010",
-        "customerEmail": "d.okafor@globalfinancecorp.com"
+        "customerEmail": "priya.sharma@globalfinance.in"
       }
     }
   ]

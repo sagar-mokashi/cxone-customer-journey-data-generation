@@ -1,313 +1,460 @@
 {
-  "customer": "Maria Chen",
-  "journey_summary": "Maria Chen from a healthcare technology company experiences a critical billing dispute after an unexpected invoice charge for services not yet delivered, requiring escalation through multiple systems and eventual refund processing.",
+  "customer": "Rajesh Kumar",
+  "journey_summary": "Rajesh Kumar from a manufacturing company experiences a critical SAP integration failure causing order sync issues, requiring investigation across SAP data sync, Salesforce order tracking, ServiceNow incident management, and CXone technical support.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-10T09:00:00Z",
+      "timestamp": "2026-05-12T07:15:00Z",
       "data": {
-        "visitor_id": "VISITOR-HEALTH-201",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "landing_page": "/billing/invoice-history",
+        "landing_page": "/support/system-status",
         "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-10T09:05:00Z",
+      "timestamp": "2026-05-12T07:20:00Z",
       "data": {
-        "visitor_id": "VISITOR-HEALTH-201",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "page_url": "/billing/invoice-detail/INV-998877",
+        "page_url": "/support/integration-troubleshooting",
         "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-10T09:08:00Z",
+      "timestamp": "2026-05-12T07:25:00Z",
       "data": {
-        "visitor_id": "VISITOR-HEALTH-201",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "event_object": "dispute_button",
+        "event_object": "error_report_button",
         "event_action": "click",
         "metadata": {
-          "invoice_id": "INV-998877",
-          "amount": "45000.00"
+          "error_type": "sync_failure",
+          "system": "SAP_ERP"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-10T09:12:00Z",
+      "timestamp": "2026-05-12T07:28:00Z",
       "data": {
-        "visitor_id": "VISITOR-HEALTH-201",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "event_object": "chat_widget",
-        "event_action": "open",
+        "event_object": "urgent_support_form",
+        "event_action": "submit",
         "metadata": {
-          "source": "billing_page"
+          "priority": "critical",
+          "issue_category": "integration_failure"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T10:00:00Z",
+      "timestamp": "2026-04-20T09:00:00Z",
       "data": {
-        "LeadId": "LD-7788",
+        "LeadId": "LD-5512",
         "Status": "New",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-18T14:30:00Z",
+      "timestamp": "2026-04-22T11:30:00Z",
       "data": {
-        "LeadId": "LD-7788",
+        "LeadId": "LD-5512",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T11:00:00Z",
+      "timestamp": "2026-04-25T10:00:00Z",
       "data": {
-        "OppId": "OPP-3344",
+        "OppId": "OPP-6623",
         "Stage": "Discovery",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-25T16:00:00Z",
+      "timestamp": "2026-04-28T14:00:00Z",
       "data": {
-        "OppId": "OPP-3344",
+        "OppId": "OPP-6623",
         "Stage": "Negotiation",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-01T10:00:00Z",
+      "timestamp": "2026-05-01T16:00:00Z",
       "data": {
-        "OppId": "OPP-3344",
+        "OppId": "OPP-6623",
         "Stage": "Closed-Won",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-01T11:00:00Z",
+      "timestamp": "2026-05-02T08:00:00Z",
       "data": {
-        "VBELN": "8000445566",
+        "VBELN": "8000556677",
         "KUNNR": "0001000012",
         "status": "In_Creation",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
-      "name": "Order_Step_Billing_Error",
+      "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-04-05T08:00:00Z",
+      "timestamp": "2026-05-02T09:30:00Z",
       "data": {
-        "VBELN": "8000445566",
+        "VBELN": "8000556677",
         "KUNNR": "0001000012",
-        "status": "Billing_Document_Created_Prematurely",
+        "status": "Released_For_Processing",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
-      "name": "Order_Step_Invoice_Generated",
+      "name": "Order_Step_Sync_Failed",
       "platform": "SAP",
-      "timestamp": "2026-04-05T09:00:00Z",
+      "timestamp": "2026-05-12T06:00:00Z",
       "data": {
-        "VBELN": "8000445566",
+        "VBELN": "8000556677",
         "KUNNR": "0001000012",
-        "status": "Invoice_INV-998877_Generated",
+        "status": "Sync_Failed_CRM_Connection_Timeout",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "Order_Step_Retry_Failed",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T06:30:00Z",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000012",
+        "status": "Retry_Failed_Authentication_Error",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-10T09:15:00Z",
+      "timestamp": "2026-05-12T07:30:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_5012",
+        "transcript_id": "TXN_RAJESH_0012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customer_email": "maria.chen@healthtechsolutions.com",
-        "summary": "Customer Maria Chen initiated chat regarding unexpected invoice INV-998877 for $45,000 for services not yet delivered. Order 8000445566 is still in provisioning phase."
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "summary": "Customer Rajesh Kumar initiated urgent chat reporting SAP integration failure preventing order synchronization with CRM..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Alert_Triggered",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T07:32:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-6623",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "status": "Integration_Alert_SAP_Sync_Failure_Detected"
+      }
+    },
+    {
+      "name": "MidOffice_System_Diagnostics",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T07:35:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_RAJESH_0012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "worker_action": "Running_SAP_CRM_Connection_Diagnostics"
+      }
+    },
+    {
+      "name": "BackOffice_Integration_Log_Review",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:38:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "status": "Integration_Logs_Retrieved_API_Token_Expired"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-10T09:25:00Z",
+      "timestamp": "2026-05-12T07:45:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_5012",
+        "transcript_id": "TXN_RAJESH_0012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customer_email": "maria.chen@healthtechsolutions.com",
-        "summary": "Agent confirmed billing error - invoice generated before service delivery. Escalating to billing operations for immediate invoice reversal and refund processing."
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "summary": "Agent identified expired API authentication token causing SAP-CRM sync failure. Escalating to Integration Engineering team..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T09:30:00Z",
+      "timestamp": "2026-05-12T07:50:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "incident_number": "INC-112233",
+        "status": "New",
         "urgencyScore": 9,
-        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "sys_id": "b2c3d4e5f6a78901bcde345678901234",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "BackOffice_Ticket_Priority_Escalation",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T07:52:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "action": "Priority_Escalated_To_P1_Critical"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T09:35:00Z",
+      "timestamp": "2026-05-12T07:55:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
-        "incident_number": "INC-556677",
-        "status": "active",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "incident_number": "INC-112233",
+        "status": "Assigned",
         "urgencyScore": 9,
-        "assigned_to": "Billing_Operations_Team",
-        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "assigned_to": "Integration_Engineering_Team",
+        "sys_id": "b2c3d4e5f6a78901bcde345678901234",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Token_Refresh_Initiated",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T08:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "status": "API_Token_Refresh_Workflow_Started"
+      }
+    },
+    {
+      "name": "MidOffice_Security_Validation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:10:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_RAJESH_0012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "action": "Verified_Customer_Security_Credentials_Active"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T10:00:00Z",
+      "timestamp": "2026-05-12T08:20:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
-        "incident_number": "INC-556677",
-        "status": "pending",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "incident_number": "INC-112233",
+        "status": "Work_in_Progress",
         "urgencyScore": 9,
-        "work_note": "Verified invoice INV-998877 generated in error. Order 8000445566 still in provisioning. Initiating invoice cancellation in SAP.",
-        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "work_note": "Integration team regenerating API tokens for SAP-CRM connection. Testing authentication...",
+        "sys_id": "b2c3d4e5f6a78901bcde345678901234",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
-      "name": "Order_Step_Invoice_Cancelled",
+      "name": "BackOffice_Connection_Test",
       "platform": "SAP",
-      "timestamp": "2026-04-10T10:30:00Z",
+      "timestamp": "2026-05-12T08:35:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "8000445566",
+        "VBELN": "8000556677",
         "KUNNR": "0001000012",
-        "status": "Invoice_Cancelled",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "status": "Connection_Test_Successful_Token_Valid"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Retry",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T08:45:00Z",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000012",
+        "status": "Sync_Retry_In_Progress",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "Order_Step_Sync_Success",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T09:00:00Z",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000012",
+        "status": "Sync_Successful_CRM_Updated",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "Parallel_CRM_Data_Reconciliation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T09:05:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-6623",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customerEmail": "rajesh.kumar@precisionmfg.in",
+        "status": "Data_Reconciliation_Complete_Order_Synced"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T11:00:00Z",
+      "timestamp": "2026-05-12T09:15:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
-        "incident_number": "INC-556677",
-        "status": "pending",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "incident_number": "INC-112233",
+        "status": "Work_in_Progress",
         "urgencyScore": 9,
-        "work_note": "Invoice cancelled successfully. Processing credit memo and refund for $45,000 to customer account.",
-        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "work_note": "SAP-CRM integration restored. Order 8000556677 successfully synchronized. Monitoring for stability...",
+        "sys_id": "b2c3d4e5f6a78901bcde345678901234",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
-      }
-    },
-    {
-      "name": "Order_Step_Credit_Issued",
-      "platform": "SAP",
-      "timestamp": "2026-04-10T11:30:00Z",
-      "data": {
-        "VBELN": "8000445566",
-        "KUNNR": "0001000012",
-        "status": "Credit_Memo_Issued",
-        "customer_id": "CUST0013",
-        "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T12:00:00Z",
+      "timestamp": "2026-05-12T09:30:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-123456789012",
-        "incident_number": "INC-556677",
-        "status": "completed",
+        "requestId": "b2c3d4e5-f6a7-8901-bcde-345678901234",
+        "incident_number": "INC-112233",
+        "status": "Resolved",
         "urgencyScore": 9,
-        "resolution_code": "Billing_Error_Corrected_Refund_Issued",
-        "sys_id": "1a2b3c4d5e6f7890abcd123456789012",
+        "resolution_code": "Integration_Restored_API_Token_Renewed",
+        "sys_id": "b2c3d4e5f6a78901bcde345678901234",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:40:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_RAJESH_0012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "disposition_code": "Integration_Issue_Resolved_Successfully"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:43:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_RAJESH_0012",
+        "customer_id": "CUST0013",
+        "contact_id": "50000012",
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "acw_duration": "150s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-10T12:15:00Z",
+      "timestamp": "2026-05-12T09:45:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_5012",
+        "transcript_id": "TXN_RAJESH_0012",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customer_email": "maria.chen@healthtechsolutions.com",
-        "summary": "Agent confirmed invoice cancellation and credit memo issued. Customer Maria confirmed receipt of credit notification and expressed satisfaction with resolution speed."
+        "customer_email": "rajesh.kumar@precisionmfg.in",
+        "summary": "Agent confirmed SAP-CRM integration fully restored. Order synchronization working normally. Customer satisfied with resolution..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-10T12:30:00Z",
+      "timestamp": "2026-05-12T10:00:00Z",
       "data": {
-        "OppId": "OPP-3344",
+        "OppId": "OPP-6623",
         "Stage": "Closed-Won",
-        "notes": "Billing error resolved. Invoice cancelled and credit issued. Customer satisfied with response time.",
+        "notes": "Critical integration issue resolved. API authentication renewed. Order sync operational...",
         "customer_id": "CUST0013",
         "contact_id": "50000012",
-        "customerEmail": "maria.chen@healthtechsolutions.com"
+        "customerEmail": "rajesh.kumar@precisionmfg.in"
       }
     }
   ]

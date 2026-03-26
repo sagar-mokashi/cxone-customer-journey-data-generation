@@ -1,312 +1,448 @@
 {
-  "customer": "David Okafor",
-  "journey_summary": "David Okafor from a logistics company requests an urgent subscription upgrade to premium tier, but encounters SAP provisioning delays and access permission issues requiring multi-team coordination.",
+  "customer": "Elena Volkov",
+  "journey_summary": "Elena Volkov from a pharmaceutical company requests urgent compliance audit data export requiring coordinated access verification across Salesforce account permissions, SAP data extraction, ServiceNow compliance workflow, and CXone secure data handling procedures.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-22T13:00:00Z",
+      "timestamp": "2026-05-18T14:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-512",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "landing_page": "/products/premium-features",
-        "device": "tablet"
+        "landing_page": "/compliance/data-export",
+        "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-22T13:05:00Z",
+      "timestamp": "2026-05-18T14:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-512",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "page_url": "/pricing/upgrade-comparison",
-        "device": "tablet"
+        "page_url": "/compliance/gdpr-requests",
+        "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-22T13:10:00Z",
+      "timestamp": "2026-05-18T14:10:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-512",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "event_object": "upgrade_cta",
-        "event_action": "click",
+        "event_object": "compliance_form",
+        "event_action": "view",
         "metadata": {
-          "target_tier": "premium_enterprise"
+          "form_type": "audit_data_request",
+          "regulation": "FDA_21CFR"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-22T13:12:00Z",
+      "timestamp": "2026-05-18T14:15:00Z",
       "data": {
-        "visitor_id": "VISITOR-LOG-455",
+        "visitor_id": "VISITOR-PHARMA-512",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "event_object": "contact_sales_form",
+        "event_object": "audit_request_form",
         "event_action": "submit",
         "metadata": {
-          "urgency": "immediate"
+          "urgency": "high",
+          "audit_type": "regulatory_compliance",
+          "date_range": "2025-01-01_to_2026-05-18"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T13:15:00Z",
+      "timestamp": "2026-03-10T10:00:00Z",
       "data": {
-        "LeadId": "LD-6677",
+        "LeadId": "LD-9823",
         "Status": "New",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T13:30:00Z",
+      "timestamp": "2026-03-15T13:00:00Z",
       "data": {
-        "LeadId": "LD-6677",
+        "LeadId": "LD-9823",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T14:00:00Z",
+      "timestamp": "2026-03-20T09:30:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8834",
         "Stage": "Discovery",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T15:30:00Z",
+      "timestamp": "2026-04-05T11:00:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8834",
         "Stage": "Negotiation",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-04-22T16:00:00Z",
+      "timestamp": "2026-04-20T15:30:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8834",
         "Stage": "Closed-Won",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-22T16:15:00Z",
+      "timestamp": "2026-04-22T08:00:00Z",
       "data": {
-        "VBELN": "8000998877",
+        "VBELN": "8000778899",
         "KUNNR": "0001000007",
         "status": "In_Creation",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
-      "name": "Order_Step_Released",
+      "name": "Order_Step_Compliance_Check",
       "platform": "SAP",
-      "timestamp": "2026-04-22T16:30:00Z",
+      "timestamp": "2026-04-22T09:00:00Z",
       "data": {
-        "VBELN": "8000998877",
+        "VBELN": "8000778899",
         "KUNNR": "0001000007",
-        "status": "Released_For_Provisioning",
+        "status": "Compliance_Verification_Required",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Delayed",
+      "name": "Order_Step_Approved",
       "platform": "SAP",
-      "timestamp": "2026-04-22T17:00:00Z",
+      "timestamp": "2026-04-23T10:00:00Z",
       "data": {
-        "VBELN": "8000998877",
+        "VBELN": "8000778899",
         "KUNNR": "0001000007",
-        "status": "Provisioning_Delayed_Permission_Required",
+        "status": "Compliance_Approved_Active",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-23T09:00:00Z",
+      "timestamp": "2026-05-18T14:20:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5007",
+        "transcript_id": "TXN_ELENA_7007",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Customer David Okafor initiated chat inquiring about premium tier upgrade status. Order 8000998877 shows provisioning delay. Customer needs urgent access for critical shipment tracking."
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "summary": "Customer Elena Volkov initiated secure chat requesting complete audit trail data export for FDA regulatory inspection..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Compliance_Flag",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T14:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-8834",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "status": "Compliance_Request_Flagged_High_Priority"
+      }
+    },
+    {
+      "name": "MidOffice_Identity_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T14:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_7007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "worker_action": "Multi_Factor_Authentication_Initiated"
+      }
+    },
+    {
+      "name": "BackOffice_Access_Verification",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T14:28:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-8834",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "status": "Account_Permissions_Verified_Compliance_Officer_Role"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-23T09:15:00Z",
+      "timestamp": "2026-05-18T14:30:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5007",
+        "transcript_id": "TXN_ELENA_7007",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Agent identified access permission conflict in SAP provisioning system. Escalating to IT operations for role assignment and permission configuration."
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "summary": "Agent verified customer identity and compliance officer role. Escalating to Data Governance team..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-23T09:20:00Z",
+      "timestamp": "2026-05-18T14:35:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-112233",
-        "status": "New",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "INC-880077",
+        "status": "active",
         "urgencyScore": 8,
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
+      }
+    },
+    {
+      "name": "BackOffice_Compliance_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-18T14:37:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "action": "Routing_To_Data_Governance_And_Legal"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-23T09:25:00Z",
+      "timestamp": "2026-05-18T14:40:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Assigned",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "INC-880077",
+        "status": "active",
         "urgencyScore": 8,
-        "assigned_to": "IT_Access_Management_Team",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "assigned_to": "Data_Governance_Team",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Data_Query",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T14:45:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "status": "Audit_Data_Extraction_Initiated"
+      }
+    },
+    {
+      "name": "MidOffice_Legal_Review",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T15:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_7007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "action": "Legal_Team_Approved_Data_Release"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-23T10:00:00Z",
+      "timestamp": "2026-05-18T15:15:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Work_in_Progress",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "INC-880077",
+        "status": "pending",
         "urgencyScore": 8,
-        "work_note": "Identified role conflict: customer account has standard tier permissions blocking premium feature access. Updating role assignments in identity management system.",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "work_note": "Legal approval obtained. Extracting 18 months of transaction data from SAP...",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
+      }
+    },
+    {
+      "name": "Order_Step_Data_Export",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T15:30:00Z",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000007",
+        "status": "Audit_Data_Export_Processing",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
+      }
+    },
+    {
+      "name": "BackOffice_Data_Sanitization",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T16:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "status": "PII_Redaction_Complete_Audit_Ready"
+      }
+    },
+    {
+      "name": "Order_Step_Export_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-18T16:30:00Z",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000007",
+        "status": "Audit_Data_Export_Complete",
+        "export_file": "AUDIT_CUST0008_20250101_20260518.zip",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-23T10:30:00Z",
+      "timestamp": "2026-05-18T16:45:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Work_in_Progress",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "INC-880077",
+        "status": "pending",
         "urgencyScore": 8,
-        "work_note": "Premium tier permissions successfully assigned. Triggering SAP provisioning workflow to complete upgrade.",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "work_note": "Audit data package prepared. Uploading to secure portal with 7-day access window...",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     },
     {
-      "name": "Order_Step_Provisioning_Completed",
-      "platform": "SAP",
-      "timestamp": "2026-04-23T10:45:00Z",
+      "name": "Parallel_CRM_Document_Link",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-18T17:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "8000998877",
-        "KUNNR": "0001000007",
-        "status": "Provisioning_Completed",
+        "OppId": "OPP-8834",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
-      }
-    },
-    {
-      "name": "Order_Step_Activated",
-      "platform": "SAP",
-      "timestamp": "2026-04-23T11:00:00Z",
-      "data": {
-        "VBELN": "8000998877",
-        "KUNNR": "0001000007",
-        "status": "Service_Activated",
-        "customer_id": "CUST0008",
-        "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu",
+        "notes": "Audit data export linked to account. Secure download credentials generated."
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-23T11:15:00Z",
+      "timestamp": "2026-05-18T17:15:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-234567890123",
-        "incident_number": "INC-112233",
-        "status": "Resolved",
+        "requestId": "c3d4e5f6-a7b8-9012-cdef-456789012345",
+        "incident_number": "INC-880077",
+        "status": "completed",
         "urgencyScore": 8,
-        "resolution_code": "Access_Permissions_Updated",
-        "sys_id": "4d5e6f7a8b9c0123def0234567890123",
+        "resolution_code": "Compliance_Data_Export_Delivered",
+        "sys_id": "c3d4e5f6a7b89012cdef456789012345",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T17:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_7007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "disposition_code": "Compliance_Request_Fulfilled"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-18T17:27:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_ELENA_7007",
+        "customer_id": "CUST0008",
+        "contact_id": "50000007",
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "acw_duration": "200s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-23T11:30:00Z",
+      "timestamp": "2026-05-18T17:30:00Z",
       "data": {
-        "transcript_id": "TXN_DAVID_5007",
+        "transcript_id": "TXN_ELENA_7007",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customer_email": "d.okafor@globallogistics.ng",
-        "summary": "Agent confirmed premium tier upgrade is complete and all features are now accessible. David verified access to advanced shipment tracking and expressed appreciation for rapid resolution."
+        "customer_email": "elena.volkov@biopharmaeurope.eu",
+        "summary": "Agent confirmed audit data package available on secure portal. Provided access credentials and compliance documentation..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-23T11:45:00Z",
+      "timestamp": "2026-05-18T17:35:00Z",
       "data": {
-        "OppId": "OPP-8899",
+        "OppId": "OPP-8834",
         "Stage": "Closed-Won",
-        "notes": "Premium tier upgrade completed. Access permission issue resolved. Customer successfully using advanced features.",
+        "notes": "Regulatory compliance audit data export completed successfully. 18-month transaction history delivered securely.",
         "customer_id": "CUST0008",
         "contact_id": "50000007",
-        "customerEmail": "d.okafor@globallogistics.ng"
+        "customerEmail": "elena.volkov@biopharmaeurope.eu"
       }
     }
   ]

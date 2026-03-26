@@ -1,358 +1,490 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a financial services company reports a critical compliance audit requirement for data export and retention policy verification, requiring coordination across Salesforce records, SAP data extraction, and ServiceNow compliance workflow management.",
+  "customer": "James O'Brien",
+  "journey_summary": "James O'Brien from a retail company experiences a critical delivery failure with wrong items shipped, requiring urgent investigation across SAP logistics, Salesforce order tracking, ServiceNow complaint management, and CXone escalation support.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-20T07:00:00Z",
+      "timestamp": "2026-05-22T16:30:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-332",
+        "visitor_id": "VISITOR-RETAIL-445",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "landing_page": "/compliance/data-governance",
+        "landing_page": "/orders/track-shipment",
         "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-20T07:08:00Z",
+      "timestamp": "2026-05-22T16:35:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-332",
+        "visitor_id": "VISITOR-RETAIL-445",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "page_url": "/compliance/audit-support",
+        "page_url": "/orders/order-details/ORD-998877",
         "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-20T07:12:00Z",
+      "timestamp": "2026-05-22T16:40:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-332",
+        "visitor_id": "VISITOR-RETAIL-445",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "event_object": "download_button",
+        "event_object": "report_issue_button",
         "event_action": "click",
         "metadata": {
-          "document": "data_retention_policy_guide"
+          "order_number": "ORD-998877",
+          "issue_type": "wrong_items_received"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-20T07:20:00Z",
+      "timestamp": "2026-05-22T16:45:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-332",
+        "visitor_id": "VISITOR-RETAIL-445",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "event_object": "support_request_form",
+        "event_object": "urgent_support_form",
         "event_action": "submit",
         "metadata": {
-          "request_category": "compliance_audit",
-          "urgency": "high"
+          "urgency": "high",
+          "issue_category": "delivery_error"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-01T09:00:00Z",
+      "timestamp": "2026-04-28T09:00:00Z",
       "data": {
-        "LeadId": "LD-3322",
+        "LeadId": "LD-9934",
         "Status": "New",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-05T10:30:00Z",
+      "timestamp": "2026-04-30T11:00:00Z",
       "data": {
-        "LeadId": "LD-3322",
+        "LeadId": "LD-9934",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-03-08T11:00:00Z",
+      "timestamp": "2026-05-02T10:00:00Z",
       "data": {
-        "OppId": "OPP-6655",
+        "OppId": "OPP-5567",
         "Stage": "Discovery",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T14:00:00Z",
+      "timestamp": "2026-05-05T14:00:00Z",
       "data": {
-        "OppId": "OPP-6655",
+        "OppId": "OPP-5567",
         "Stage": "Negotiation",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T16:00:00Z",
+      "timestamp": "2026-05-08T15:30:00Z",
       "data": {
-        "OppId": "OPP-6655",
+        "OppId": "OPP-5567",
         "Stage": "Closed-Won",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-21T09:00:00Z",
+      "timestamp": "2026-05-09T08:00:00Z",
       "data": {
         "VBELN": "8000665544",
         "KUNNR": "0001000020",
         "status": "In_Creation",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-03-21T10:00:00Z",
+      "timestamp": "2026-05-09T09:30:00Z",
       "data": {
         "VBELN": "8000665544",
         "KUNNR": "0001000020",
-        "status": "Released_For_Delivery",
+        "status": "Released_For_Picking",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
-      "name": "Order_Step_Active",
+      "name": "Order_Step_Picking_Error",
       "platform": "SAP",
-      "timestamp": "2026-03-22T08:00:00Z",
+      "timestamp": "2026-05-10T10:00:00Z",
       "data": {
         "VBELN": "8000665544",
         "KUNNR": "0001000020",
-        "status": "Service_Active",
+        "status": "Picking_Completed_With_Substitutions",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "Order_Step_Shipped",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T08:00:00Z",
+      "data": {
+        "VBELN": "8000665544",
+        "KUNNR": "0001000020",
+        "status": "Shipped_Tracking_Active",
+        "tracking_number": "TRK-998877665",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "Order_Step_Delivered",
+      "platform": "SAP",
+      "timestamp": "2026-05-20T14:00:00Z",
+      "data": {
+        "VBELN": "8000665544",
+        "KUNNR": "0001000020",
+        "status": "Delivered_Signature_Confirmed",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-20T07:30:00Z",
+      "timestamp": "2026-05-22T16:50:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_6655",
+        "transcript_id": "TXN_JAMES_0020",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customer_email": "priya.sharma@finservicescorp.in",
-        "summary": "Customer Priya Sharma initiated chat regarding urgent compliance audit requirement. Regulatory auditors require complete data export of all transactions and customer records from past 7 years for Order 8000665544. Deadline is 5 business days."
+        "customer_email": "james.obrien@urbanretail.ie",
+        "summary": "Customer James O'Brien initiated urgent chat reporting wrong items received in Order ORD-998877. Expected retail display units but received warehouse storage equipment..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Case_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-22T16:52:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-5567",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "status": "High_Priority_Delivery_Issue_Flagged"
+      }
+    },
+    {
+      "name": "MidOffice_Order_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T16:55:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "james.obrien@urbanretail.ie",
+        "worker_action": "Retrieving_Original_Order_Specifications_From_SAP"
+      }
+    },
+    {
+      "name": "BackOffice_Warehouse_Audit",
+      "platform": "SAP",
+      "timestamp": "2026-05-22T17:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000665544",
+        "KUNNR": "0001000020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "status": "Warehouse_Audit_Initiated_Picking_Error_Suspected"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-20T07:45:00Z",
+      "timestamp": "2026-05-22T17:05:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_6655",
+        "transcript_id": "TXN_JAMES_0020",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customer_email": "priya.sharma@finservicescorp.in",
-        "summary": "Agent recognized compliance audit as critical priority requiring legal and data governance team involvement. Escalated to compliance support team with P1 priority due to regulatory deadline."
+        "customer_email": "james.obrien@urbanretail.ie",
+        "summary": "Agent confirmed warehouse picking error. Wrong SKUs shipped. Escalating to logistics management for immediate resolution..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T07:50:00Z",
+      "timestamp": "2026-05-22T17:10:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-665544",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "BackOffice_Priority_Escalation",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-22T17:12:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "action": "Escalating_To_Logistics_Director_Critical_Error"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T08:00:00Z",
+      "timestamp": "2026-05-22T17:15:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "active",
-        "urgencyScore": 10,
-        "assigned_to": "Compliance_Data_Governance_Team",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-665544",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Logistics_Resolution_Team",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-20T09:00:00Z",
-      "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "active",
-        "urgencyScore": 10,
-        "work_note": "Initiated data extraction process from SAP for KUNNR 0001000020 covering 7-year period. Coordinating with legal team for data classification and redaction requirements per GDPR and local regulations.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
-        "customer_id": "CUST0021",
-        "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
-      }
-    },
-    {
-      "name": "Order_Step_Data_Export_Initiated",
+      "name": "Parallel_Inventory_Check",
       "platform": "SAP",
-      "timestamp": "2026-04-20T09:30:00Z",
+      "timestamp": "2026-05-22T17:20:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
         "VBELN": "8000665544",
         "KUNNR": "0001000020",
-        "status": "Data_Export_In_Progress",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "status": "Checking_Correct_SKU_Availability_For_Replacement"
+      }
+    },
+    {
+      "name": "MidOffice_Return_Authorization",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T17:30:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "james.obrien@urbanretail.ie",
+        "action": "Generating_Return_Authorization_RMA-998877"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-20T14:00:00Z",
+      "timestamp": "2026-05-22T17:40:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "SAP data extraction completed. 847 transaction records extracted. Salesforce CRM data extraction in progress. Legal review of sensitive data fields ongoing.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-665544",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Warehouse audit confirmed picking error. Correct items in stock. Expedited replacement order created...",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     },
     {
-      "name": "Opportunity_Updated",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-20T15:00:00Z",
-      "data": {
-        "OppId": "OPP-6655",
-        "Stage": "Closed-Won",
-        "notes": "Compliance audit data export request in progress. Legal and data governance teams coordinating on regulatory requirements.",
-        "customer_id": "CUST0021",
-        "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-21T10:00:00Z",
-      "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "All data sources consolidated. Legal review completed with appropriate redactions applied. Generating encrypted audit package with chain-of-custody documentation.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
-        "customer_id": "CUST0021",
-        "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
-      }
-    },
-    {
-      "name": "Order_Step_Data_Export_Complete",
+      "name": "Order_Step_Replacement_Created",
       "platform": "SAP",
-      "timestamp": "2026-04-21T11:00:00Z",
+      "timestamp": "2026-05-22T17:50:00Z",
+      "data": {
+        "VBELN": "8000665545",
+        "KUNNR": "0001000020",
+        "status": "Replacement_Order_Created_Expedited",
+        "reference_order": "8000665544",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "BackOffice_Shipping_Priority",
+      "platform": "SAP",
+      "timestamp": "2026-05-22T18:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000665545",
+        "KUNNR": "0001000020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "status": "Priority_Shipping_Overnight_Delivery_Scheduled"
+      }
+    },
+    {
+      "name": "Order_Step_Replacement_Shipped",
+      "platform": "SAP",
+      "timestamp": "2026-05-23T08:00:00Z",
+      "data": {
+        "VBELN": "8000665545",
+        "KUNNR": "0001000020",
+        "status": "Replacement_Shipped_Overnight",
+        "tracking_number": "TRK-998877666",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-23T08:15:00Z",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-665544",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Replacement order shipped overnight. Customer notified. Return pickup scheduled for wrong items...",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "Order_Step_Replacement_Delivered",
+      "platform": "SAP",
+      "timestamp": "2026-05-24T10:00:00Z",
+      "data": {
+        "VBELN": "8000665545",
+        "KUNNR": "0001000020",
+        "status": "Replacement_Delivered_Confirmed",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "Parallel_Return_Pickup",
+      "platform": "SAP",
+      "timestamp": "2026-05-24T11:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
         "VBELN": "8000665544",
         "KUNNR": "0001000020",
-        "status": "Data_Export_Complete",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-21T14:00:00Z",
-      "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Audit package completed and uploaded to secure portal. Package includes: 847 SAP transactions, 156 Salesforce records, retention policy documentation, and data lineage reports. Access credentials sent to customer via encrypted email.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
-        "customer_id": "CUST0021",
-        "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie",
+        "status": "Wrong_Items_Picked_Up_Return_Processing"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-21T15:00:00Z",
+      "timestamp": "2026-05-24T12:00:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
-        "incident_number": "INC-665500",
-        "status": "completed",
-        "urgencyScore": 10,
-        "resolution_code": "Compliance_Audit_Data_Package_Delivered",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901234",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-567890123456",
+        "incident_number": "INC-665544",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Delivery_Error_Resolved_Replacement_Delivered",
+        "sys_id": "d3e4f5a6b7c89012def0567890123456",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-24T12:10:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "james.obrien@urbanretail.ie",
+        "disposition_code": "Critical_Delivery_Error_Resolved_Replacement_Complete"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-24T12:12:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0020",
+        "customer_id": "CUST0021",
+        "contact_id": "50000020",
+        "customer_email": "james.obrien@urbanretail.ie",
+        "acw_duration": "200s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-21T16:00:00Z",
+      "timestamp": "2026-05-24T12:15:00Z",
       "data": {
-        "transcript_id": "TXN_INIT_6655",
+        "transcript_id": "TXN_JAMES_0020",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customer_email": "priya.sharma@finservicescorp.in",
-        "summary": "Agent confirmed complete audit package has been delivered via secure portal with all required documentation. Priya confirmed successful download and verified data completeness. Customer expressed appreciation for meeting tight regulatory deadline."
+        "customer_email": "james.obrien@urbanretail.ie",
+        "summary": "Agent confirmed correct items delivered via overnight shipping. Wrong items returned. Customer satisfied with expedited resolution..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-21T16:10:00Z",
+      "timestamp": "2026-05-24T12:20:00Z",
       "data": {
-        "OppId": "OPP-6655",
+        "OppId": "OPP-5567",
         "Stage": "Closed-Won",
-        "notes": "Compliance audit data export completed successfully within 2 business days. Customer satisfied with response time and data quality. Regulatory deadline met with 3 days to spare.",
+        "notes": "Critical delivery error resolved. Correct items delivered overnight. Warehouse process improvement initiated to prevent future picking errors...",
         "customer_id": "CUST0021",
         "contact_id": "50000020",
-        "customerEmail": "priya.sharma@finservicescorp.in"
+        "customerEmail": "james.obrien@urbanretail.ie"
       }
     }
   ]

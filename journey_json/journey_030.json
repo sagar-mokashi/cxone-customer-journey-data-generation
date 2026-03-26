@@ -1,343 +1,473 @@
 {
-  "customer": "Elena Volkov",
-  "journey_summary": "Elena Volkov from a financial services firm reports a critical system access issue preventing her team from accessing the platform after a recent security update, requiring urgent investigation and rollback through coordinated ServiceNow and SAP system administration.",
+  "customer": "James O'Brien",
+  "journey_summary": "James O'Brien from a retail chain experiences subscription downgrade complications requiring investigation across SAP contract modifications, Salesforce account tier changes, ServiceNow billing adjustments, and CXone customer retention procedures.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-25T08:00:00Z",
+      "timestamp": "2026-05-22T10:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-2030",
+        "visitor_id": "VISITOR-RETAIL-890",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "landing_page": "/login",
-        "device": "desktop"
-      }
-    },
-    {
-      "name": "Tag_Manager_Event",
-      "platform": "GTM",
-      "timestamp": "2026-04-25T08:02:00Z",
-      "data": {
-        "visitor_id": "VISITOR-FIN-2030",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "event_object": "login_form",
-        "event_action": "error",
-        "metadata": {
-          "error_code": "AUTH_403",
-          "error_message": "Access denied - insufficient permissions"
-        }
+        "landing_page": "/account/subscription-management",
+        "device": "mobile"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-25T08:05:00Z",
+      "timestamp": "2026-05-22T10:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-2030",
+        "visitor_id": "VISITOR-RETAIL-890",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "page_url": "/support/contact-emergency",
-        "device": "desktop"
+        "page_url": "/account/change-subscription-tier",
+        "device": "mobile"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-25T08:07:00Z",
+      "timestamp": "2026-05-22T10:10:00Z",
       "data": {
-        "visitor_id": "VISITOR-FIN-2030",
+        "visitor_id": "VISITOR-RETAIL-890",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "event_object": "emergency_chat",
-        "event_action": "initiate",
+        "event_object": "tier_comparison_table",
+        "event_action": "view",
         "metadata": {
-          "issue_type": "access_denied",
-          "priority": "critical"
+          "current_tier": "enterprise",
+          "viewing_tier": "professional"
+        }
+      }
+    },
+    {
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-22T10:15:00Z",
+      "data": {
+        "visitor_id": "VISITOR-RETAIL-890",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "event_object": "downgrade_request_button",
+        "event_action": "click",
+        "metadata": {
+          "from_tier": "enterprise",
+          "to_tier": "professional",
+          "reason": "cost_optimization"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-01T09:00:00Z",
+      "timestamp": "2026-02-01T09:00:00Z",
       "data": {
-        "LeadId": "LD-7765",
+        "LeadId": "LD-7789",
         "Status": "New",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-05T10:30:00Z",
+      "timestamp": "2026-02-05T11:00:00Z",
       "data": {
-        "LeadId": "LD-7765",
+        "LeadId": "LD-7789",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-03-08T11:00:00Z",
+      "timestamp": "2026-02-08T10:00:00Z",
       "data": {
-        "OppId": "OPP-6621",
+        "OppId": "OPP-1122",
         "Stage": "Discovery",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T14:00:00Z",
+      "timestamp": "2026-02-12T14:00:00Z",
       "data": {
-        "OppId": "OPP-6621",
+        "OppId": "OPP-1122",
         "Stage": "Negotiation",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T16:00:00Z",
+      "timestamp": "2026-02-15T16:00:00Z",
       "data": {
-        "OppId": "OPP-6621",
+        "OppId": "OPP-1122",
         "Stage": "Closed-Won",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-20T17:00:00Z",
+      "timestamp": "2026-02-16T08:00:00Z",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
         "status": "In_Creation",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
-      "name": "Order_Step_Active",
+      "name": "Order_Step_Active_Enterprise",
       "platform": "SAP",
-      "timestamp": "2026-03-21T10:00:00Z",
+      "timestamp": "2026-02-17T09:00:00Z",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
-        "status": "Active_Enterprise_Account",
+        "status": "Service_Active_Enterprise_Tier",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
-      "name": "Order_Step_Security_Update_Applied",
+      "name": "Order_Step_Downgrade_Request",
       "platform": "SAP",
-      "timestamp": "2026-04-24T22:00:00Z",
+      "timestamp": "2026-05-22T10:00:00Z",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
-        "status": "Security_Patch_Applied",
+        "status": "Downgrade_Request_Received_Enterprise_To_Professional",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
-      "name": "Order_Step_Access_Error",
+      "name": "Order_Step_Contract_Review",
       "platform": "SAP",
-      "timestamp": "2026-04-25T08:00:00Z",
+      "timestamp": "2026-05-22T10:30:00Z",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
-        "status": "Access_Permissions_Conflict",
+        "status": "Contract_Review_Early_Termination_Fee_Applicable",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-25T08:10:00Z",
+      "timestamp": "2026-05-22T11:00:00Z",
       "data": {
-        "transcript_id": "TXN_ELENA_5029",
+        "transcript_id": "TXN_JAMES_5029",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "elena.volkov@finservicesgroup.com",
-        "summary": "Customer Elena Volkov reported critical access issue affecting entire team (15 users). All users receiving AUTH_403 errors after last night's security update. Business operations halted."
+        "customer_email": "james.obrien@retailconnect.ie",
+        "summary": "Customer James O'Brien initiated chat regarding subscription downgrade from Enterprise to Professional tier. Concerned about early termination fees..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Account_Review",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-22T11:02:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-1122",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "status": "Account_Retention_Review_Triggered"
+      }
+    },
+    {
+      "name": "MidOffice_Contract_Analysis",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T11:05:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_5029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "james.obrien@retailconnect.ie",
+        "worker_action": "Reviewing_Contract_Terms_Remaining_6_Months"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Fee_Calculation",
+      "platform": "SAP",
+      "timestamp": "2026-05-22T11:08:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "status": "Calculating_Early_Termination_Fee_6_Months_Remaining"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-25T08:15:00Z",
+      "timestamp": "2026-05-22T11:15:00Z",
       "data": {
-        "transcript_id": "TXN_ELENA_5029",
+        "transcript_id": "TXN_JAMES_5029",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "elena.volkov@finservicesgroup.com",
-        "summary": "Agent identified P1 critical incident related to security patch deployment. Escalated to System Administration and Security teams for immediate investigation."
+        "customer_email": "james.obrien@retailconnect.ie",
+        "summary": "Agent identified early termination fee of $15,000 for 6 remaining months. Escalating to Account Management for retention discussion..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-25T08:20:00Z",
+      "timestamp": "2026-05-22T11:20:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
         "incident_number": "INC-334455",
-        "status": "active",
-        "urgencyScore": 10,
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
+        "status": "New",
+        "urgencyScore": 7,
+        "sys_id": "d3e4f5a6b7c89012def0456789012345",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
+      }
+    },
+    {
+      "name": "BackOffice_Retention_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-22T11:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "action": "Routing_To_Account_Management_Retention_Team"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-25T08:22:00Z",
+      "timestamp": "2026-05-22T11:25:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
         "incident_number": "INC-334455",
-        "status": "active",
-        "urgencyScore": 10,
-        "assigned_to": "System_Administration_Team",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
+        "status": "Assigned",
+        "urgencyScore": 7,
+        "assigned_to": "Account_Management_Retention",
+        "sys_id": "d3e4f5a6b7c89012def0456789012345",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
+      }
+    },
+    {
+      "name": "MidOffice_Usage_Analysis",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T11:45:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_5029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "james.obrien@retailconnect.ie",
+        "action": "Analyzed_Usage_Patterns_Under_Utilizing_Enterprise_Features"
+      }
+    },
+    {
+      "name": "Parallel_CRM_Retention_Offer_Prep",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-22T12:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-1122",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "notes": "Preparing retention offer: waive early termination fee, allow immediate downgrade to Professional tier..."
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-25T08:35:00Z",
+      "timestamp": "2026-05-22T12:30:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
         "incident_number": "INC-334455",
-        "status": "active",
-        "urgencyScore": 10,
-        "work_note": "Identified root cause: Security patch v2.8.4 incorrectly modified role-based access control (RBAC) policies for enterprise accounts. Affects 12 customers.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Account Manager reviewed usage data. Customer under-utilizing Enterprise features. Proposing fee waiver and immediate downgrade...",
+        "sys_id": "d3e4f5a6b7c89012def0456789012345",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-04-25T09:00:00Z",
-      "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
-        "incident_number": "INC-334455",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Initiating emergency rollback of security patch v2.8.4. Restoring previous RBAC configuration from backup.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
-        "customer_id": "CUST0030",
-        "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
-      }
-    },
-    {
-      "name": "Order_Step_Rollback_In_Progress",
+      "name": "BackOffice_Approval_Workflow",
       "platform": "SAP",
-      "timestamp": "2026-04-25T09:15:00Z",
+      "timestamp": "2026-05-22T13:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
-        "status": "Security_Patch_Rollback_In_Progress",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "status": "Fee_Waiver_Approval_Workflow_Initiated"
       }
     },
     {
-      "name": "Order_Step_Access_Restored",
+      "name": "Order_Step_Fee_Waiver_Approved",
       "platform": "SAP",
-      "timestamp": "2026-04-25T09:45:00Z",
+      "timestamp": "2026-05-22T13:30:00Z",
       "data": {
-        "VBELN": "8000997765",
+        "VBELN": "8000778899",
         "KUNNR": "0001000029",
-        "status": "Access_Permissions_Restored",
+        "status": "Early_Termination_Fee_Waived_Approved",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-25T10:00:00Z",
+      "timestamp": "2026-05-22T13:45:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
         "incident_number": "INC-334455",
-        "status": "pending",
-        "urgencyScore": 10,
-        "work_note": "Rollback completed successfully. All affected accounts verified. Access restored for customer KUNNR 0001000029. Testing user authentication.",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
+        "status": "Work_in_Progress",
+        "urgencyScore": 7,
+        "work_note": "Fee waiver approved. Processing subscription tier change from Enterprise to Professional...",
+        "sys_id": "d3e4f5a6b7c89012def0456789012345",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
+      }
+    },
+    {
+      "name": "Order_Step_Tier_Change_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-22T14:00:00Z",
+      "data": {
+        "VBELN": "8000778900",
+        "KUNNR": "0001000029",
+        "status": "Processing_Tier_Change_Enterprise_To_Professional",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie"
+      }
+    },
+    {
+      "name": "Parallel_CRM_Entitlement_Update",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-22T14:15:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-1122",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie",
+        "notes": "Updating account entitlements to Professional tier feature set..."
+      }
+    },
+    {
+      "name": "Order_Step_Tier_Change_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-22T14:30:00Z",
+      "data": {
+        "VBELN": "8000778900",
+        "KUNNR": "0001000029",
+        "status": "Service_Active_Professional_Tier",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-25T10:30:00Z",
+      "timestamp": "2026-05-22T14:45:00Z",
       "data": {
-        "requestId": "e5f6a7b8-c9d0-1234-ef01-345678901cde",
+        "requestId": "d3e4f5a6-b7c8-9012-def0-456789012345",
         "incident_number": "INC-334455",
-        "status": "completed",
-        "urgencyScore": 10,
-        "resolution_code": "Emergency_Rollback_Access_Restored",
-        "sys_id": "5e6f7a8b9c0d1234ef01345678901cde",
+        "status": "Resolved",
+        "urgencyScore": 7,
+        "resolution_code": "Subscription_Downgrade_Complete_Fee_Waived",
+        "sys_id": "d3e4f5a6b7c89012def0456789012345",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T14:55:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_5029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "james.obrien@retailconnect.ie",
+        "disposition_code": "Retention_Success_Downgrade_Approved_Fee_Waived"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-22T14:57:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_5029",
+        "customer_id": "CUST0030",
+        "contact_id": "50000029",
+        "customer_email": "james.obrien@retailconnect.ie",
+        "acw_duration": "180s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-25T10:45:00Z",
+      "timestamp": "2026-05-22T15:00:00Z",
       "data": {
-        "transcript_id": "TXN_ELENA_5029",
+        "transcript_id": "TXN_JAMES_5029",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customer_email": "elena.volkov@finservicesgroup.com",
-        "summary": "Agent confirmed access restoration. Customer Elena Volkov verified all 15 team members can now authenticate successfully. Operations resumed. Customer satisfied with rapid response time."
+        "customer_email": "james.obrien@retailconnect.ie",
+        "summary": "Agent confirmed subscription successfully downgraded to Professional tier. Early termination fee waived as retention gesture. Customer satisfied with resolution and cost savings..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-04-25T11:00:00Z",
+      "timestamp": "2026-05-22T15:05:00Z",
       "data": {
-        "OppId": "OPP-6621",
+        "OppId": "OPP-1122",
         "Stage": "Closed-Won",
-        "notes": "Critical P1 incident resolved within 3 hours. Security patch rollback successful. Customer relationship maintained through rapid response.",
+        "notes": "Subscription downgrade completed successfully. Customer retained with Professional tier. Early termination fee waived ($15,000). Account remains active with reduced monthly commitment...",
         "customer_id": "CUST0030",
         "contact_id": "50000029",
-        "customerEmail": "elena.volkov@finservicesgroup.com"
+        "customerEmail": "james.obrien@retailconnect.ie"
       }
     }
   ]

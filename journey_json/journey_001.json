@@ -1,271 +1,478 @@
 {
-  "customer": "Maria Chen",
-  "journey_summary": "Maria Chen from a retail company experiences a billing dispute after receiving an invoice with unexpected charges for services not ordered, requiring investigation across SAP billing records, Salesforce account review, and ServiceNow dispute resolution.",
+  "customer": "James Mitchell",
+  "journey_summary": "James Mitchell from a manufacturing company experiences a critical delivery failure where goods were marked as delivered but never arrived, requiring investigation across SAP logistics, Salesforce account management, and ServiceNow incident tracking.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-04-10T09:00:00Z",
+      "timestamp": "2026-05-12T14:20:00Z",
       "data": {
-        "visitor_id": "VISITOR-RET-101",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "landing_page": "/billing/invoice-history",
+        "landing_page": "/order-tracking",
         "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-04-10T09:05:00Z",
+      "timestamp": "2026-05-12T14:25:00Z",
       "data": {
-        "visitor_id": "VISITOR-RET-101",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "page_url": "/billing/invoice/INV-2024-8877",
+        "page_url": "/order-tracking/details/SO-7788990",
         "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-10T09:08:00Z",
+      "timestamp": "2026-05-12T14:28:00Z",
       "data": {
-        "visitor_id": "VISITOR-RET-101",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "event_object": "dispute_button",
-        "event_action": "click",
+        "event_object": "delivery_status",
+        "event_action": "view",
         "metadata": {
-          "invoice_id": "INV-2024-8877"
+          "order_number": "SO-7788990",
+          "status": "delivered",
+          "delivery_date": "2026-05-10"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-04-10T09:10:00Z",
+      "timestamp": "2026-05-12T14:32:00Z",
       "data": {
-        "visitor_id": "VISITOR-RET-101",
+        "visitor_id": "VISITOR-MFG-789",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "event_object": "chat_widget",
-        "event_action": "open",
+        "event_object": "report_issue_button",
+        "event_action": "click",
         "metadata": {
-          "source": "billing_page"
+          "issue_type": "delivery_not_received",
+          "order_number": "SO-7788990"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-03-15T10:00:00Z",
+      "timestamp": "2026-04-20T09:00:00Z",
       "data": {
-        "LeadId": "LD-7821",
+        "LeadId": "LD-5501",
         "Status": "New",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-03-18T14:00:00Z",
+      "timestamp": "2026-04-22T11:30:00Z",
       "data": {
-        "LeadId": "LD-7821",
+        "LeadId": "LD-5501",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-03-20T11:00:00Z",
+      "timestamp": "2026-04-23T10:00:00Z",
       "data": {
-        "OppId": "OPP-4421",
+        "OppId": "OPP-6612",
         "Stage": "Discovery",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-28T14:00:00Z",
+      "data": {
+        "OppId": "OPP-6612",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-03-25T16:00:00Z",
+      "timestamp": "2026-05-02T16:30:00Z",
       "data": {
-        "OppId": "OPP-4421",
+        "OppId": "OPP-6612",
         "Stage": "Closed-Won",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-03-26T09:00:00Z",
+      "timestamp": "2026-05-03T08:00:00Z",
       "data": {
-        "VBELN": "7000123456",
+        "VBELN": "7788990011",
         "KUNNR": "0001000000",
         "status": "In_Creation",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Order_Step_Released",
       "platform": "SAP",
-      "timestamp": "2026-03-26T10:30:00Z",
+      "timestamp": "2026-05-03T09:30:00Z",
       "data": {
-        "VBELN": "7000123456",
+        "VBELN": "7788990011",
         "KUNNR": "0001000000",
-        "status": "Released",
+        "status": "Released_For_Fulfillment",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
-      "name": "Order_Step_Billing_Error",
+      "name": "Order_Step_Picked",
       "platform": "SAP",
-      "timestamp": "2026-04-08T08:00:00Z",
+      "timestamp": "2026-05-05T10:00:00Z",
       "data": {
-        "VBELN": "7000123456",
+        "VBELN": "7788990011",
         "KUNNR": "0001000000",
-        "status": "Billing_Mismatch_Detected",
+        "status": "Warehouse_Picked",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Order_Step_Shipped",
+      "platform": "SAP",
+      "timestamp": "2026-05-06T07:00:00Z",
+      "data": {
+        "VBELN": "7788990011",
+        "KUNNR": "0001000000",
+        "status": "Shipped_In_Transit",
+        "tracking_number": "TRK-998877665",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Order_Step_Delivered_System",
+      "platform": "SAP",
+      "timestamp": "2026-05-10T15:30:00Z",
+      "data": {
+        "VBELN": "7788990011",
+        "KUNNR": "0001000000",
+        "status": "Delivered_Carrier_Confirmed",
+        "tracking_number": "TRK-998877665",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "Interaction_Step_Inquiry",
       "platform": "CXone",
-      "timestamp": "2026-04-10T09:15:00Z",
+      "timestamp": "2026-05-12T14:45:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_001",
+        "transcript_id": "TXN_JAMES_0001",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customer_email": "maria.chen@retailglobal.com",
-        "summary": "Customer Maria Chen initiated chat regarding unexpected charges on invoice INV-2024-8877 totaling $15,000 for premium services never ordered."
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "summary": "Customer James Mitchell initiated chat reporting that Order 7788990011 shows delivered status but goods were never received at warehouse..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Case_Creation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T14:47:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-6612",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com",
+        "notes": "Auto-created case from CXone interaction - delivery discrepancy"
+      }
+    },
+    {
+      "name": "MidOffice_Order_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T14:50:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "worker_action": "Verified_SAP_Order_7788990011_Delivery_Status"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Logistics_Check",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T14:52:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "7788990011",
+        "KUNNR": "0001000000",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com",
+        "status": "Logistics_Investigation_Initiated"
       }
     },
     {
       "name": "Interaction_Step_AgentEscalation",
       "platform": "CXone",
-      "timestamp": "2026-04-10T09:25:00Z",
+      "timestamp": "2026-05-12T15:00:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_001",
+        "transcript_id": "TXN_JAMES_0001",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customer_email": "maria.chen@retailglobal.com",
-        "summary": "Agent verified order history and confirmed billing discrepancy. Escalating to billing dispute team for investigation."
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "summary": "Agent escalated to logistics team - carrier marked delivered but customer never received shipment. Potential delivery to wrong location..."
       }
     },
     {
       "name": "ServiceRequest_Created",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T09:30:00Z",
+      "timestamp": "2026-05-12T15:05:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-990011",
-        "status": "active",
-        "urgencyScore": 7,
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "incident_number": "INC-778899",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "b1c2d3e4f5a67890bcde345678901234",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "BackOffice_Carrier_Investigation",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T15:08:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com",
+        "action": "Initiated_Carrier_Trace_Request_TRK-998877665"
       }
     },
     {
       "name": "ServiceRequest_Assigned",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T09:35:00Z",
+      "timestamp": "2026-05-12T15:10:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-990011",
-        "status": "active",
-        "urgencyScore": 7,
-        "assigned_to": "Billing_Dispute_Team",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "incident_number": "INC-778899",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Logistics_Resolution_Team",
+        "sys_id": "b1c2d3e4f5a67890bcde345678901234",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "MidOffice_Proof_Of_Delivery_Review",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T16:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "action": "Reviewed_POD_Signature_Does_Not_Match_Customer"
       }
     },
     {
       "name": "ServiceRequest_WorkNote",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T10:15:00Z",
+      "timestamp": "2026-05-12T16:30:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-990011",
-        "status": "pending",
-        "urgencyScore": 7,
-        "work_note": "Reviewed SAP order 7000123456 and Salesforce OPP-4421. Found duplicate line items added during billing cycle. Initiating credit memo process.",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "incident_number": "INC-778899",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Carrier investigation confirms delivery to incorrect address. Package delivered to 1245 Industrial Blvd instead of 1254 Industrial Blvd...",
+        "sys_id": "b1c2d3e4f5a67890bcde345678901234",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
-      "name": "Order_Step_Credit_Issued",
+      "name": "BackOffice_Replacement_Authorization",
       "platform": "SAP",
-      "timestamp": "2026-04-10T11:00:00Z",
+      "timestamp": "2026-05-12T17:00:00Z",
+      "dataset_phase": "Phase_4",
       "data": {
-        "VBELN": "7000123456",
+        "VBELN": "7788990012",
         "KUNNR": "0001000000",
-        "status": "Credit_Memo_Issued",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com",
+        "status": "Replacement_Order_Authorization_Approved"
       }
     },
     {
-      "name": "Opportunity_Updated",
-      "platform": "Salesforce",
-      "timestamp": "2026-04-10T11:15:00Z",
+      "name": "Order_Step_Replacement_Created",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T17:15:00Z",
       "data": {
-        "OppId": "OPP-4421",
-        "Stage": "Closed-Won",
-        "notes": "Billing dispute resolved. Credit memo issued for $15,000 duplicate charges.",
+        "VBELN": "7788990012",
+        "KUNNR": "0001000000",
+        "status": "Replacement_Order_Created",
+        "reference_order": "7788990011",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Order_Step_Expedited_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T17:30:00Z",
+      "data": {
+        "VBELN": "7788990012",
+        "KUNNR": "0001000000",
+        "status": "Expedited_Processing_Priority_Shipping",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Parallel_Finance_Credit_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T17:35:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "7788990011",
+        "KUNNR": "0001000000",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com",
+        "status": "Original_Order_Marked_For_Credit_No_Charge_Replacement"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T18:00:00Z",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "incident_number": "INC-778899",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Replacement order 7788990012 created with expedited shipping. Customer will receive within 48 hours...",
+        "sys_id": "b1c2d3e4f5a67890bcde345678901234",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Order_Step_Replacement_Shipped",
+      "platform": "SAP",
+      "timestamp": "2026-05-13T08:00:00Z",
+      "data": {
+        "VBELN": "7788990012",
+        "KUNNR": "0001000000",
+        "status": "Replacement_Shipped",
+        "tracking_number": "TRK-112233445",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-04-10T11:30:00Z",
+      "timestamp": "2026-05-13T08:30:00Z",
       "data": {
-        "requestId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-        "incident_number": "INC-990011",
-        "status": "completed",
-        "urgencyScore": 7,
-        "resolution_code": "Billing_Error_Corrected_Credit_Issued",
-        "sys_id": "1a2b3c4d5e6f7890abcdef1234567890",
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-345678901234",
+        "incident_number": "INC-778899",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Delivery_Error_Replacement_Shipped_Expedited",
+        "sys_id": "b1c2d3e4f5a67890bcde345678901234",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customerEmail": "maria.chen@retailglobal.com"
+        "customerEmail": "james.mitchell@precisionmfg.com"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T08:45:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "disposition_code": "Delivery_Failure_Replacement_Issued"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T08:48:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_JAMES_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "acw_duration": "150s"
       }
     },
     {
       "name": "Interaction_Step_Resolution",
       "platform": "CXone",
-      "timestamp": "2026-04-10T11:45:00Z",
+      "timestamp": "2026-05-13T09:00:00Z",
       "data": {
-        "transcript_id": "TXN_MARIA_001",
+        "transcript_id": "TXN_JAMES_0001",
         "customer_id": "CUST0001",
         "contact_id": "50000000",
-        "customer_email": "maria.chen@retailglobal.com",
-        "summary": "Agent confirmed credit memo issued and corrected invoice sent. Customer Maria satisfied with resolution and confirmed receipt of updated invoice."
+        "customer_email": "james.mitchell@precisionmfg.com",
+        "summary": "Agent confirmed replacement order shipped with expedited delivery. Customer satisfied with resolution and no-charge replacement..."
+      }
+    },
+    {
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-13T09:15:00Z",
+      "data": {
+        "OppId": "OPP-6612",
+        "Stage": "Closed-Won",
+        "notes": "Delivery issue resolved. Replacement order shipped expedited at no charge. Customer retention successful...",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "james.mitchell@precisionmfg.com"
       }
     }
   ]

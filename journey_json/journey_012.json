@@ -1,357 +1,463 @@
 {
-  "customer": "Priya Sharma",
-  "journey_summary": "Priya Sharma from a retail technology company requests urgent custom integration feature for SAP inventory sync with third-party warehouse system, requiring sales negotiation, technical feasibility assessment, custom development approval, and implementation coordination.",
+  "customer": "Carlos Mendez",
+  "journey_summary": "Carlos Mendez from a retail technology company reports a critical compliance audit requirement for data export and system access logs, requiring urgent coordination across ServiceNow compliance workflows, SAP data extraction, Salesforce audit trail review, and CXone secure data delivery.",
   "journey_events": [
     {
       "name": "Web_Session_Started",
       "platform": "Web",
-      "timestamp": "2026-05-05T10:15:00Z",
+      "timestamp": "2026-06-01T09:00:00Z",
       "data": {
-        "visitor_id": "VISITOR-RETAIL-303",
+        "visitor_id": "VISITOR-RETAIL-567",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "landing_page": "/solutions/custom-integrations",
+        "landing_page": "/compliance/data-privacy",
         "device": "desktop"
       }
     },
     {
       "name": "Page_View",
       "platform": "Web",
-      "timestamp": "2026-05-05T10:20:00Z",
+      "timestamp": "2026-06-01T09:05:00Z",
       "data": {
-        "visitor_id": "VISITOR-RETAIL-303",
+        "visitor_id": "VISITOR-RETAIL-567",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "page_url": "/solutions/sap-integration-services",
+        "page_url": "/compliance/audit-request-form",
         "device": "desktop"
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-05-05T10:25:00Z",
+      "timestamp": "2026-06-01T09:10:00Z",
       "data": {
-        "visitor_id": "VISITOR-RETAIL-303",
+        "visitor_id": "VISITOR-RETAIL-567",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "event_object": "contact_sales_form",
-        "event_action": "submit",
+        "event_object": "compliance_form",
+        "event_action": "view",
         "metadata": {
-          "inquiry_type": "custom_integration",
-          "urgency": "high"
+          "form_type": "data_export_request",
+          "regulation": "GDPR"
         }
       }
     },
     {
       "name": "Tag_Manager_Event",
       "platform": "GTM",
-      "timestamp": "2026-05-05T10:30:00Z",
+      "timestamp": "2026-06-01T09:15:00Z",
       "data": {
-        "visitor_id": "VISITOR-RETAIL-303",
+        "visitor_id": "VISITOR-RETAIL-567",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "event_object": "chat_widget",
-        "event_action": "open",
+        "event_object": "urgent_compliance_button",
+        "event_action": "click",
         "metadata": {
-          "chat_source": "solutions_page"
+          "request_type": "audit_data_export",
+          "deadline": "48_hours"
         }
       }
     },
     {
       "name": "Lead_Created",
       "platform": "Salesforce",
-      "timestamp": "2026-05-05T10:35:00Z",
+      "timestamp": "2026-01-15T11:00:00Z",
       "data": {
-        "LeadId": "LD-3399",
+        "LeadId": "LD-9901",
         "Status": "New",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "Interaction_Step_Inquiry",
-      "platform": "CXone",
-      "timestamp": "2026-05-05T10:40:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_5011",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@retailtechsolutions.in",
-        "summary": "Customer Priya Sharma initiated chat requesting custom SAP integration for real-time inventory synchronization with third-party warehouse management system (ShipFast WMS). Customer needs solution deployed by June 15th for peak season preparation."
-      }
-    },
-    {
-      "name": "Interaction_Step_AgentEscalation",
-      "platform": "CXone",
-      "timestamp": "2026-05-05T10:50:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_5011",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@retailtechsolutions.in",
-        "summary": "Agent identified custom integration requirement and escalated to Solutions Engineering team. Creating lead in Salesforce for sales team follow-up on custom development opportunity."
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Lead_Converted",
       "platform": "Salesforce",
-      "timestamp": "2026-05-05T14:00:00Z",
+      "timestamp": "2026-01-20T14:00:00Z",
       "data": {
-        "LeadId": "LD-3399",
+        "LeadId": "LD-9901",
         "ConvertedStatus": "Qualified",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Opportunity_Stage_Discovery",
       "platform": "Salesforce",
-      "timestamp": "2026-05-06T09:00:00Z",
+      "timestamp": "2026-01-25T10:30:00Z",
       "data": {
-        "OppId": "OPP-8811",
+        "OppId": "OPP-5567",
         "Stage": "Discovery",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_Created",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-06T10:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "New",
-        "urgencyScore": 7,
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_Assigned",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-06T10:15:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "Assigned",
-        "urgencyScore": 7,
-        "assigned_to": "Solutions_Architecture_Team",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-07T11:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "Work_in_Progress",
-        "urgencyScore": 7,
-        "work_note": "Completed technical feasibility assessment. ShipFast WMS API documentation reviewed. Custom SAP integration is feasible using RFC and REST API middleware. Estimated development time: 3 weeks. Preparing technical proposal and cost estimate.",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Opportunity_Stage_Negotiation",
       "platform": "Salesforce",
-      "timestamp": "2026-05-08T10:00:00Z",
+      "timestamp": "2026-02-05T13:00:00Z",
       "data": {
-        "OppId": "OPP-8811",
+        "OppId": "OPP-5567",
         "Stage": "Negotiation",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-09T14:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "Work_in_Progress",
-        "urgencyScore": 7,
-        "work_note": "Customer approved technical proposal and pricing. Contract signed. Moving to development phase. Target completion: May 28th for testing before June 15th go-live.",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Opportunity_Won",
       "platform": "Salesforce",
-      "timestamp": "2026-05-09T15:00:00Z",
+      "timestamp": "2026-02-15T15:30:00Z",
       "data": {
-        "OppId": "OPP-8811",
+        "OppId": "OPP-5567",
         "Stage": "Closed-Won",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Order_Step_Created",
       "platform": "SAP",
-      "timestamp": "2026-05-10T08:00:00Z",
+      "timestamp": "2026-02-16T09:00:00Z",
       "data": {
-        "VBELN": "8000990011",
+        "VBELN": "8000778899",
         "KUNNR": "0001000011",
         "status": "In_Creation",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "Order_Step_Released",
-      "platform": "SAP",
-      "timestamp": "2026-05-10T09:00:00Z",
-      "data": {
-        "VBELN": "8000990011",
-        "KUNNR": "0001000011",
-        "status": "Released_For_Development",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-20T16:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "Work_in_Progress",
-        "urgencyScore": 7,
-        "work_note": "Custom integration development completed. Middleware deployed. Initial testing shows successful real-time inventory sync between SAP and ShipFast WMS. Scheduling UAT with customer for May 25th.",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "Order_Step_Testing",
-      "platform": "SAP",
-      "timestamp": "2026-05-25T10:00:00Z",
-      "data": {
-        "VBELN": "8000990011",
-        "KUNNR": "0001000011",
-        "status": "User_Acceptance_Testing",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "Interaction_Step_Inquiry",
-      "platform": "CXone",
-      "timestamp": "2026-05-26T11:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_5011B",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@retailtechsolutions.in",
-        "summary": "Customer Priya Sharma contacted support regarding minor data mapping issue discovered during UAT. Inventory quantities showing 10x multiplier error for specific product category."
-      }
-    },
-    {
-      "name": "ServiceRequest_WorkNote",
-      "platform": "ServiceNow",
-      "timestamp": "2026-05-26T13:00:00Z",
-      "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
-        "status": "Work_in_Progress",
-        "urgencyScore": 7,
-        "work_note": "Identified unit of measure conversion error in mapping configuration. Applied fix to middleware. Redeployed to test environment. Customer retesting now.",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
-      }
-    },
-    {
-      "name": "Interaction_Step_Resolution",
-      "platform": "CXone",
-      "timestamp": "2026-05-26T15:00:00Z",
-      "data": {
-        "transcript_id": "TXN_PRIYA_5011B",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customer_email": "priya.sharma@retailtechsolutions.in",
-        "summary": "Customer confirmed data mapping issue resolved. All inventory quantities now syncing correctly. Customer approved for production deployment."
-      }
-    },
-    {
-      "name": "Order_Step_Deployed",
-      "platform": "SAP",
-      "timestamp": "2026-05-28T08:00:00Z",
-      "data": {
-        "VBELN": "8000990011",
-        "KUNNR": "0001000011",
-        "status": "Production_Deployed",
-        "customer_id": "CUST0012",
-        "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "Order_Step_Active",
       "platform": "SAP",
-      "timestamp": "2026-05-28T09:00:00Z",
+      "timestamp": "2026-02-20T10:00:00Z",
       "data": {
-        "VBELN": "8000990011",
+        "VBELN": "8000778899",
         "KUNNR": "0001000011",
-        "status": "Integration_Active",
+        "status": "Service_Active",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T09:20:00Z",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "summary": "Customer Carlos Mendez initiated urgent chat regarding compliance audit requirement. Needs complete data export and access logs within 48 hours for regulatory audit..."
+      }
+    },
+    {
+      "name": "Parallel_CRM_Compliance_Flag",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-01T09:22:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-5567",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "status": "Compliance_Request_Flagged_Priority_Handling"
+      }
+    },
+    {
+      "name": "MidOffice_Compliance_Protocol",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T09:25:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "worker_action": "Initiating_GDPR_Compliance_Protocol_Data_Export"
+      }
+    },
+    {
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T09:30:00Z",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "summary": "Agent confirmed compliance audit request. Escalating to Data Privacy and Compliance team for urgent processing..."
+      }
+    },
+    {
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T09:35:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "BackOffice_Legal_Notification",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T09:37:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "action": "Legal_Team_Notified_Compliance_Audit_Request"
+      }
+    },
+    {
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T09:40:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Data_Privacy_Compliance_Team",
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "Parallel_SAP_Data_Extraction_Init",
+      "platform": "SAP",
+      "timestamp": "2026-06-01T10:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "status": "Data_Extraction_Job_Initiated"
+      }
+    },
+    {
+      "name": "MidOffice_Audit_Trail_Collection",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T10:15:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "action": "Collecting_CXone_Interaction_Logs_Last_12_Months"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T10:30:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Data extraction initiated across all systems. SAP: order and billing data. Salesforce: CRM activity logs. CXone: interaction transcripts...",
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "BackOffice_Salesforce_Audit_Export",
+      "platform": "Salesforce",
+      "timestamp": "2026-06-01T11:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "OppId": "OPP-5567",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "status": "Audit_Trail_Export_In_Progress"
+      }
+    },
+    {
+      "name": "Order_Step_Data_Export_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-06-01T11:30:00Z",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000011",
+        "status": "Data_Export_Processing",
+        "export_scope": "All_Orders_Billing_Access_Logs",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "Parallel_Data_Anonymization_Check",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T12:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "action": "Verifying_Data_Anonymization_Compliance"
+      }
+    },
+    {
+      "name": "Order_Step_Data_Export_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-06-01T13:00:00Z",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000011",
+        "status": "Data_Export_Complete",
+        "export_file_count": 8,
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T13:30:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "All data exports completed. SAP: 8 files. Salesforce: 3 files. CXone: 5 files. Preparing secure delivery package...",
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "BackOffice_Secure_Package_Prep",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T14:00:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx",
+        "action": "Encrypting_Files_Secure_Transfer_Portal"
+      }
+    },
+    {
+      "name": "MidOffice_Legal_Review",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T14:30:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "action": "Legal_Team_Reviewed_Export_Package_Approved"
+      }
+    },
+    {
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-06-01T15:00:00Z",
+      "data": {
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Secure data package ready. Total 16 files encrypted. Secure download link generated with 7-day expiration...",
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     },
     {
       "name": "ServiceRequest_Resolved",
       "platform": "ServiceNow",
-      "timestamp": "2026-05-28T10:00:00Z",
+      "timestamp": "2026-06-01T15:30:00Z",
       "data": {
-        "requestId": "d4e5f6a7-b8c9-0123-def0-345678901234",
-        "incident_number": "INC-334455",
+        "requestId": "d4e5f6a7-b8c9-0123-def0-567890123456",
+        "incident_number": "COMP-778899",
         "status": "Resolved",
-        "urgencyScore": 7,
-        "resolution_code": "Custom_Integration_Deployed_Successfully",
-        "sys_id": "d4e5f6a7b8c90123def0345678901234",
+        "urgencyScore": 9,
+        "resolution_code": "Compliance_Data_Export_Delivered_Within_SLA",
+        "sys_id": "d4e5f6a7b8c90123def0567890123456",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
+      }
+    },
+    {
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T15:40:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "disposition_code": "Compliance_Request_Fulfilled_Data_Delivered"
+      }
+    },
+    {
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T15:42:00Z",
+      "dataset_phase": "Phase_4",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "acw_duration": "100s"
+      }
+    },
+    {
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-06-01T15:45:00Z",
+      "data": {
+        "transcript_id": "TXN_CARLOS_0011",
+        "customer_id": "CUST0012",
+        "contact_id": "50000011",
+        "customer_email": "carlos.mendez@retailtech.mx",
+        "summary": "Agent confirmed complete data export package delivered via secure portal. 16 encrypted files covering all requested audit data. Customer received access credentials and documentation..."
       }
     },
     {
       "name": "Opportunity_Updated",
       "platform": "Salesforce",
-      "timestamp": "2026-05-28T11:00:00Z",
+      "timestamp": "2026-06-01T16:00:00Z",
       "data": {
-        "OppId": "OPP-8811",
+        "OppId": "OPP-5567",
         "Stage": "Closed-Won",
-        "notes": "Custom SAP-ShipFast WMS integration successfully deployed to production. Customer satisfied with delivery timeline and solution quality. Integration live 18 days ahead of peak season deadline.",
+        "notes": "Compliance audit data export completed successfully. All regulatory requirements met within 48-hour deadline. Customer satisfied with response time...",
         "customer_id": "CUST0012",
         "contact_id": "50000011",
-        "customerEmail": "priya.sharma@retailtechsolutions.in"
+        "customerEmail": "carlos.mendez@retailtech.mx"
       }
     }
   ]
