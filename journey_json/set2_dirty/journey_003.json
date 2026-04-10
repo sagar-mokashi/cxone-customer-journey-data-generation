@@ -1,0 +1,685 @@
+{
+  "customer_profile": {
+    "master_id": "CUST-GLOBAL-THOMPSON-003",
+    "demographics": {
+      "name": "Rachel Thompson",
+      "region": "North America",
+      "country": "United States",
+      "industry": "Financial Services",
+      "segment": "Enterprise_Premium"
+    },
+    "account_status": {
+      "tenure_months": 36,
+      "current_subscription": "Enterprise_Compliance_Suite",
+      "account_health_score": 78,
+      "product_subscriptions": [
+        "Compliance_Reporting_v3",
+        "Audit_Trail_Management",
+        "Data_Export_API"
+      ]
+    },
+    "identity_resolution_map": {
+      "customer_id": "CUST0003",
+      "contact_id": "50000002",
+      "visitor_ids": [
+        "VISITOR-FIN-789",
+        "VISITOR-FIN-789-MOBILE"
+      ],
+      "emails": [
+        "rachel.thompson@globalfinancecorp.com"
+      ],
+      "system_ids": {
+        "sap_kunnr": "0001000002",
+        "sf_lead_id": "LD-5567",
+        "sf_opp_id": "OPP-8899",
+        "sn_sys_id": "9a8b7c6d5e4f3210abcd987654321098"
+      }
+    }
+  },
+  "journey_summary": {
+    "journey_id": "JRN-2026-COMPLIANCE-003",
+    "overall_declared_intent": "Regulatory_Data_Export_Request",
+    "overall_inferred_intent": "Audit_Preparation_Urgency",
+    "journey_status": "Completed_with_Friction",
+    "description": "Rachel Thompson from a financial services company urgently requests a comprehensive data export for regulatory audit compliance, requiring coordination across SAP data repositories, Salesforce account verification, ServiceNow technical support, and CXone customer assistance to meet strict regulatory deadlines."
+  },
+  "journey_events": [
+    {
+      "event_id": "EVT-RT-001",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-12T07:15:00Z",
+      "inferred_intent": "Urgent_Compliance_Research",
+      "description": "Rachel starts a web session focused on compliance data export capabilities.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-789",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "landing_page": "/compliance/data-export-tools",
+        "device": "desktop"
+      }
+    },
+    {
+      "event_id": "EVT-RT-002",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-12T07:20:00Z",
+      "inferred_intent": "Regulatory_Requirements_Verification",
+      "description": "The customer reviews the regulatory compliance documentation page.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-789",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "page_url": "/compliance/regulatory-audit-support",
+        "device": "desktop",
+        "session_id": null
+      }
+    },
+    {
+      "event_id": "EVT-RT-003",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T07:25:00Z",
+      "declared_intent": "Initiate_Data_Export_Request",
+      "description": "Rachel clicks the data export request button for audit purposes.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-789",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "event_object": "data_export_cta",
+        "event_action": "click",
+        "metadata": {
+          "export_type": "full_audit_trail",
+          "urgency": "high",
+          "regulatory_context": "SEC_compliance_audit"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-RT-004",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T07:28:00Z",
+      "declared_intent": "Request_Urgent_Support",
+      "description": "The customer submits an urgent support request form for data export assistance.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-789",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "event_object": "urgent_support_form",
+        "event_action": "submit",
+        "metadata": {
+          "request_type": "compliance_data_export",
+          "deadline": "2026-05-15",
+          "priority": "critical"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-RT-005",
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2025-08-20T10:00:00Z",
+      "description": "Historical lead creation from initial customer engagement.",
+      "data": {
+        "LeadId": "LD-5567",
+        "Status": "New",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-006",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2025-08-25T14:00:00Z",
+      "description": "The lead is converted to a qualified opportunity.",
+      "data": {
+        "LeadId": "LD-5567",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-007",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2025-09-01T09:00:00Z",
+      "description": "The opportunity enters the discovery stage.",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Discovery",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-008",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2025-09-15T11:30:00Z",
+      "description": "Commercial terms move into negotiation phase.",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-009",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2025-10-01T15:00:00Z",
+      "description": "The enterprise compliance suite opportunity is closed-won.",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-010",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2025-10-02T09:00:00Z",
+      "description": "SAP creates the compliance suite order.",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000002",
+        "status": "In_Creation",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-011",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2025-10-02T10:30:00Z",
+      "description": "The order is released for provisioning.",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000002",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-012",
+      "name": "Order_Step_Active",
+      "platform": "SAP",
+      "timestamp": "2025-10-05T14:00:00Z",
+      "description": "The compliance suite service is activated.",
+      "data": {
+        "VBELN": "8000556677",
+        "KUNNR": "0001000002",
+        "status": "Service_Active",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-013",
+      "name": "Order_Step_Data_Export_Request",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:30:00Z",
+      "description": "SAP receives the urgent data export request for compliance audit.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "status": "Data_Export_Request_Pending",
+        "export_scope": "Full_Audit_Trail_2023_2026",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-014",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:00:00Z",
+      "declared_intent": "Urgent_Compliance_Data_Export",
+      "description": "Rachel initiates a CXone chat to expedite the data export request.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "summary": "Customer Rachel Thompson initiated urgent chat requesting expedited data export for SEC compliance audit deadline May 15th. Customer expressed high urgency due to regulatory timeline constraints."
+      }
+    },
+    {
+      "event_id": "EVT-RT-015",
+      "name": "Parallel_CRM_Case_Creation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T08:02:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce automatically creates a high-priority case in parallel with the chat.",
+      "data": {
+        "OppId": "OPP-8899",
+        "CaseId": "CASE-990055",
+        "Priority": "Critical",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com",
+        "status": "Case_Auto_Created_From_Web_Request"
+      }
+    },
+    {
+      "event_id": "EVT-RT-016",
+      "name": "Parallel_SAP_Data_Scope_Analysis",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T08:05:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP initiates automated analysis of data export scope and volume.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com",
+        "status": "Analyzing_Export_Scope_36_Months_Data",
+        "estimated_records": "2.4M"
+      }
+    },
+    {
+      "event_id": "EVT-RT-017",
+      "name": "MidOffice_Compliance_Protocol_Check",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:10:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Regulatory_Protocol_Validation",
+      "description": "The agent retrieves compliance data export protocols from the knowledge base.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "worker_action": "Retrieved_KB_Financial_Services_Compliance_Export_Protocols"
+      }
+    },
+    {
+      "event_id": "EVT-RT-018",
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:15:00Z",
+      "description": "The agent escalates to the compliance specialist team due to regulatory urgency.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "summary": "Agent confirmed regulatory audit context and escalated to Compliance Data Export Specialist team. Customer requires full audit trail export covering 36 months of transaction history by May 15th deadline."
+      }
+    },
+    {
+      "event_id": "EVT-RT-019",
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T08:20:00Z",
+      "description": "A ServiceNow request is created for the compliance data export.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880077",
+        "status": "New",
+        "urgencyScore": 10,
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-020",
+      "name": "BackOffice_Regulatory_Team_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T08:22:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The ticket is routed to the specialized regulatory compliance team.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "customer_id": null,
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com",
+        "action": "Routing_to_Regulatory_Compliance_Export_Team"
+      }
+    },
+    {
+      "event_id": "EVT-RT-021",
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T08:25:00Z",
+      "description": "The request is assigned to a senior compliance data specialist.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880077",
+        "status": "Assigned",
+        "urgencyScore": 10,
+        "assigned_to": "Compliance_Data_Export_Team_Senior",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-022",
+      "name": "MidOffice_Account_Entitlement_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:45:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The specialist verifies that the enterprise account includes data export entitlements.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "action": "Verified_Enterprise_Compliance_Suite_Includes_Full_Export_Rights"
+      }
+    },
+    {
+      "event_id": "EVT-RT-023",
+      "name": "Parallel_SAP_Export_Job_Initialization",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T09:00:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP initializes the large-scale data export job.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com",
+        "status": "Export_Job_Initialized",
+        "job_id": "EXPORT-JOB-2026-0512-001"
+      }
+    },
+    {
+      "event_id": "EVT-RT-024",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T09:15:00Z",
+      "description": "A work note records the export job initialization and estimated completion time.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880077",
+        "status": "Work_in_Progress",
+        "urgencyScore": 10,
+        "work_note": "SAP export job initialized for 2.4M records covering 36-month audit period. Estimated completion: 6-8 hours. Customer notified of progress.",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": null
+      }
+    },
+    {
+      "event_id": "EVT-RT-025",
+      "name": "Order_Step_Export_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:00:00Z",
+      "description": "SAP export job reaches 40% completion.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "status": "Export_Processing_40_Percent_Complete",
+        "job_id": "EXPORT-JOB-2026-0512-001",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-026",
+      "name": "BackOffice_Quality_Validation",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T13:00:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The compliance team performs quality validation on partial export data.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com",
+        "action": "Quality_Validation_Partial_Export_Data_Integrity_Confirmed"
+      }
+    },
+    {
+      "event_id": "EVT-RT-027",
+      "name": "Order_Step_Export_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T15:30:00Z",
+      "description": "SAP export job completes successfully.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "status": "Export_Complete",
+        "job_id": "EXPORT-JOB-2026-0512-001",
+        "records_exported": "2437891",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-028",
+      "name": "Order_Step_Encryption_Applied",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T15:45:00Z",
+      "description": "Export data is encrypted for secure delivery.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "status": "Export_Data_Encrypted_AES256",
+        "job_id": "EXPORT-JOB-2026-0512-001",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-029",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T16:00:00Z",
+      "description": "A work note confirms export completion and secure delivery preparation.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880077",
+        "status": "Work_in_Progress",
+        "urgencyScore": 10,
+        "work_note": "Export completed successfully. 2.4M records encrypted and prepared for secure delivery. Generating secure download link for customer access.",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-030",
+      "name": "Order_Step_Delivery_Ready",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T16:15:00Z",
+      "description": "The encrypted export package is ready for customer download.",
+      "data": {
+        "VBELN": "8000556678",
+        "KUNNR": "0001000002",
+        "status": "Export_Package_Ready_For_Delivery",
+        "job_id": "EXPORT-JOB-2026-0512-001",
+        "delivery_method": "Secure_Download_Portal",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-031",
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T16:30:00Z",
+      "description": "The ServiceNow request is resolved after successful data export delivery.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880077",
+        "status": "Resolved",
+        "urgencyScore": 10,
+        "resolution_code": "Compliance_Data_Export_Delivered_Successfully",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-RT-032",
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T16:40:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The CXone contact is dispositioned as successfully resolved.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "5000****",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "disposition_code": "Compliance_Export_Delivered_Within_SLA"
+      }
+    },
+    {
+      "event_id": "EVT-RT-033",
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T16:42:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The specialist completes after-call work for the compliance request.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "acw_duration": "240s"
+      }
+    },
+    {
+      "event_id": "EVT-RT-034",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T16:45:00Z",
+      "description": "The specialist confirms secure delivery of the compliance data export.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_5002",
+        "customer_id": "CUST0003",
+        "contact_id": "50000002",
+        "customer_email": "rachel.thompson@globalfinancecorp.com",
+        "summary": "Compliance specialist confirmed successful export of 2.4M records covering 36-month audit period. Secure download link provided to customer with AES-256 encryption. Customer expressed satisfaction with expedited delivery meeting regulatory deadline."
+      }
+    },
+    {
+      "event_id": "EVT-RT-035",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T17:00:00Z",
+      "description": "Salesforce records the successful compliance support interaction.",
+      "data": {
+        "OppId": "OPP-8899",
+        "Stage": "Closed-Won",
+        "notes": "Critical compliance data export delivered successfully within 9 hours of request. Customer satisfied with regulatory audit support. Export included 2.4M transaction records for SEC compliance audit.",
+        "customer_id": "CUST0003",
+        "contact_id": null,
+        "customerEmail": "rachel.thompson@globalfinancecorp.com"
+      }
+    }
+  ],
+  "output_summary": {
+    "summary_metadata": {
+      "total_dirty_events_detected": 5,
+      "total_intents_mapped": 6,
+      "primary_friction_node": "EVT-RT-024",
+      "declared_intents_count": 3,
+      "inferred_intents_count": 3
+    },
+    "dirty_events": [
+      {
+        "event_id": "EVT-RT-024",
+        "reason_dirty": "Missing customer email in payload.",
+        "missing_fields": [
+          "customerEmail"
+        ]
+      },
+      {
+        "event_id": "EVT-RT-002",
+        "reason_dirty": "Missing session/transcript identifier in payload.",
+        "missing_fields": [
+          "session_id"
+        ]
+      },
+      {
+        "event_id": "EVT-RT-020",
+        "reason_dirty": "Missing customer_id in payload.",
+        "missing_fields": [
+          "customer_id"
+        ]
+      },
+      {
+        "event_id": "EVT-RT-035",
+        "reason_dirty": "Missing contact_id in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      },
+      {
+        "event_id": "EVT-RT-032",
+        "reason_dirty": "Identifier masked in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      }
+    ],
+    "declared_intents": [
+      {
+        "event_id": "EVT-RT-003",
+        "intent_label": "Initiate_Data_Export_Request",
+        "logic": "click action on data_export_cta"
+      },
+      {
+        "event_id": "EVT-RT-004",
+        "intent_label": "Request_Urgent_Support",
+        "logic": "submit action on urgent_support_form"
+      },
+      {
+        "event_id": "EVT-RT-014",
+        "intent_label": "Urgent_Compliance_Data_Export",
+        "logic": "Customer Rachel Thompson initiated urgent chat requesting expedited data export for SEC compliance audit deadline May 15"
+      }
+    ],
+    "inferred_intents": [
+      {
+        "event_id": "EVT-RT-001",
+        "intent_label": "Urgent_Compliance_Research",
+        "logic": "Rachel starts a web session focused on compliance data export capabilities."
+      },
+      {
+        "event_id": "EVT-RT-002",
+        "intent_label": "Regulatory_Requirements_Verification",
+        "logic": "The customer reviews the regulatory compliance documentation page."
+      },
+      {
+        "event_id": "EVT-RT-017",
+        "intent_label": "Regulatory_Protocol_Validation",
+        "logic": "The agent retrieves compliance data export protocols from the knowledge base."
+      }
+    ]
+  }
+}

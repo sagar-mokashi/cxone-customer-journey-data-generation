@@ -1,0 +1,667 @@
+{
+  "customer_profile": {
+    "master_id": "CUST-GLOBAL-THOMPSON-0020",
+    "demographics": {
+      "name": "Rachel Thompson",
+      "region": "North America",
+      "country": "Canada",
+      "industry": "Financial Services",
+      "segment": "Enterprise_Premium"
+    },
+    "account_status": {
+      "tenure_months": 36,
+      "current_subscription": "Enterprise_Compliance_Suite",
+      "account_health_score": 78,
+      "product_subscriptions": [
+        "Compliance_Reporting_v3",
+        "Audit_Trail_Management",
+        "Data_Export_API"
+      ]
+    },
+    "identity_resolution_map": {
+      "customer_id": "CUST0020",
+      "contact_id": "50000019",
+      "visitor_ids": [
+        "VISITOR-FIN-920",
+        "VISITOR-FIN-920-MOBILE"
+      ],
+      "emails": [
+        "rachel.thompson@northernfinancial.ca"
+      ],
+      "system_ids": {
+        "sap_kunnr": "0001000019",
+        "sf_lead_id": "LD-9920",
+        "sf_opp_id": "OPP-8820",
+        "sn_sys_id": "9a8b7c6d5e4f3210abcd987654321098"
+      }
+    }
+  },
+  "journey_summary": {
+    "journey_id": "JRN-2026-COMPLIANCE-920",
+    "overall_declared_intent": "Regulatory_Data_Export_Request",
+    "overall_inferred_intent": "Audit_Preparation_Urgency",
+    "journey_status": "Resolved_With_Escalation",
+    "description": "Rachel Thompson from a Canadian financial services firm urgently requests a comprehensive data export for regulatory audit compliance, requiring coordinated investigation across SAP data repositories, Salesforce account entitlements, ServiceNow compliance ticket management, and CXone support escalation due to system access restrictions and data volume constraints."
+  },
+  "journey_events": [
+    {
+      "event_id": "EVT-RT-001",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-12T09:15:00Z",
+      "inferred_intent": "Compliance_Documentation_Research",
+      "description": "Rachel starts a web session focused on compliance and data export capabilities.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "landing_page": "/compliance/data-export-tools",
+        "device": "desktop",
+        "referrer": "email_campaign_compliance_update"
+      }
+    },
+    {
+      "event_id": "EVT-RT-002",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-12T09:20:00Z",
+      "inferred_intent": "Regulatory_Requirements_Validation",
+      "description": "The customer reviews the regulatory compliance documentation page.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "page_url": "/compliance/regulatory-audit-support",
+        "device": "desktop",
+        "time_on_page": "420s"
+      }
+    },
+    {
+      "event_id": "EVT-RT-003",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T09:28:00Z",
+      "declared_intent": "Initiate_Data_Export_Request",
+      "description": "Rachel clicks the data export request button for audit purposes.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "event_object": "data_export_cta",
+        "event_action": "click",
+        "metadata": {
+          "export_type": "full_audit_trail",
+          "urgency": "high",
+          "regulatory_body": "OSFI"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-RT-004",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T09:30:00Z",
+      "declared_intent": "Submit_Compliance_Request_Form",
+      "description": "The customer submits a compliance data export request form.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "event_object": "compliance_request_form",
+        "event_action": "submit",
+        "metadata": {
+          "date_range": "2023-01-01_to_2026-05-12",
+          "data_categories": [
+            "transaction_logs",
+            "user_access_records",
+            "configuration_changes"
+          ],
+          "deadline": "2026-05-20"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-RT-005",
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-10T10:00:00Z",
+      "description": "Historical lead creation from earlier in the customer lifecycle.",
+      "data": {
+        "LeadId": "LD-9920",
+        "Status": "New",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "LeadSource": "Partner_Referral"
+      }
+    },
+    {
+      "event_id": "EVT-RT-006",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-15T14:00:00Z",
+      "description": "The lead is converted to a qualified opportunity.",
+      "data": {
+        "LeadId": "LD-9920",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-007",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-02-20T09:30:00Z",
+      "description": "The opportunity enters the discovery stage.",
+      "data": {
+        "OppId": "OPP-8820",
+        "Stage": "Discovery",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "Amount": "185000"
+      }
+    },
+    {
+      "event_id": "EVT-RT-008",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-05T11:00:00Z",
+      "description": "Commercial terms move into negotiation phase.",
+      "data": {
+        "OppId": "OPP-8820",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "Amount": "185000"
+      }
+    },
+    {
+      "event_id": "EVT-RT-009",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T15:30:00Z",
+      "description": "The compliance suite opportunity is marked closed-won.",
+      "data": {
+        "OppId": "OPP-8820",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "Amount": "185000",
+        "CloseDate": "2026-03-18"
+      }
+    },
+    {
+      "event_id": "EVT-RT-010",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-03-19T09:00:00Z",
+      "description": "SAP creates the enterprise compliance suite order.",
+      "data": {
+        "VBELN": "8000920001",
+        "KUNNR": "0001000019",
+        "status": "In_Creation",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "order_type": "Enterprise_Compliance_Suite"
+      }
+    },
+    {
+      "event_id": "EVT-RT-011",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-03-19T10:30:00Z",
+      "description": "The order is released for provisioning.",
+      "data": {
+        "VBELN": "8000920001",
+        "KUNNR": "0001000019",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-012",
+      "name": "Order_Step_Provisioning_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-03-20T14:00:00Z",
+      "description": "Compliance suite provisioning is completed in SAP.",
+      "data": {
+        "VBELN": "8000920001",
+        "KUNNR": "0001000019",
+        "status": "Provisioning_Complete",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-013",
+      "name": "Order_Step_Active",
+      "platform": "SAP",
+      "timestamp": "2026-03-21T08:00:00Z",
+      "description": "The compliance suite service is activated.",
+      "data": {
+        "VBELN": "8000920001",
+        "KUNNR": "0001000019",
+        "status": "Service_Active",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "activation_date": "2026-03-21"
+      }
+    },
+    {
+      "event_id": "EVT-RT-014",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:45:00Z",
+      "declared_intent": "Urgent_Data_Export_Request",
+      "description": "Rachel initiates a CXone chat interaction requesting urgent data export for regulatory audit.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "summary": "Customer Rachel Thompson initiated urgent chat requesting comprehensive data export for OSFI regulatory audit. Deadline: May 20, 2026. Requires transaction logs, user access records, and configuration changes from Jan 2023 to present.",
+        "channel": "web_chat",
+        "queue": "Compliance_Support"
+      }
+    },
+    {
+      "event_id": "EVT-RT-015",
+      "name": "Parallel_CRM_Case_Creation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T09:46:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce automatically creates a case record in parallel with the live chat.",
+      "data": {
+        "CaseId": "CASE-920-COMP",
+        "OppId": "OPP-8820",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "CaseType": "Compliance_Data_Request",
+        "Priority": "High",
+        "Status": "New"
+      }
+    },
+    {
+      "event_id": "EVT-RT-016",
+      "name": "MidOffice_Entitlement_Check",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:50:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Verify_Data_Export_Permissions",
+      "description": "The agent verifies customer entitlements for data export capabilities.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "worker_action": "Entitlement_Verification_Data_Export_API",
+        "result": "Entitled_Enterprise_Compliance_Suite"
+      }
+    },
+    {
+      "event_id": "EVT-RT-017",
+      "name": "Parallel_SAP_Data_Volume_Assessment",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T09:52:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP system performs automated data volume assessment for the requested export range.",
+      "data": {
+        "VBELN": "8000920001",
+        "KUNNR": "0001000019",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "status": "Data_Volume_Assessment_In_Progress",
+        "estimated_records": "2.4M",
+        "estimated_size_gb": "18.7"
+      }
+    },
+    {
+      "event_id": "EVT-RT-018",
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:55:00Z",
+      "description": "The agent escalates to the compliance specialist team due to data volume and regulatory deadline.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "summary": "Agent identified that the requested data export exceeds standard self-service limits (18.7GB, 2.4M records). Regulatory deadline of May 20 requires expedited processing. Escalating to Compliance Specialist team for manual export coordination.",
+        "escalation_reason": "Data_Volume_Exceeds_Automated_Threshold",
+        "escalation_queue": "Compliance_Specialists_L2"
+      }
+    },
+    {
+      "event_id": "EVT-RT-019",
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T10:00:00Z",
+      "description": "A ServiceNow compliance request is created for the data export.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "incident_number": "INC-COMP-920",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "request_type": "Regulatory_Data_Export",
+        "regulatory_body": "OSFI",
+        "deadline": "2026-05-20T23:59:59Z"
+      }
+    },
+    {
+      "event_id": "EVT-RT-020",
+      "name": "BackOffice_Compliance_Team_Assignment",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T10:02:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The ticket is routed to the specialized compliance data team.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "action": "Routing_to_Compliance_Data_Export_Team",
+        "assignment_group": "Compliance_Data_Specialists"
+      }
+    },
+    {
+      "event_id": "EVT-RT-021",
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T10:05:00Z",
+      "description": "The compliance request is assigned to a senior compliance analyst.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "incident_number": "INC-COMP-920",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Senior_Compliance_Analyst_J_Martinez",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-022",
+      "name": "MidOffice_Data_Scope_Validation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T10:30:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The compliance specialist validates the exact data scope with the customer.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "worker_action": "Data_Scope_Validation_Call",
+        "validated_categories": [
+          "transaction_logs",
+          "user_access_records",
+          "configuration_changes",
+          "audit_trail_metadata"
+        ]
+      }
+    },
+    {
+      "event_id": "EVT-RT-023",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T11:00:00Z",
+      "description": "Work note documents the data scope validation and export plan.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "incident_number": "INC-COMP-920",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Validated data scope with customer. Export will include: transaction logs (1.2M records), user access records (800K records), configuration changes (350K records), audit trail metadata (50K records). Total estimated size: 18.7GB. Initiating secure export process with encryption. Target completion: May 15 to allow customer review time before May 20 deadline.",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-024",
+      "name": "Parallel_SAP_Export_Job_Initialization",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:15:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP initializes the large-scale data export job.",
+      "data": {
+        "VBELN": "8000920002",
+        "KUNNR": "0001000019",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "status": "Export_Job_Initialized",
+        "job_id": "EXPORT-JOB-920-20260512",
+        "export_format": "encrypted_csv_archive"
+      }
+    },
+    {
+      "event_id": "EVT-RT-025",
+      "name": "Order_Step_Export_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:30:00Z",
+      "description": "SAP begins processing the data export job.",
+      "data": {
+        "VBELN": "8000920002",
+        "KUNNR": "0001000019",
+        "status": "Export_Processing_In_Progress",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "job_id": "EXPORT-JOB-920-20260512",
+        "progress_percentage": "15"
+      }
+    },
+    {
+      "event_id": "EVT-RT-026",
+      "name": "BackOffice_Security_Review",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T14:00:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Security team performs mandatory review of the export request for data classification compliance.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "action": "Security_Classification_Review",
+        "review_result": "Approved_With_Encryption_Requirement",
+        "reviewer": "Security_Team_Lead"
+      }
+    },
+    {
+      "event_id": "EVT-RT-027",
+      "name": "Order_Step_Export_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-13T08:00:00Z",
+      "description": "SAP completes the data export processing.",
+      "data": {
+        "VBELN": "8000920002",
+        "KUNNR": "0001000019",
+        "status": "Export_Processing_Complete",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "job_id": "EXPORT-JOB-920-20260512",
+        "final_size_gb": "18.9",
+        "record_count": "2,415,847"
+      }
+    },
+    {
+      "event_id": "EVT-RT-028",
+      "name": "Order_Step_Encryption_Applied",
+      "platform": "SAP",
+      "timestamp": "2026-05-13T09:00:00Z",
+      "description": "Export files are encrypted per security requirements.",
+      "data": {
+        "VBELN": "8000920002",
+        "KUNNR": "0001000019",
+        "status": "Export_Encrypted_Ready_For_Transfer",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "job_id": "EXPORT-JOB-920-20260512",
+        "encryption_method": "AES-256",
+        "secure_download_link_generated": "true"
+      }
+    },
+    {
+      "event_id": "EVT-RT-029",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-13T09:30:00Z",
+      "description": "Work note confirms export completion and secure delivery preparation.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "incident_number": "INC-COMP-920",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Data export completed successfully. Total: 18.9GB, 2,415,847 records. Files encrypted with AES-256. Secure download link generated with 7-day expiration. Preparing customer notification with access instructions and decryption key via separate secure channel.",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca"
+      }
+    },
+    {
+      "event_id": "EVT-RT-030",
+      "name": "MidOffice_Customer_Notification_Prep",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T10:00:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The compliance specialist prepares detailed customer notification with access instructions.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "worker_action": "Preparing_Secure_Delivery_Notification",
+        "notification_channels": [
+          "email",
+          "phone_call"
+        ]
+      }
+    },
+    {
+      "event_id": "EVT-RT-031",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T10:30:00Z",
+      "description": "The compliance specialist contacts Rachel to confirm export completion and provide access details.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "summary": "Compliance specialist contacted Rachel Thompson via phone to confirm successful completion of regulatory data export. Provided secure download link via email with separate decryption key via SMS. Confirmed 18.9GB archive contains all requested data categories covering Jan 2023 to May 2026. Download link expires May 20, 2026. Customer expressed satisfaction with turnaround time and thoroughness.",
+        "resolution_type": "Successful_Data_Export_Delivered",
+        "customer_satisfaction": "High"
+      }
+    },
+    {
+      "event_id": "EVT-RT-032",
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-13T11:00:00Z",
+      "description": "The ServiceNow compliance request is marked resolved.",
+      "data": {
+        "requestId": "9a8b7c6d-5e4f-3210-abcd-987654321098",
+        "incident_number": "INC-COMP-920",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Regulatory_Data_Export_Completed_Successfully",
+        "sys_id": "9a8b7c6d5e4f3210abcd987654321098",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "resolution_time_hours": "25",
+        "sla_met": "true"
+      }
+    },
+    {
+      "event_id": "EVT-RT-033",
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T11:05:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The CXone contact is dispositioned as successfully resolved.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "disposition_code": "Compliance_Export_Delivered_Successfully",
+        "contact_duration": "1560s"
+      }
+    },
+    {
+      "event_id": "EVT-RT-034",
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-13T11:08:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The compliance specialist completes after-call work documentation.",
+      "data": {
+        "transcript_id": "TXN_RACHEL_920",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customer_email": "rachel.thompson@northernfinancial.ca",
+        "acw_duration": "180s",
+        "documentation_complete": "true"
+      }
+    },
+    {
+      "event_id": "EVT-RT-035",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-13T11:15:00Z",
+      "description": "Salesforce opportunity is updated with compliance support success notes.",
+      "data": {
+        "OppId": "OPP-8820",
+        "Stage": "Closed-Won",
+        "notes": "Successfully delivered urgent regulatory data export for OSFI audit. 18.9GB encrypted archive with 2.4M records delivered 7 days ahead of regulatory deadline. Customer highly satisfied with compliance team responsiveness and data quality. Strengthened relationship and demonstrated enterprise-grade compliance capabilities.",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "health_score_impact": "+5"
+      }
+    },
+    {
+      "event_id": "EVT-RT-036",
+      "name": "Order_Step_Archive_Retention",
+      "platform": "SAP",
+      "timestamp": "2026-05-13T12:00:00Z",
+      "description": "SAP archives the export job metadata for compliance record-keeping.",
+      "data": {
+        "VBELN": "8000920002",
+        "KUNNR": "0001000019",
+        "status": "Export_Job_Archived",
+        "customer_id": "CUST0020",
+        "contact_id": "50000019",
+        "customerEmail": "rachel.thompson@northernfinancial.ca",
+        "job_id": "EXPORT-JOB-920-20260512",
+        "retention_period_years": "7",
+        "archive_location": "Compliance_Export_Archive_2026"
+      }
+    }
+  ]
+}

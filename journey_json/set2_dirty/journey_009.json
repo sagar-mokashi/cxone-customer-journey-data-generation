@@ -1,0 +1,685 @@
+{
+  "customer_profile": {
+    "master_id": "CUST-GLOBAL-MARTINEZ-0009",
+    "demographics": {
+      "name": "Carlos Martinez",
+      "region": "LATAM",
+      "country": "Mexico",
+      "industry": "Manufacturing & Industrial Equipment",
+      "segment": "Enterprise_Strategic",
+      "company_size": "2500_employees"
+    },
+    "account_status": {
+      "tenure_months": 36,
+      "current_subscription": "Enterprise_ERP_Integration_Suite",
+      "account_health_score": 74,
+      "product_subscriptions": [
+        "SAP_Integration_Module",
+        "Advanced_Analytics_Dashboard",
+        "Priority_Support_Tier_2"
+      ],
+      "contract_value_usd": 285000,
+      "renewal_date": "2026-09-30"
+    },
+    "identity_resolution_map": {
+      "customer_id": "CUST0009",
+      "contact_id": "50000008",
+      "visitor_ids": [
+        "VISITOR-MFG-8009",
+        "ANON-MOBILE-SESSION-445"
+      ],
+      "emails": [
+        "carlos.martinez@industrialequipco.mx"
+      ],
+      "system_ids": {
+        "sap_kunnr": "0001000008",
+        "sf_lead_id": "LD-9012",
+        "sf_opp_id": "OPP-8834",
+        "sn_sys_id": "9f8e7d6c5b4a3210fedcba9876543210"
+      }
+    }
+  },
+  "journey_summary": {
+    "journey_id": "JRN-2026-INTEGRATION-FAILURE-8009",
+    "overall_declared_intent": "Critical_SAP_Integration_Failure_Resolution",
+    "overall_inferred_intent": "Business_Continuity_Risk_Mitigation",
+    "journey_status": "Completed_with_Friction",
+    "description": "Carlos Martinez from a manufacturing company experiences a critical SAP integration failure that halts production order processing, requiring urgent investigation across SAP sync logs, Salesforce account review, ServiceNow incident management, and CXone technical support escalation."
+  },
+  "journey_events": [
+    {
+      "event_id": "EVT-CM-001",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-12T06:15:00Z",
+      "inferred_intent": "Early_Morning_System_Check",
+      "description": "Carlos starts an early morning web session to check system status dashboard.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "landing_page": "/dashboard/system-health",
+        "device": "desktop",
+        "session_source": "direct"
+      }
+    },
+    {
+      "event_id": "EVT-CM-002",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-12T06:18:00Z",
+      "inferred_intent": "Integration_Status_Investigation",
+      "description": "The customer navigates to the SAP integration monitoring page.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "page_url": "/integrations/sap-connector/status",
+        "device": "desktop",
+        "time_on_page_seconds": 145
+      }
+    },
+    {
+      "event_id": "EVT-CM-003",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T06:20:00Z",
+      "declared_intent": "Error_Log_Download",
+      "description": "Carlos downloads the SAP integration error log for analysis.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "event_object": "download_error_log",
+        "event_action": "click",
+        "metadata": {
+          "log_type": "sap_integration_errors",
+          "date_range": "last_24_hours",
+          "error_count": 47
+        }
+      }
+    },
+    {
+      "event_id": "EVT-CM-004",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T06:25:00Z",
+      "declared_intent": "Urgent_Support_Request",
+      "description": "The customer clicks the urgent support button after identifying critical sync failures.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "event_object": "urgent_support_cta",
+        "event_action": "click",
+        "metadata": {
+          "priority": "critical",
+          "issue_category": "integration_failure"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-CM-005",
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2025-08-20T14:00:00Z",
+      "description": "Historical lead creation from initial sales engagement.",
+      "data": {
+        "LeadId": "LD-9012",
+        "Status": "New",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "LeadSource": "Trade_Show_LATAM_2025"
+      }
+    },
+    {
+      "event_id": "EVT-CM-006",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2025-09-05T10:30:00Z",
+      "description": "Lead converted to qualified opportunity after discovery calls.",
+      "data": {
+        "LeadId": "LD-9012",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-007",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2025-09-10T09:00:00Z",
+      "description": "Opportunity enters discovery phase for ERP integration requirements.",
+      "data": {
+        "OppId": "OPP-8834",
+        "Stage": "Discovery",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "Amount": 285000
+      }
+    },
+    {
+      "event_id": "EVT-CM-008",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2025-10-15T13:00:00Z",
+      "description": "Commercial terms and integration scope move into negotiation.",
+      "data": {
+        "OppId": "OPP-8834",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-009",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2025-11-01T16:00:00Z",
+      "description": "Enterprise integration deal closed-won before current technical issues.",
+      "data": {
+        "OppId": "OPP-8834",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "CloseDate": "2025-11-01"
+      }
+    },
+    {
+      "event_id": "EVT-CM-010",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2025-11-05T08:00:00Z",
+      "description": "SAP creates the initial integration service order.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "In_Creation",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "order_type": "Integration_Service"
+      }
+    },
+    {
+      "event_id": "EVT-CM-011",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2025-11-06T10:00:00Z",
+      "description": "The integration order is released for provisioning.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-012",
+      "name": "Order_Step_Active",
+      "platform": "SAP",
+      "timestamp": "2025-11-20T14:00:00Z",
+      "description": "SAP integration service activated and running normally.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Service_Active",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-013",
+      "name": "Order_Step_Sync_Failure_Detected",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T05:45:00Z",
+      "description": "SAP detects critical synchronization failure in production order processing.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Sync_Failure_Critical",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "error_code": "SAP_SYNC_ERR_4701",
+        "failed_transactions": 47
+      }
+    },
+    {
+      "event_id": "EVT-CM-014",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T06:30:00Z",
+      "declared_intent": "Critical_Integration_Failure_Report",
+      "description": "Carlos initiates urgent chat reporting SAP integration failure halting production.",
+      "data": {
+        "transcript_id": "TXN_CARLOS_8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": null,
+        "summary": "Customer Carlos Martinez initiated urgent chat reporting critical SAP integration failure. Production order processing halted since 05:45 UTC. 47 failed sync transactions identified. Business impact: High - manufacturing operations affected.",
+        "channel": "web_chat",
+        "priority": "critical"
+      }
+    },
+    {
+      "event_id": "EVT-CM-015",
+      "name": "Parallel_CRM_Alert_Triggered",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T06:32:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce automatically triggers high-value account alert in parallel.",
+      "data": {
+        "OppId": "OPP-8834",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "alert_type": "Enterprise_Account_Critical_Issue",
+        "account_health_impact": "Immediate_Risk"
+      }
+    },
+    {
+      "event_id": "EVT-CM-016",
+      "name": "Parallel_SAP_Diagnostic_Initiated",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T06:33:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP automatically initiates diagnostic scan while support interaction is active.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "status": "Automated_Diagnostic_Running",
+        "diagnostic_scope": "Integration_Layer_Full_Scan"
+      }
+    },
+    {
+      "event_id": "EVT-CM-017",
+      "name": "MidOffice_Technical_Assessment",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T06:35:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Root_Cause_Analysis_Required",
+      "description": "Agent performs initial technical assessment and reviews error logs.",
+      "data": {
+        "transcript_id": "TXN_CARLOS_8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "carlos.martinez@industrialequipco.mx",
+        "worker_action": "Technical_Assessment_SAP_Sync_Logs",
+        "findings": "Authentication token expiration detected in integration middleware"
+      }
+    },
+    {
+      "event_id": "EVT-CM-018",
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T06:40:00Z",
+      "description": "Agent escalates to SAP integration specialist team due to critical business impact.",
+      "data": {
+        "transcript_id": "TXN_CARLOS_8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "carlos.martinez@industrialequipco.mx",
+        "summary": "Agent identified authentication token expiration in SAP middleware causing sync failure. Escalating to SAP Integration Specialist team due to critical production impact. Customer requires immediate resolution.",
+        "escalation_reason": "Critical_Business_Impact_Production_Halt"
+      }
+    },
+    {
+      "event_id": "EVT-CM-019",
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T06:42:00Z",
+      "description": "Critical priority ServiceNow incident created for SAP integration failure.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880012",
+        "status": "New",
+        "urgencyScore": 10,
+        "sys_id": "9f8e7d6c5b4a3210fedcba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "priority": "P1_Critical",
+        "category": "SAP_Integration_Failure"
+      }
+    },
+    {
+      "event_id": "EVT-CM-020",
+      "name": "BackOffice_Emergency_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T06:43:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Emergency routing protocol activates for P1 critical incident.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "action": "Emergency_Routing_SAP_Integration_Team",
+        "sla_target": "30_minutes_first_response"
+      }
+    },
+    {
+      "event_id": "EVT-CM-021",
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T06:45:00Z",
+      "description": "Incident assigned to senior SAP integration engineer.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880012",
+        "status": "Assigned",
+        "urgencyScore": 10,
+        "assigned_to": "SAP_Integration_Senior_Team",
+        "sys_id": "9f8e7d6c5b4a3210fedcba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "assigned_engineer": "Elena_Rodriguez_L3"
+      }
+    },
+    {
+      "event_id": "EVT-CM-022",
+      "name": "MidOffice_Credential_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T06:50:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Technical team verifies SAP integration credentials and token status.",
+      "data": {
+        "transcript_id": "TXN_CARLOS_8009",
+        "customer_id": "CUST0009",
+        "contact_id": null,
+        "customer_email": "carlos.martinez@industrialequipco.mx",
+        "action": "Verified_OAuth_Token_Expired",
+        "token_expiry_date": "2026-05-12T05:30:00Z"
+      }
+    },
+    {
+      "event_id": "EVT-CM-023",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T07:00:00Z",
+      "description": "Work note documents root cause: expired OAuth token in integration layer.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880012",
+        "status": "Work_in_Progress",
+        "urgencyScore": 10,
+        "work_note": "Root cause identified: OAuth authentication token expired at 05:30 UTC. Token renewal process initiated. Estimated resolution time: 45 minutes. Customer notified of progress.",
+        "sys_id": "9f8e7d6c5b4a3210fedcba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-024",
+      "name": "Parallel_SAP_Token_Renewal",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:05:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP initiates OAuth token renewal process in parallel with incident management.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "status": "Token_Renewal_In_Progress",
+        "process_step": "Generating_New_OAuth_Credentials"
+      }
+    },
+    {
+      "event_id": "EVT-CM-025",
+      "name": "BackOffice_Configuration_Update",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:20:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Back-office team updates integration middleware configuration with new credentials.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "customer_id": "CUST0009",
+        "contact_id": "5000****",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "status": "Middleware_Configuration_Updated",
+        "config_change": "OAuth_Token_Refreshed_Auto_Renewal_Enabled"
+      }
+    },
+    {
+      "event_id": "EVT-CM-026",
+      "name": "Order_Step_Sync_Testing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:30:00Z",
+      "description": "SAP runs integration sync test with renewed credentials.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Sync_Testing_In_Progress",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "test_transactions": 10
+      }
+    },
+    {
+      "event_id": "EVT-CM-027",
+      "name": "Order_Step_Sync_Restored",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:45:00Z",
+      "description": "SAP integration sync successfully restored and validated.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Sync_Restored_Operational",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "successful_test_transactions": 10,
+        "backlog_processing_status": "Initiated"
+      }
+    },
+    {
+      "event_id": "EVT-CM-028",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T07:50:00Z",
+      "description": "Work note confirms sync restoration and backlog processing initiation.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880012",
+        "status": "Work_in_Progress",
+        "urgencyScore": 10,
+        "work_note": "SAP integration sync successfully restored. All test transactions passed. Backlog of 47 failed transactions now processing. Monitoring for 30 minutes to ensure stability before closure.",
+        "sys_id": "9f8e7d6c5b4a3210fedcba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx"
+      }
+    },
+    {
+      "event_id": "EVT-CM-029",
+      "name": "Order_Step_Backlog_Processed",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T08:15:00Z",
+      "description": "All backlogged production orders successfully processed through integration.",
+      "data": {
+        "VBELN": "8000778899",
+        "KUNNR": "0001000008",
+        "status": "Backlog_Cleared_All_Transactions_Processed",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "processed_transactions": 47,
+        "processing_time_minutes": 30
+      }
+    },
+    {
+      "event_id": "EVT-CM-030",
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T08:20:00Z",
+      "description": "Critical incident resolved after successful sync restoration and validation.",
+      "data": {
+        "requestId": "f1e2d3c4-b5a6-9870-fedc-ba9876543210",
+        "incident_number": "INC-880012",
+        "status": "Resolved",
+        "urgencyScore": 10,
+        "resolution_code": "SAP_Integration_Restored_Token_Renewed",
+        "sys_id": "9f8e7d6c5b4a3210fedcba9876543210",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "resolution_time_minutes": 98,
+        "preventive_action": "Auto_Token_Renewal_Enabled"
+      }
+    },
+    {
+      "event_id": "EVT-CM-031",
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:20:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "CXone interaction dispositioned as critical issue resolved.",
+      "data": {
+        "transcript_id": null,
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "carlos.martinez@industrialequipco.mx",
+        "disposition_code": "Critical_Integration_Failure_Resolved",
+        "customer_satisfaction": "Satisfied_With_Response_Time"
+      }
+    },
+    {
+      "event_id": "EVT-CM-032",
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T08:27:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Agent completes after-call work documenting resolution steps.",
+      "data": {
+        "transcript_id": "TXN_CARLOS_8009",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customer_email": "carlos.martinez@industrialequipco.mx",
+        "acw_duration": "240s",
+        "documentation_complete": true
+      }
+    },
+    {
+      "event_id": "EVT-CM-034",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T08:35:00Z",
+      "description": "Salesforce account updated with incident resolution and preventive action notes.",
+      "data": {
+        "OppId": "OPP-8834",
+        "Stage": "Closed-Won",
+        "notes": "Critical SAP integration incident resolved within 2 hours. OAuth token expiration addressed with automatic renewal implementation. Customer satisfaction maintained. Account health score stabilized.",
+        "customer_id": "CUST0009",
+        "contact_id": "50000008",
+        "customerEmail": "carlos.martinez@industrialequipco.mx",
+        "account_health_score_updated": 78
+      }
+    }
+  ],
+  "output_summary": {
+    "summary_metadata": {
+      "total_dirty_events_detected": 6,
+      "total_intents_mapped": 6,
+      "primary_friction_node": "EVT-CM-025",
+      "declared_intents_count": 3,
+      "inferred_intents_count": 3
+    },
+    "dirty_events": [
+      {
+        "event_id": "EVT-CM-025",
+        "reason_dirty": "Identifier masked in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      },
+      {
+        "event_id": "EVT-CM-014",
+        "reason_dirty": "Missing customer email in payload.",
+        "missing_fields": [
+          "customerEmail"
+        ]
+      },
+      {
+        "event_id": "EVT-CM-022",
+        "reason_dirty": "Missing contact_id in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      },
+      {
+        "event_id": "EVT-CM-033",
+        "reason_dirty": "Incomplete event sequence: terminal/required event removed.",
+        "missing_fields": [
+          "expected_followup_event"
+        ]
+      },
+      {
+        "event_id": "EVT-CM-031",
+        "reason_dirty": "Missing session/transcript identifier in payload.",
+        "missing_fields": [
+          "session_id"
+        ]
+      },
+      {
+        "event_id": "EVT-CM-031",
+        "reason_dirty": "Out-of-order timestamp introduced (clock skew/late delivery).",
+        "missing_fields": [
+          "chronological_order"
+        ]
+      }
+    ],
+    "declared_intents": [
+      {
+        "event_id": "EVT-CM-003",
+        "intent_label": "Error_Log_Download",
+        "logic": "click action on download_error_log"
+      },
+      {
+        "event_id": "EVT-CM-004",
+        "intent_label": "Urgent_Support_Request",
+        "logic": "click action on urgent_support_cta"
+      },
+      {
+        "event_id": "EVT-CM-014",
+        "intent_label": "Critical_Integration_Failure_Report",
+        "logic": "Customer Carlos Martinez initiated urgent chat reporting critical SAP integration failure. Production order processing h"
+      }
+    ],
+    "inferred_intents": [
+      {
+        "event_id": "EVT-CM-001",
+        "intent_label": "Early_Morning_System_Check",
+        "logic": "Carlos starts an early morning web session to check system status dashboard."
+      },
+      {
+        "event_id": "EVT-CM-002",
+        "intent_label": "Integration_Status_Investigation",
+        "logic": "The customer navigates to the SAP integration monitoring page."
+      },
+      {
+        "event_id": "EVT-CM-017",
+        "intent_label": "Root_Cause_Analysis_Required",
+        "logic": "Agent performs initial technical assessment and reviews error logs."
+      }
+    ]
+  }
+}

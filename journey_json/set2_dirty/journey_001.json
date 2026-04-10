@@ -1,0 +1,731 @@
+{
+  "customer_profile": {
+    "master_id": "CUST-GLOBAL-THOMPSON-001",
+    "demographics": {
+      "name": "Sarah Thompson",
+      "region": "North America",
+      "country": "United States",
+      "industry": "Financial Services",
+      "segment": "Enterprise_Premium",
+      "company_size": "5000+ employees"
+    },
+    "account_status": {
+      "tenure_months": 36,
+      "current_subscription": "Enterprise_Compliance_Suite",
+      "account_health_score": 78,
+      "product_subscriptions": [
+        "Compliance_Monitoring_v3",
+        "Audit_Trail_Premium",
+        "Data_Export_API"
+      ],
+      "renewal_date": "2026-08-15",
+      "contract_value": "285000"
+    },
+    "identity_resolution_map": {
+      "customer_id": "CUST0001",
+      "contact_id": "50000000",
+      "visitor_ids": [
+        "VISITOR-FIN-8800",
+        "VISITOR-MOBILE-APP-112"
+      ],
+      "emails": [
+        "sarah.thompson@globalfinancecorp.com"
+      ],
+      "system_ids": {
+        "sap_kunnr": "0001000000",
+        "sf_lead_id": "LD-9900",
+        "sf_opp_id": "OPP-5544",
+        "sn_sys_id": "1a2b3c4d5e6f7890abcd123456789abc"
+      }
+    }
+  },
+  "journey_summary": {
+    "journey_id": "JRN-2026-COMPLIANCE-8800",
+    "overall_declared_intent": "Regulatory_Audit_Data_Export",
+    "overall_inferred_intent": "Urgent_Compliance_Deadline_Risk",
+    "journey_status": "Completed_with_Friction",
+    "description": "Sarah Thompson from a financial services company urgently requests audit data export for regulatory compliance, encountering technical failures in the self-service portal, requiring investigation across SAP order provisioning, Salesforce account entitlements, ServiceNow technical support, and CXone escalation handling."
+  },
+  "journey_events": [
+    {
+      "event_id": "EVT-ST-001",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-12T09:15:00Z",
+      "inferred_intent": "Compliance_Research",
+      "description": "Sarah starts a web session on the compliance documentation portal.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-8800",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "landing_page": "/compliance/audit-export",
+        "device": "desktop",
+        "referrer": "email_campaign",
+        "link_key_missing": true
+      }
+    },
+    {
+      "event_id": "EVT-ST-002",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-12T09:15:00Z",
+      "inferred_intent": "Self_Service_Attempt",
+      "description": "The customer navigates to the data export request page.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-8800",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "page_url": "/compliance/data-export-request",
+        "device": "desktop",
+        "time_on_page": "240s"
+      }
+    },
+    {
+      "event_id": "EVT-ST-003",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T09:24:00Z",
+      "declared_intent": "Initiate_Data_Export",
+      "description": "Sarah submits a data export request form for Q1 2026 audit data.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-8800",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "event_object": "data_export_form",
+        "event_action": "submit",
+        "metadata": {
+          "date_range": "2026-01-01_to_2026-03-31",
+          "export_type": "full_audit_trail",
+          "urgency": "high",
+          "regulatory_body": "SEC"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-ST-004",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T09:25:00Z",
+      "inferred_intent": "Technical_Failure_Detection",
+      "description": "Error message displayed: export request failed due to system timeout.",
+      "data": {
+        "visitor_id": "VISITOR-FIN-8800",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "event_object": "error_modal",
+        "event_action": "display",
+        "metadata": {
+          "error_code": "TIMEOUT_503",
+          "error_message": "Export service temporarily unavailable"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-ST-005",
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2025-05-20T10:00:00Z",
+      "description": "Historical lead created during initial sales cycle.",
+      "data": {
+        "LeadId": "LD-9900",
+        "Status": "New",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "lead_source": "Industry_Conference"
+      }
+    },
+    {
+      "event_id": "EVT-ST-006",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2025-05-28T14:00:00Z",
+      "description": "Lead converted to qualified opportunity.",
+      "data": {
+        "LeadId": "LD-9900",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-007",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2025-06-05T09:30:00Z",
+      "description": "Opportunity enters discovery stage.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Discovery",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "amount": "285000"
+      }
+    },
+    {
+      "event_id": "EVT-ST-008",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2025-06-20T11:00:00Z",
+      "description": "Commercial terms negotiation phase.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "amount": "285000"
+      }
+    },
+    {
+      "event_id": "EVT-ST-009",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2025-07-15T16:00:00Z",
+      "description": "Enterprise compliance suite deal closed-won.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "amount": "285000",
+        "close_date": "2025-07-15"
+      }
+    },
+    {
+      "event_id": "EVT-ST-010",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2025-07-16T09:00:00Z",
+      "description": "SAP order created for compliance suite subscription.",
+      "data": {
+        "VBELN": "9000112233",
+        "KUNNR": "0001000000",
+        "status": "In_Creation",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "order_type": "Annual_Subscription"
+      }
+    },
+    {
+      "event_id": "EVT-ST-011",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2025-07-16T10:30:00Z",
+      "description": "Order released for provisioning.",
+      "data": {
+        "VBELN": "9000112233",
+        "KUNNR": "0001000000",
+        "status": "Released_For_Provisioning",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-012",
+      "name": "Order_Step_Provisioning_Complete",
+      "platform": "SAP",
+      "timestamp": "2025-07-17T14:00:00Z",
+      "description": "Compliance suite provisioning completed successfully.",
+      "data": {
+        "VBELN": "9000112233",
+        "KUNNR": "0001000000",
+        "status": "Provisioning_Complete",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-013",
+      "name": "Order_Step_Service_Active",
+      "platform": "SAP",
+      "timestamp": "2025-07-18T08:00:00Z",
+      "description": "Compliance monitoring service activated.",
+      "data": {
+        "VBELN": "9000112233",
+        "KUNNR": "0001000000",
+        "status": "Service_Active",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "activation_date": "2025-07-18"
+      }
+    },
+    {
+      "event_id": "EVT-ST-014",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:30:00Z",
+      "declared_intent": "Technical_Support_Request",
+      "description": "Sarah initiates chat after self-service export failure.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "summary": "Customer Sarah Thompson initiated urgent chat regarding failed data export request for SEC audit. Error code TIMEOUT_503 encountered. Deadline: May 15, 2026.",
+        "channel": "web_chat",
+        "queue": "Technical_Support_L1"
+      }
+    },
+    {
+      "event_id": "EVT-ST-015",
+      "name": "Parallel_CRM_Case_Creation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T09:31:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce case auto-created from CXone integration.",
+      "data": {
+        "CaseId": "CASE-998877",
+        "OppId": "OPP-5544",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "case_type": "Technical_Issue",
+        "priority": "High",
+        "subject": "Data Export Failure - Compliance Audit"
+      }
+    },
+    {
+      "event_id": "EVT-ST-016",
+      "name": "MidOffice_Account_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:33:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Entitlement_Validation",
+      "description": "Agent verifies customer entitlement for data export API.",
+      "data": {
+        "transcript_id": null,
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "worker_action": "Verified_Data_Export_API_Entitlement_Active",
+        "entitlement_status": "Active",
+        "subscription_tier": "Enterprise_Premium"
+      }
+    },
+    {
+      "event_id": "EVT-ST-017",
+      "name": "Parallel_SAP_Service_Status_Check",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T09:35:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP system check confirms service is active but export queue is overloaded.",
+      "data": {
+        "VBELN": "9000112233",
+        "KUNNR": "0001000000",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "status": "Service_Active_Export_Queue_Overloaded",
+        "queue_depth": "487",
+        "estimated_wait": "6_hours"
+      }
+    },
+    {
+      "event_id": "EVT-ST-018",
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T09:40:00Z",
+      "declared_intent": "Escalation_Request",
+      "description": "Agent escalates to L2 technical team due to urgent compliance deadline.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "summary": "Agent identified export service queue overload. Customer has SEC audit deadline May 15. Escalating to L2 for priority processing.",
+        "escalation_reason": "Compliance_Deadline_Risk",
+        "escalation_tier": "L2_Technical"
+      }
+    },
+    {
+      "event_id": "EVT-ST-019",
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T09:45:00Z",
+      "declared_intent": "Priority_Technical_Support",
+      "description": "ServiceNow incident created for urgent data export failure.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-775544",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789abc",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "short_description": "Data Export API Timeout - SEC Audit Deadline",
+        "impact": "High",
+        "category": "Technical_Infrastructure"
+      }
+    },
+    {
+      "event_id": "EVT-ST-020",
+      "name": "BackOffice_Priority_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T09:47:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Incident routed to Infrastructure Engineering team with priority flag.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "action": "Priority_Routing_to_Infrastructure_Engineering",
+        "routing_reason": "Compliance_Deadline_Regulatory_Risk"
+      }
+    },
+    {
+      "event_id": "EVT-ST-021",
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T09:50:00Z",
+      "description": "Incident assigned to senior infrastructure engineer.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-775544",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Infrastructure_Engineering_L3",
+        "assigned_engineer": "Michael_Rodriguez",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789abc",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-022",
+      "name": "MidOffice_Technical_Investigation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T10:00:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Root_Cause_Analysis",
+      "description": "L2 agent reviews system logs and identifies database connection pool exhaustion.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "worker_action": "Reviewed_Export_Service_Logs",
+        "finding": "Database_Connection_Pool_Exhaustion_Detected"
+      }
+    },
+    {
+      "event_id": "EVT-ST-023",
+      "name": "Parallel_Infrastructure_Remediation",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T10:15:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Infrastructure team begins scaling database connection pool.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "action": "Scaling_Database_Connection_Pool",
+        "technical_details": "Increasing pool size from 50 to 200 connections"
+      }
+    },
+    {
+      "event_id": "EVT-ST-024",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T10:30:00Z",
+      "description": "Work note documents connection pool scaling completion.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-775544",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Database connection pool scaled successfully. Restarting export service workers. Testing customer export request.",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789abc",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-025",
+      "name": "BackOffice_Manual_Export_Trigger",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T10:45:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Engineer manually triggers priority export job for customer.",
+      "data": {
+        "VBELN": "9000112234",
+        "KUNNR": "0001000000",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "status": "Manual_Priority_Export_Initiated",
+        "export_job_id": "EXPORT-JOB-998877",
+        "date_range": "2026-01-01_to_2026-03-31",
+        "priority": "Critical"
+      }
+    },
+    {
+      "event_id": "EVT-ST-026",
+      "name": "Order_Step_Export_Processing",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:00:00Z",
+      "description": "SAP export job processing audit trail data.",
+      "data": {
+        "VBELN": "9000112234",
+        "KUNNR": "0001000000",
+        "status": "Export_Processing",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": null,
+        "export_job_id": "EXPORT-JOB-998877",
+        "progress_percentage": "45"
+      }
+    },
+    {
+      "event_id": "EVT-ST-027",
+      "name": "Order_Step_Export_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:30:00Z",
+      "description": "Data export completed successfully.",
+      "data": {
+        "VBELN": "9000112234",
+        "KUNNR": "0001000000",
+        "status": "Export_Complete",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "export_job_id": "EXPORT-JOB-998877",
+        "file_size_mb": "2847",
+        "record_count": "1847293",
+        "download_url": "https://secure.export.globalfinancecorp.com/EXPORT-JOB-998877"
+      }
+    },
+    {
+      "event_id": "EVT-ST-028",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T11:35:00Z",
+      "description": "Work note confirms export completion and customer notification.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-775544",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Export job EXPORT-JOB-998877 completed successfully. 2.8GB file with 1.8M records generated. Secure download link provided to customer. Monitoring system stability.",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789abc",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-029",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T11:40:00Z",
+      "declared_intent": "Confirmation_Request",
+      "description": "Agent confirms export completion and provides download instructions.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "summary": "Agent confirmed data export completed successfully. Provided secure download link and verification instructions. Customer confirmed file received and validated. Infrastructure team resolved underlying connection pool issue to prevent future occurrences.",
+        "resolution_time_minutes": "130"
+      }
+    },
+    {
+      "event_id": "EVT-ST-030",
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T11:45:00Z",
+      "description": "ServiceNow incident resolved after successful export delivery.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-775544",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Export_Delivered_Infrastructure_Scaled",
+        "resolution_notes": "Customer export completed via manual priority job. Root cause: database connection pool exhaustion. Remediation: scaled pool from 50 to 200 connections. Monitoring for 48 hours.",
+        "sys_id": "1a2b3c4d5e6f7890abcd123456789abc",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com"
+      }
+    },
+    {
+      "event_id": "EVT-ST-031",
+      "name": "Contact_Step_Disposition",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T11:50:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "CXone contact dispositioned as resolved with escalation.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "5000****",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "disposition_code": "Technical_Issue_Resolved_With_Escalation",
+        "escalation_required": true,
+        "customer_satisfaction": "Satisfied"
+      }
+    },
+    {
+      "event_id": "EVT-ST-032",
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T11:52:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Agent completes after-call work documentation.",
+      "data": {
+        "transcript_id": "TXN_SARAH_0001",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customer_email": "sarah.thompson@globalfinancecorp.com",
+        "acw_duration": "180s",
+        "notes": "Documented infrastructure issue and resolution. Updated customer profile with compliance deadline sensitivity."
+      }
+    },
+    {
+      "event_id": "EVT-ST-033",
+      "name": "Parallel_CRM_Case_Update",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T11:55:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce case updated with resolution details.",
+      "data": {
+        "CaseId": "CASE-998877",
+        "OppId": "OPP-5544",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "status": "Closed",
+        "resolution": "Export delivered successfully. Infrastructure scaled to prevent recurrence.",
+        "case_notes": "Customer satisfied with urgent response. Compliance deadline met."
+      }
+    },
+    {
+      "event_id": "EVT-ST-034",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T12:00:00Z",
+      "description": "Salesforce opportunity updated with support interaction notes.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0001",
+        "contact_id": "50000000",
+        "customerEmail": "sarah.thompson@globalfinancecorp.com",
+        "notes": "Critical support incident resolved successfully. Customer expressed satisfaction with escalation handling and technical response time. Compliance audit deadline met. Account health maintained.",
+        "last_activity_date": "2026-05-12"
+      }
+    }
+  ],
+  "output_summary": {
+    "summary_metadata": {
+      "total_dirty_events_detected": 5,
+      "total_intents_mapped": 10,
+      "primary_friction_node": "EVT-ST-016",
+      "declared_intents_count": 5,
+      "inferred_intents_count": 5
+    },
+    "dirty_events": [
+      {
+        "event_id": "EVT-ST-016",
+        "reason_dirty": "Missing session/transcript identifier in payload.",
+        "missing_fields": [
+          "session_id"
+        ]
+      },
+      {
+        "event_id": "EVT-ST-031",
+        "reason_dirty": "Identifier masked in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      },
+      {
+        "event_id": "EVT-ST-002",
+        "reason_dirty": "Out-of-order timestamp introduced (clock skew/late delivery).",
+        "missing_fields": [
+          "chronological_order"
+        ]
+      },
+      {
+        "event_id": "EVT-ST-001",
+        "reason_dirty": "Cross-system linkage key missing.",
+        "missing_fields": [
+          "cross_system_key"
+        ]
+      },
+      {
+        "event_id": "EVT-ST-026",
+        "reason_dirty": "Missing customer email in payload.",
+        "missing_fields": [
+          "customerEmail"
+        ]
+      }
+    ],
+    "declared_intents": [
+      {
+        "event_id": "EVT-ST-003",
+        "intent_label": "Initiate_Data_Export",
+        "logic": "submit action on data_export_form"
+      },
+      {
+        "event_id": "EVT-ST-014",
+        "intent_label": "Technical_Support_Request",
+        "logic": "Customer Sarah Thompson initiated urgent chat regarding failed data export request for SEC audit. Error code TIMEOUT_503"
+      },
+      {
+        "event_id": "EVT-ST-018",
+        "intent_label": "Escalation_Request",
+        "logic": "Agent identified export service queue overload. Customer has SEC audit deadline May 15. Escalating to L2 for priority pr"
+      },
+      {
+        "event_id": "EVT-ST-019",
+        "intent_label": "Priority_Technical_Support",
+        "logic": "ServiceNow incident created for urgent data export failure."
+      },
+      {
+        "event_id": "EVT-ST-029",
+        "intent_label": "Confirmation_Request",
+        "logic": "Agent confirmed data export completed successfully. Provided secure download link and verification instructions. Custome"
+      }
+    ],
+    "inferred_intents": [
+      {
+        "event_id": "EVT-ST-001",
+        "intent_label": "Compliance_Research",
+        "logic": "Sarah starts a web session on the compliance documentation portal."
+      },
+      {
+        "event_id": "EVT-ST-002",
+        "intent_label": "Self_Service_Attempt",
+        "logic": "The customer navigates to the data export request page."
+      },
+      {
+        "event_id": "EVT-ST-004",
+        "intent_label": "Technical_Failure_Detection",
+        "logic": "display action on error_modal"
+      },
+      {
+        "event_id": "EVT-ST-016",
+        "intent_label": "Entitlement_Validation",
+        "logic": "Agent verifies customer entitlement for data export API."
+      },
+      {
+        "event_id": "EVT-ST-022",
+        "intent_label": "Root_Cause_Analysis",
+        "logic": "L2 agent reviews system logs and identifies database connection pool exhaustion."
+      }
+    ]
+  }
+}

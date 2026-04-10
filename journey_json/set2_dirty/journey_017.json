@@ -1,0 +1,665 @@
+{
+  "customer_profile": {
+    "master_id": "CUST-GLOBAL-RIVERA-0017",
+    "demographics": {
+      "name": "Alex Rivera",
+      "region": "North America",
+      "country": "United States",
+      "industry": "Manufacturing & Industrial Equipment",
+      "segment": "Mid-Market_Growth"
+    },
+    "account_status": {
+      "tenure_months": 36,
+      "current_subscription": "Enterprise_Supply_Chain_Suite",
+      "account_health_score": 74,
+      "product_subscriptions": [
+        "Inventory_Management_Pro",
+        "Order_Fulfillment_Advanced",
+        "Logistics_Tracking_Basic"
+      ]
+    },
+    "identity_resolution_map": {
+      "customer_id": "CUST0017",
+      "contact_id": "50000016",
+      "visitor_ids": [
+        "VISITOR-MFG-8821",
+        "VISITOR-MOBILE-APP-334"
+      ],
+      "emails": [
+        "alex.rivera@precisionmanufacturing.com"
+      ],
+      "system_ids": {
+        "sap_kunnr": "0001000016",
+        "sf_lead_id": "LD-9912",
+        "sf_opp_id": "OPP-5544",
+        "sn_sys_id": "f1e2d3c4b5a67890abcd123456789abc"
+      }
+    }
+  },
+  "journey_summary": {
+    "journey_id": "JRN-2026-DELIVERY-DISPUTE-017",
+    "overall_declared_intent": "Delivery_Failure_Investigation",
+    "overall_inferred_intent": "Supply_Chain_Reliability_Concern",
+    "journey_status": "Completed_with_Friction",
+    "description": "Alex Rivera from a manufacturing company reports that a critical equipment order was marked as delivered but never arrived at the facility, requiring investigation across SAP delivery records, Salesforce account review, CXone support interactions, and ServiceNow logistics incident management."
+  },
+  "journey_events": [
+    {
+      "event_id": "EVT-AR-001",
+      "name": "Web_Session_Started",
+      "platform": "Web",
+      "timestamp": "2026-05-12T07:15:00Z",
+      "inferred_intent": "Order_Status_Verification",
+      "description": "Alex starts a web session to check the status of a recent equipment order.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8821",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "landing_page": "/orders/tracking",
+        "device": "desktop"
+      }
+    },
+    {
+      "event_id": "EVT-AR-002",
+      "name": "Page_View",
+      "platform": "Web",
+      "timestamp": "2026-05-12T07:18:00Z",
+      "inferred_intent": "Delivery_Confirmation_Review",
+      "description": "The customer views the detailed order tracking page showing delivered status.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8821",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "page_url": "/orders/detail/ORD-2026-4455",
+        "device": "desktop"
+      }
+    },
+    {
+      "event_id": "EVT-AR-003",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T07:22:00Z",
+      "declared_intent": "Report_Delivery_Issue",
+      "description": "Alex clicks the report delivery problem button on the order detail page.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8821",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "event_object": "report_delivery_issue_button",
+        "event_action": "click",
+        "metadata": {
+          "order_number": "ORD-2026-4455",
+          "issue_type": "not_received"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-AR-004",
+      "name": "Tag_Manager_Event",
+      "platform": "GTM",
+      "timestamp": "2026-05-12T07:25:00Z",
+      "declared_intent": "Initiate_Support_Contact",
+      "description": "The customer submits a contact support form for the missing delivery.",
+      "data": {
+        "visitor_id": "VISITOR-MFG-8821",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "event_object": "support_form",
+        "event_action": "submit",
+        "metadata": {
+          "urgency": "high",
+          "issue_category": "delivery_not_received",
+          "order_reference": "ORD-2026-4455"
+        }
+      }
+    },
+    {
+      "event_id": "EVT-AR-005",
+      "name": "Lead_Created",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-10T10:00:00Z",
+      "description": "Historical lead creation from earlier in the customer lifecycle.",
+      "data": {
+        "LeadId": "LD-9912",
+        "Status": "New",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-006",
+      "name": "Lead_Converted",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-15T14:00:00Z",
+      "description": "The lead is converted to a qualified opportunity.",
+      "data": {
+        "LeadId": "LD-9912",
+        "ConvertedStatus": "Qualified",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-007",
+      "name": "Opportunity_Stage_Discovery",
+      "platform": "Salesforce",
+      "timestamp": "2026-03-18T09:30:00Z",
+      "description": "The sales opportunity enters the discovery stage.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Discovery",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-008",
+      "name": "Opportunity_Stage_Negotiation",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-05T11:00:00Z",
+      "description": "Commercial terms move into negotiation phase.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Negotiation",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-009",
+      "name": "Opportunity_Won",
+      "platform": "Salesforce",
+      "timestamp": "2026-04-20T15:30:00Z",
+      "description": "The equipment order opportunity is marked closed-won.",
+      "data": {
+        "OppId": "OPP-5544",
+        "Stage": "Closed-Won",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-010",
+      "name": "Order_Step_Created",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T09:00:00Z",
+      "description": "SAP creates the sales order for the manufacturing equipment.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "status": "In_Creation",
+        "customer_id": null,
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-011",
+      "name": "Order_Step_Released",
+      "platform": "SAP",
+      "timestamp": "2026-04-22T10:30:00Z",
+      "description": "The order is released for fulfillment processing.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "status": "Released_For_Fulfillment",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-012",
+      "name": "Order_Step_Picking_Complete",
+      "platform": "SAP",
+      "timestamp": "2026-04-25T14:00:00Z",
+      "description": "Warehouse picking is completed for the order.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "status": "Picking_Complete",
+        "customer_id": "CUST0017",
+        "contact_id": "5000****",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-013",
+      "name": "Order_Step_Shipped",
+      "platform": "SAP",
+      "timestamp": "2026-04-28T08:00:00Z",
+      "description": "The order is shipped with carrier tracking information.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "status": "Shipped",
+        "tracking_number": "TRK-998877665544",
+        "carrier": "FreightExpress",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-014",
+      "name": "Order_Step_Delivery_Confirmed",
+      "platform": "SAP",
+      "timestamp": "2026-04-28T08:00:00Z",
+      "description": "SAP receives carrier confirmation that the order was delivered.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "status": "Delivered",
+        "delivery_timestamp": "2026-05-10T16:30:00Z",
+        "signed_by": "Dock_Signature_Captured",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-015",
+      "name": "Interaction_Step_Inquiry",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T07:30:00Z",
+      "declared_intent": "Report_Missing_Delivery",
+      "description": "Alex initiates a CXone chat interaction to report the missing delivery.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "summary": "Customer Alex Rivera initiated chat stating that Order ORD-2026-4455 shows delivered status but equipment was never received at the facility dock..."
+      }
+    },
+    {
+      "event_id": "EVT-AR-016",
+      "name": "Parallel_CRM_Case_Creation",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T07:32:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "Salesforce automatically creates a case record linked to the CXone interaction.",
+      "data": {
+        "CaseId": "CASE-112233",
+        "OppId": "OPP-5544",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "status": "Case_Auto_Created_From_Chat"
+      }
+    },
+    {
+      "event_id": "EVT-AR-017",
+      "name": "MidOffice_Order_Verification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T07:35:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Internal_System_Lookup",
+      "description": "The agent performs an internal lookup of the SAP order and delivery records.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "worker_action": "Verified_SAP_Order_9000445516_Delivery_Status"
+      }
+    },
+    {
+      "event_id": "EVT-AR-018",
+      "name": "Parallel_SAP_Delivery_Audit",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T07:38:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP initiates an automated delivery audit to verify carrier proof of delivery.",
+      "data": {
+        "VBELN": "9000445516",
+        "KUNNR": "0001000016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "status": "Delivery_Audit_Initiated",
+        "audit_reason": "Customer_Dispute_Non_Receipt"
+      }
+    },
+    {
+      "event_id": "EVT-AR-019",
+      "name": "Interaction_Step_AgentEscalation",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T07:45:00Z",
+      "description": "The agent escalates the case to the logistics investigation team.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "summary": "Agent confirmed delivery signature does not match customer facility records. Escalating to logistics team for carrier investigation..."
+      }
+    },
+    {
+      "event_id": "EVT-AR-020",
+      "name": "ServiceRequest_Created",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T07:50:00Z",
+      "description": "A ServiceNow incident is created for the delivery investigation.",
+      "data": {
+        "incident_number": "INC-445566",
+        "status": "New",
+        "urgencyScore": 9,
+        "sys_id": "f1e2d3c4b5a67890abcd123456789abc",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-021",
+      "name": "BackOffice_Incident_Routing",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T07:52:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The incident is routed to the logistics investigation queue.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "action": "Routing_to_Logistics_Investigation_Team"
+      }
+    },
+    {
+      "event_id": "EVT-AR-022",
+      "name": "ServiceRequest_Assigned",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T08:00:00Z",
+      "description": "The incident is assigned to a logistics specialist.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-445566",
+        "status": "Assigned",
+        "urgencyScore": 9,
+        "assigned_to": "Logistics_Investigation_Team",
+        "sys_id": "f1e2d3c4b5a67890abcd123456789abc",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-023",
+      "name": "MidOffice_Carrier_Contact",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T09:30:00Z",
+      "dataset_phase": "Phase_4",
+      "inferred_intent": "Third_Party_Verification",
+      "description": "The logistics team contacts the carrier to verify delivery details.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "action": "Contacted_FreightExpress_For_POD_Verification",
+        "session_id": null
+      }
+    },
+    {
+      "event_id": "EVT-AR-024",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T11:00:00Z",
+      "description": "A work note records carrier investigation findings.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-445566",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Carrier investigation reveals delivery was made to incorrect facility address. GPS coordinates do not match customer location. Initiating reshipment protocol...",
+        "sys_id": "f1e2d3c4b5a67890abcd123456789abc",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-025",
+      "name": "Parallel_SAP_Reshipment_Order",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:15:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "SAP creates a replacement order for reshipment at no charge.",
+      "data": {
+        "VBELN": "9000445517",
+        "KUNNR": "0001000016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "status": "Replacement_Order_Created",
+        "reference_order": "9000445516",
+        "charge_type": "No_Charge_Reshipment"
+      }
+    },
+    {
+      "event_id": "EVT-AR-026",
+      "name": "BackOffice_Fulfillment_Priority",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T11:20:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The replacement order is flagged for expedited fulfillment.",
+      "data": {
+        "VBELN": "9000445517",
+        "KUNNR": "0001000016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com",
+        "status": "Expedited_Fulfillment_Priority_Set"
+      }
+    },
+    {
+      "event_id": "EVT-AR-027",
+      "name": "Order_Step_Replacement_Released",
+      "platform": "SAP",
+      "timestamp": "2026-05-12T12:00:00Z",
+      "description": "The replacement order is released for immediate processing.",
+      "data": {
+        "VBELN": "9000445517",
+        "KUNNR": "0001000016",
+        "status": "Released_For_Expedited_Fulfillment",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-028",
+      "name": "ServiceRequest_WorkNote",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T13:00:00Z",
+      "description": "A work note confirms the replacement order and expected delivery date.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-445566",
+        "status": "Work_in_Progress",
+        "urgencyScore": 9,
+        "work_note": "Replacement order 9000445517 created and expedited. Expected delivery May 15, 2026. Customer will receive tracking notification...",
+        "sys_id": "f1e2d3c4b5a67890abcd123456789abc",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-029",
+      "name": "MidOffice_Customer_Notification",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T13:15:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The agent prepares to notify the customer of the resolution plan.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "action": "Prepared_Customer_Resolution_Communication"
+      }
+    },
+    {
+      "event_id": "EVT-AR-030",
+      "name": "Interaction_Step_Resolution",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T13:30:00Z",
+      "description": "The agent informs Alex that a replacement order has been expedited.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "summary": "Agent confirmed carrier delivered to wrong address. Replacement order 9000445517 created with expedited shipping at no charge. Expected delivery May 15..."
+      }
+    },
+    {
+      "event_id": "EVT-AR-031",
+      "name": "ServiceRequest_Resolved",
+      "platform": "ServiceNow",
+      "timestamp": "2026-05-12T13:45:00Z",
+      "description": "The ServiceNow incident is marked resolved after reshipment confirmation.",
+      "data": {
+        "requestId": "b1c2d3e4-f5a6-7890-bcde-234567890def",
+        "incident_number": "INC-445566",
+        "status": "Resolved",
+        "urgencyScore": 9,
+        "resolution_code": "Delivery_Error_Replacement_Shipped",
+        "sys_id": "f1e2d3c4b5a67890abcd123456789abc",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    },
+    {
+      "event_id": "EVT-AR-033",
+      "name": "Contact_Step_ACW",
+      "platform": "CXone",
+      "timestamp": "2026-05-12T13:52:00Z",
+      "dataset_phase": "Phase_4",
+      "description": "The agent completes after-call work for the delivery dispute interaction.",
+      "data": {
+        "transcript_id": "TXN_RIVERA_0016",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customer_email": "alex.rivera@precisionmanufacturing.com",
+        "acw_duration": "150s"
+      }
+    },
+    {
+      "event_id": "EVT-AR-034",
+      "name": "Opportunity_Updated",
+      "platform": "Salesforce",
+      "timestamp": "2026-05-12T14:00:00Z",
+      "description": "Salesforce records the final case resolution and customer satisfaction note.",
+      "data": {
+        "OppId": "OPP-5544",
+        "CaseId": "CASE-112233",
+        "Stage": "Closed-Won",
+        "notes": "Delivery dispute resolved. Carrier error confirmed. Replacement order expedited with no charge. Customer satisfied with resolution speed...",
+        "customer_id": "CUST0017",
+        "contact_id": "50000016",
+        "customerEmail": "alex.rivera@precisionmanufacturing.com"
+      }
+    }
+  ],
+  "output_summary": {
+    "summary_metadata": {
+      "total_dirty_events_detected": 6,
+      "total_intents_mapped": 7,
+      "primary_friction_node": "EVT-AR-014",
+      "declared_intents_count": 3,
+      "inferred_intents_count": 4
+    },
+    "dirty_events": [
+      {
+        "event_id": "EVT-AR-014",
+        "reason_dirty": "Out-of-order timestamp introduced (clock skew/late delivery).",
+        "missing_fields": [
+          "chronological_order"
+        ]
+      },
+      {
+        "event_id": "EVT-AR-023",
+        "reason_dirty": "Missing session/transcript identifier in payload.",
+        "missing_fields": [
+          "session_id"
+        ]
+      },
+      {
+        "event_id": "EVT-AR-032",
+        "reason_dirty": "Incomplete event sequence: terminal/required event removed.",
+        "missing_fields": [
+          "expected_followup_event"
+        ]
+      },
+      {
+        "event_id": "EVT-AR-010",
+        "reason_dirty": "Missing customer_id in payload.",
+        "missing_fields": [
+          "customer_id"
+        ]
+      },
+      {
+        "event_id": "EVT-AR-012",
+        "reason_dirty": "Identifier masked in payload.",
+        "missing_fields": [
+          "contact_id"
+        ]
+      },
+      {
+        "event_id": "EVT-AR-020",
+        "reason_dirty": "Cross-system linkage key missing.",
+        "missing_fields": [
+          "requestId"
+        ]
+      }
+    ],
+    "declared_intents": [
+      {
+        "event_id": "EVT-AR-003",
+        "intent_label": "Report_Delivery_Issue",
+        "logic": "click action on report_delivery_issue_button"
+      },
+      {
+        "event_id": "EVT-AR-004",
+        "intent_label": "Initiate_Support_Contact",
+        "logic": "submit action on support_form"
+      },
+      {
+        "event_id": "EVT-AR-015",
+        "intent_label": "Report_Missing_Delivery",
+        "logic": "Customer Alex Rivera initiated chat stating that Order ORD-2026-4455 shows delivered status but equipment was never rece"
+      }
+    ],
+    "inferred_intents": [
+      {
+        "event_id": "EVT-AR-001",
+        "intent_label": "Order_Status_Verification",
+        "logic": "Alex starts a web session to check the status of a recent equipment order."
+      },
+      {
+        "event_id": "EVT-AR-002",
+        "intent_label": "Delivery_Confirmation_Review",
+        "logic": "The customer views the detailed order tracking page showing delivered status."
+      },
+      {
+        "event_id": "EVT-AR-017",
+        "intent_label": "Internal_System_Lookup",
+        "logic": "The agent performs an internal lookup of the SAP order and delivery records."
+      },
+      {
+        "event_id": "EVT-AR-023",
+        "intent_label": "Third_Party_Verification",
+        "logic": "The logistics team contacts the carrier to verify delivery details."
+      }
+    ]
+  }
+}

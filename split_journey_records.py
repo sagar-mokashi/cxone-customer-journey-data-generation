@@ -1,8 +1,7 @@
+import argparse
 import json
 import os
-import shutil
 from datetime import datetime
-from pathlib import Path
 
 def convert_timestamp_to_safe_filename(timestamp_str):
     """
@@ -19,23 +18,26 @@ def convert_timestamp_to_safe_filename(timestamp_str):
         return timestamp_str.replace(':', '-').replace('T', '_')
 
 
-def split_journey_records():
+def split_journey_records(journey_folder="journey_json/set2_dirty", output_file=None):
     """
-    Read all journey JSON files from journey_json folder.
+    Read all journey JSON files from the selected folder.
     For each journey, extract individual event records and save them to a single JSON file.
     Output: individual_records.json containing all event records as an array.
     """
-    
-    journey_folder = "journey_json"
-    output_folder = "journey_json"
-    output_file = os.path.join(output_folder, "individual_records.json")
+
+    if output_file is None:
+        output_file = os.path.join(journey_folder, "individual_records.json")
+    output_folder = os.path.dirname(output_file) or "."
     
     # Create output folder if needed
     os.makedirs(output_folder, exist_ok=True)
     print(f"✓ Output folder: {output_folder}")
     
-    # Get all journey JSON files
-    journey_files = [f for f in os.listdir(journey_folder) if f.endswith('.json') and f.startswith('journey_')]
+    # Get all journey JSON files (exclude manifest/non-journey files)
+    journey_files = [
+        f for f in os.listdir(journey_folder)
+        if f.endswith('.json') and f.startswith('journey_')
+    ]
     journey_files.sort()
     
     if not journey_files:
@@ -50,12 +52,16 @@ def split_journey_records():
         journey_path = os.path.join(journey_folder, journey_file)
         
         try:
-            with open(journey_path, 'r', encoding='utf-8') as f:
+            with open(journey_path, 'r', encoding='utf-8-sig') as f:
                 journey_data = json.load(f)
-            
-            # Extract journey metadata
-            customer_name = journey_data.get('customer', 'Unknown')
-            journey_summary = journey_data.get('journey_summary', '')
+
+            # Dirty schema uses customer_profile, clean legacy may use customer.
+            customer_name = (
+                journey_data.get('customer_profile', {})
+                .get('demographics', {})
+                .get('name')
+                or journey_data.get('customer', 'Unknown')
+            )
             journey_events = journey_data.get('journey_events', [])
             
             print(f"\n📄 Processing: {journey_file}")
@@ -82,7 +88,7 @@ def split_journey_records():
                 # 
                 # print(f"   ✓ {filename}")
                 
-                # Add event to records list
+                # Add raw event object only (flattened extraction output).
                 all_records.append(event)
                 total_records += 1
         
@@ -107,9 +113,22 @@ def split_journey_records():
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Flatten journey_events from journey JSON files.")
+    parser.add_argument(
+        "--journey-folder",
+        default=os.path.join("journey_json", "set2_dirty"),
+        help="Folder containing journey_*.json files (default: journey_json/set2_dirty).",
+    )
+    parser.add_argument(
+        "--output-file",
+        default=None,
+        help="Output JSON file path (default: <journey-folder>/individual_records.json).",
+    )
+    args = parser.parse_args()
+
     print("🔄 Starting Journey Record Splitter")
     print("="*60)
-    split_journey_records()
+    split_journey_records(journey_folder=args.journey_folder, output_file=args.output_file)
 
 
 if __name__ == "__main__":

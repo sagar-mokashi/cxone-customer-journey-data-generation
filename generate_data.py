@@ -3,17 +3,45 @@ import boto3
 import json
 import time
 import os
+import re
 from datetime import datetime
 from botocore.config import Config
 
-def generate_synthetic_data(batch_num=1, journeys_per_batch=5):
+
+def safe_parse_model_json(text):
+    """Parse model JSON, normalising Python literals and common formatting glitches."""
+    candidate = (text or "").strip()
+
+    # Isolate the outer JSON array/object, ignoring any prose wrapping.
+    array_start = candidate.find("[")
+    array_end = candidate.rfind("]")
+    obj_start = candidate.find("{")
+    obj_end = candidate.rfind("}")
+    if array_start != -1 and array_end > array_start:
+        candidate = candidate[array_start:array_end + 1]
+    elif obj_start != -1 and obj_end > obj_start:
+        candidate = candidate[obj_start:obj_end + 1]
+
+    # Normalise Python literals → JSON literals (most common LLM mistake).
+    # Must use word boundaries so "None" inside a string value is not touched.
+    candidate = re.sub(r'\bNone\b', 'null', candidate)
+    candidate = re.sub(r'\bTrue\b', 'true', candidate)
+    candidate = re.sub(r'\bFalse\b', 'false', candidate)
+
+    # Remove trailing commas before closing brackets.
+    candidate = re.sub(r",(\s*[}\]])", r"\1", candidate)
+
+    return json.loads(candidate)
+
+
+def generate_synthetic_data(batch_num=1, journeys_per_batch=5, mode="clean"):
     """
     function for generating customer journey data using AWS Bedrock and the provided prompt.
     Uses batch-specific ID ranges for unique customer/contact IDs.
     """
     # Get dynamic prompt for this batch
     from prompt import generate_prompt
-    prompt_text = generate_prompt(batch_num=batch_num, journeys_per_batch=journeys_per_batch)
+    prompt_text = generate_prompt(batch_num=batch_num, journeys_per_batch=journeys_per_batch, mode=mode)
     
     # Configure client with extended timeout
     config = Config(read_timeout=300)  # 5 minutes read timeout
@@ -34,7 +62,7 @@ def generate_synthetic_data(batch_num=1, journeys_per_batch=5):
                 }
             ]
         })
-        
+
         response = client.invoke_model(
             modelId=INFERENCE_PROFILE,
             body=body,
@@ -43,31 +71,31 @@ def generate_synthetic_data(batch_num=1, journeys_per_batch=5):
 
         response_body = response["body"].read().decode("utf-8")
         print(f"\n[DEBUG] Raw response body: {response_body[:500]}")
-        
+
         response_json = json.loads(response_body)
-        
+
         if "content" not in response_json or len(response_json["content"]) == 0:
             print("[ERROR] No content in Bedrock response")
             print(f"Response JSON: {response_json}")
             return None
-        
+
         workflow_text = response_json["content"][0]["text"]
         print("\nExtracted workflow text:")
         print(f"Length: {len(workflow_text)}")
         print(f"First 200 chars: {workflow_text[:200]}")
-        
+
         if not workflow_text or workflow_text.strip() == "":
             print("\n⚠ WARNING: Received empty response from Claude")
             return None
-        
+
         # Clean markdown formatting
         cleaned_text = workflow_text.strip()
-        
+
         # Remove markdown headers (lines starting with #)
         lines = cleaned_text.split('\n')
         cleaned_lines = [line for line in lines if not line.strip().startswith('#')]
         cleaned_text = '\n'.join(cleaned_lines).strip()
-        
+
         # Remove code fence markers
         if cleaned_text.startswith('```json'):
             cleaned_text = cleaned_text[7:]
@@ -79,16 +107,21 @@ def generate_synthetic_data(batch_num=1, journeys_per_batch=5):
 
         print("\nCleaned Workflow Text (first 300 chars):")
         print(cleaned_text[:300])
-        
-        # Parse extracted workflow data
-        extracted_data = json.loads(cleaned_text)
-        print("[INFO] Successfully generated data")
-        return extracted_data
-        
+
+        try:
+            extracted_data = safe_parse_model_json(cleaned_text)
+            print(f"[INFO] Successfully generated data (mode={mode})")
+            return extracted_data
+        except json.JSONDecodeError as parse_error:
+            print(f"[ERROR] JSON Decode Error during Bedrock invocation: {parse_error}")
+            print("[ERROR] Could not parse response as JSON")
+            return None
+
     except json.JSONDecodeError as e:
         print(f"[ERROR] JSON Decode Error during Bedrock invocation: {e}")
         print(f"[ERROR] Could not parse response as JSON")
         return None
+
     except Exception as e:
         print(f"[ERROR] Exception during Bedrock invocation: {e}")
         import traceback
@@ -133,7 +166,13 @@ def save_json_objects_to_files(data):
         file_count += 1
     
     print(f"\n✓ Successfully saved {file_count} JSON objects to separate files.")
-def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_calls=5):
+def batch_generate_journeys(
+    num_batches=6,
+    journeys_per_batch=5,
+    delay_between_calls=5,
+    mode="clean",
+    output_folder="journey_json",
+):
     """
     Generate multiple batches of customer journeys.
     
@@ -161,6 +200,7 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
     log(f"\n{'='*60}")
     log(f"BATCH JOURNEY GENERATION STARTED")
     log(f"Configuration: {num_batches} batches × {journeys_per_batch} journeys = {num_batches * journeys_per_batch} total")
+    log(f"Mode: {mode}")
     log(f"{'='*60}\n")
     
     total_saved = 0
@@ -172,7 +212,11 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
         
         # Generate journeys
         log(f"Calling AWS Bedrock API...")
-        synthetic_data = generate_synthetic_data(batch_num=batch_num, journeys_per_batch=journeys_per_batch)
+        synthetic_data = generate_synthetic_data(
+            batch_num=batch_num,
+            journeys_per_batch=journeys_per_batch,
+            mode=mode,
+        )
         
         if not synthetic_data:
             log(f"[ERROR] Failed to generate data for batch {batch_num}")
@@ -193,14 +237,14 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
         
         # Save each journey
         log(f"Received {len(journeys)} journeys. Saving to files...")
-        folder_path = "journey_json"
-        if not os.path.exists(folder_path):
-            os.makedirs(folder_path)
+        clean_folder = os.path.join(output_folder, "set1_clean")
+        if not os.path.exists(clean_folder):
+            os.makedirs(clean_folder)
         
         for idx, journey in enumerate(journeys, 1):
             journey_counter += 1
             formatted_num = str(journey_counter).zfill(3)
-            filename = os.path.join(folder_path, f"journey_{formatted_num}.json")
+            filename = os.path.join(clean_folder, f"journey_{formatted_num}.json")
             
             try:
                 with open(filename, 'w', encoding='utf-8') as f:
@@ -223,7 +267,7 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
     log(f"BATCH GENERATION COMPLETE")
     log(f"Total journeys saved: {total_saved}/{num_batches * journeys_per_batch}")
     log(f"Total time elapsed: {elapsed_time}")
-    log(f"Output folder: journey_json/")
+    log(f"Output folder: {output_folder}/")
     log(f"{'='*60}\n")
     
     return total_saved
@@ -232,7 +276,13 @@ def batch_generate_journeys(num_batches=6, journeys_per_batch=5, delay_between_c
 def main():
     """Run batch generation of customer journeys."""
     # Generate 10 batches of 3 journeys each (30 total)
-    batch_generate_journeys(num_batches=10, journeys_per_batch=3, delay_between_calls=5)
+    batch_generate_journeys(
+        num_batches=20,
+        journeys_per_batch=1,
+        delay_between_calls=5,
+        mode="clean",
+        output_folder="journey_json",
+    )
 
 
 if __name__ == "__main__":

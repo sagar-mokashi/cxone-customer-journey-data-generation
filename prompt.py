@@ -1,7 +1,9 @@
-from sample_json.sample_json1 import sample_customer_journey_data1
-from sample_json.sample_json2 import sample_customer_journey_data2
+from sample_json.sample_clean_json1 import sample_clean_customer_journey_data1
+from sample_json.sample_clean_json2 import sample_clean_customer_journey_data2
+from sample_json.sample_dirty_json1 import sample_dirty_customer_journey_data1
+from sample_json.sample_dirty_json2 import sample_dirty_customer_journey_data2
 
-def generate_prompt(batch_num=1, journeys_per_batch=5):
+def generate_prompt(batch_num=1, journeys_per_batch=5, mode="clean"):
     """
     Generate a dynamic prompt with unique ID ranges for each batch.
     
@@ -9,6 +11,9 @@ def generate_prompt(batch_num=1, journeys_per_batch=5):
         batch_num: Current batch number (1, 2, 3, ...)
         journeys_per_batch: Number of journeys to generate per batch (default: 5)
     
+    Args:
+        mode: "clean" for valid data generation, "dirty" for intentionally noisy data
+
     Returns:
         Formatted prompt string with unique ID ranges
     """
@@ -30,6 +35,120 @@ def generate_prompt(batch_num=1, journeys_per_batch=5):
     
     start_kunnr = 1000000 + (batch_num - 1) * journeys_per_batch
     end_kunnr = start_kunnr + journeys_per_batch - 1
+
+    mode = (mode or "clean").strip().lower()
+    if mode not in {"clean", "dirty"}:
+        raise ValueError("mode must be either 'clean' or 'dirty'")
+
+    data_quality_instruction = (
+        "\nData Quality Mode: CLEAN (STRICT PHASE 6)\n"
+        "- Every event must be valid and complete.\n"
+        "- Do NOT include missing IDs, masked identifiers, duplicate events, or conflicting timestamps.\n"
+        "- Clean journeys MUST include customer_profile, identity resolution links, and intent signals in the Phase 6 clean schema.\n"
+        "- Do NOT include output_summary.dirty_events in clean mode.\n"
+    ) if mode == "clean" else (
+        "\nData Quality Mode: DIRTY (CONTROLLED)\n"
+        "- Use the dirty reference format exactly as the pattern for dirty journeys.\n"
+        "- Include realistic dirty patterns in a small subset of events such as missing IDs, masked IDs, duplicates, incomplete sequences, and out-of-order timestamps.\n"
+        "- Include output_summary with dirty_events, and include richer journey/event metadata only when it appears in the dirty references.\n"
+    )
+
+    if mode == "clean":
+        examples_block = f"""
+Clean reference examples for event completeness and natural narratives (do not replicate values):
+{sample_clean_customer_journey_data1}
+{sample_clean_customer_journey_data2}
+
+Dirty reference examples for Phase 6 key names and top-level object structure (do not copy dirty defects):
+{sample_dirty_customer_journey_data1}
+{sample_dirty_customer_journey_data2}
+"""
+    else:
+        examples_block = f"""
+Dirty reference examples (use these as the schema and style reference, do not replicate values):
+{sample_dirty_customer_journey_data1}
+{sample_dirty_customer_journey_data2}
+"""
+
+    identity_rules_block = """
+Identity Stitching Rule (Critical):
+- Each customer must have a consistent customerEmail across all platforms within their journey.
+- This is the primary key used to stitch the journey together.
+- Each event record must contain customer_id, contact_id, customerEmail, and timestamp for identity stitching.
+""" if mode == "clean" else """
+Identity Stitching Rule (Critical):
+- Each dirty journey must still map back to one real customer identity.
+- Most events should preserve consistent customer_id, contact_id, and customerEmail.
+- A limited subset of events may intentionally omit, mask, or corrupt one or more identity fields if that matches the dirty references.
+- The journey must retain enough surviving identifiers across other events to support identity stitching analysis.
+"""
+
+    servicenow_constraints_block = """
+Schema Constraints for ServiceNow:
+You must follow this custom object schema for all ServiceNow ServiceRequest records:
+
+    requestId: UUID format (unique per event).
+    customer_id: Format like CUST0001, CUST0002, etc. - MUST be unique for each journey
+    contact_id: 8-digit numeric identifier (e.g., 50000000, 50000001) - MUST be unique for each journey
+    customerEmail: Primary email (PII) - unique per journey.
+    urgencyScore: Number (1-10).
+    status: Use a consistent lifecycle per journey (either ["active", "pending", "completed", "failed"] or ["New", "Assigned", "Work_in_Progress", "Resolved"]).
+    sys_id: 32-character hex string.
+""" if mode == "clean" else """
+Schema Constraints for ServiceNow:
+You must follow the ServiceNow key style shown in the dirty references.
+
+    requestId: UUID format when present.
+    customer_id / contact_id / customerEmail: normally present, but a limited subset may be missing or masked in dirty events.
+    urgencyScore: Number (1-10) when the dirty reference event type includes it.
+    status: Use a realistic lifecycle consistent with the chosen scenario.
+    sys_id: 32-character hex string when present.
+"""
+
+    schema_rules_block = f"""
+STRICT CLEAN PHASE 6 JSON SHAPE (MUST FOLLOW sample key names exactly):
+- Top-level keys MUST be exactly: customer_profile, journey_summary, journey_events
+- customer_profile MUST be an object and include: master_id, demographics, account_status, identity_resolution_map
+- identity_resolution_map MUST include: customer_id, contact_id, visitor_ids, emails, system_ids
+- journey_summary MUST be an object and include: journey_id, overall_declared_intent, overall_inferred_intent, journey_status, description
+- journey_events MUST be an array of objects
+- Each event object MUST include: event_id, name, platform, timestamp, description, data
+- Event object MAY include: declared_intent, inferred_intent, dataset_phase
+
+PHASE 6 CLEAN CONTENT RULES:
+- Populate demographic attributes, account status, product subscriptions, segment membership, and relationship tenure in customer_profile.
+- Populate identity resolution links that connect customer profile IDs to event-level identifiers across platforms.
+- Include declared intent signals where explicitly captured (e.g., IVR choice, form reason, chatbot classification).
+- Include inferred intent signals where behavior implies intent (e.g., repeated contacts, self-service drop-offs, sequence patterns).
+- Keep all identifiers complete and valid in clean mode; no nulls, masking, duplicates, or intentionally corrupted fields.
+- Keep timestamp ordering logical and complete event sequences from start to resolution.
+
+KEY LOCKDOWN RULES FOR CLEAN MODE:
+- Do not include output_summary or dirty_events in clean mode.
+- Keep exact key casing used in the sample files.
+- Never rename canonical keys.
+
+Do not use these clean-mode keys/shapes:
+- events, eventId, eventType, eventDetails
+- top-level customer as plain string
+- plain-string journey_summary
+
+Use the sample files above as schema/style guides: clean samples for narrative/event quality and dirty samples for Phase 6 key structure without dirty defects.
+""" if mode == "clean" else f"""
+STRICT DIRTY JSON SHAPE (MUST MATCH the dirty reference files):
+- Follow the dirty reference structure exactly.
+- Dirty journeys may include top-level keys such as customer_profile, journey_summary as an object, journey_events, and output_summary.
+- Dirty event objects must include event_id and may include description, declared_intent, inferred_intent, and data.
+- Dirty journeys must still remain coherent and traceable to a single customer.
+
+DIRTY MODE RULES:
+- Use the dirty reference files as the source of truth for key names and nesting.
+- Keep dirty patterns realistic and limited to a minority of events, not the entire journey.
+- Include output_summary.dirty_events explaining each intentionally dirty event.
+- Preserve enough linkage for identity stitching analysis across systems.
+
+Use the dirty reference files above as the only schema example.
+"""
     
     prompt = f"""
 Role: 
@@ -40,6 +159,7 @@ Objective:
 - Generate {journeys_per_batch} UNIQUE customer journeys with diverse scenarios (Batch {batch_num}).
 - Each journey must consist of GRANULAR interconnected events across different platforms: CXone (Chat Transcripts) and combination of [SAP (ERP), CRM (Salesforce), and ServiceNow (ITSM)].
 - PHASE 4: Include multiple events per platform showing state transitions, parallel operational steps, and business process flows (e.g., Web data, Tag manager events, Salesforce: Lead → Opportunity → Won; SAP: Order Created → Status Changes; ServiceNow: Incident lifecycle).
+{data_quality_instruction}
 
 CRITICAL - UNIQUE ID REQUIREMENTS:
 - EACH customer journey MUST have a UNIQUE customer_id from this list: {', '.join(customer_ids)}
@@ -53,21 +173,9 @@ Story Context:
 - Every JSON record must include a journey_summary field. 
 - This field should briefly describe the narrative (e.g., "Alex Rivera is following up on an order that was marked as delivered but never arrived").
 
-Identity Stitching Rule (Critical): 
-- Each customer must have a consistent customerEmail across all platforms within their journey
-- This is the primary key used to "stitch" the journey together.
-- Each record must contain: customer_id, contact_id, customerEmail, and timestamp for identity stitching.
+{identity_rules_block}
 
-Schema Constraints for ServiceNow:
-You must follow this custom object schema for all ServiceNow ServiceRequest records:
-
-    requestId: UUID format (unique per event).
-    customer_id: Format like CUST0001, CUST0002, etc. - MUST be unique for each journey
-    contact_id: 8-digit numeric identifier (e.g., 50000000, 50000001) - MUST be unique for each journey
-    customerEmail: Primary email (PII) - unique per journey.
-    urgencyScore: Number (1-10).
-    status: Use a consistent lifecycle per journey (either ["active", "pending", "completed", "failed"] or ["New", "Assigned", "Work_in_Progress", "Resolved"]).
-    sys_id: 32-character hex string.
+{servicenow_constraints_block}
 
 Platform Formatting Rules:
 
@@ -81,6 +189,8 @@ Timestamps: Ensure events follow a logical chronological order with realistic ti
 
 Output Format:
 Return the data as a single JSON Array of objects. Each object should represent one complete customer journey.
+
+{schema_rules_block}
 
 Diverse Scenarios (generate a mix of these):
 1. Order/Shipping Issues (delayed delivery, wrong item, delivery failure)
@@ -106,14 +216,15 @@ MANDATORY Instructions:
 - YOU MUST CREATE a combination of CXone and all 3 platforms (SAP, Salesforce, ServiceNow) in each journey
 - Focus on creating realistic and coherent narratives that could plausibly occur in a real customer journey
 - Ensure timestamps are realistic and in chronological order within each journey
-- Only keep the fields mentioned in the examples. Do not add extra fields.
-
-Examples of the desired structure (for reference only, do not replicate):
-{sample_customer_journey_data1}
-{sample_customer_journey_data2}
+- Use the exact key format used in the selected reference files for the active mode. Do not invent alternate key shapes.
+- event_id is mandatory for every event in both clean and dirty generation.
+- When generating clean and dirty versions of the same journey, keep event_id values identical between the two versions for corresponding events.
+- For clean mode, follow the clean reference files only.
+- For dirty mode, follow the dirty reference files only.
+{examples_block}
 """
     
     return prompt
 
 # Default prompt for backward compatibility
-prompt1 = generate_prompt(batch_num=1, journeys_per_batch=5)
+prompt1 = generate_prompt(batch_num=1, journeys_per_batch=5, mode="clean")
